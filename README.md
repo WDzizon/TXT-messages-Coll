@@ -1,321 +1,153 @@
-cd ~/lod-server-support-lod-only &&
-> git pull --ff-only origin feat/lod-only-preservation-1.21.1 &&
-> git log -1 --oneline &&
-> ./gradlew --console=plain --rerun-tasks :common:test :neoforge:test :neoforge:compileGametestJava :neoforge:runGameTestServer :neoforge:build
-remote: Enumerating objects: 85, done.
-remote: Counting objects: 100% (85/85), done.
-remote: Compressing objects: 100% (40/40), done.
-remote: Total 58 (delta 20), reused 0 (delta 0), pack-reused 0 (from 0)
-Unpacking objects: 100% (58/58), 9.57 KiB | 80.00 KiB/s, done.
-From https://github.com/WDzizon/lod-server-support-lod-only
- * branch                feat/lod-only-preservation-1.21.1 -> FETCH_HEAD
-   2a5d01fce..26c74efb1  feat/lod-only-preservation-1.21.1 -> origin/feat/lod-only-preservation-1.21.1
-Updating 2a5d01fce..26c74efb1
-Fast-forward
- .../java/dev/vox/lss/common/lodonly/LodOnlyWorldStorageRootInventory.java   | 96 +++++++++++++++++++++++++++++--------
- .../dev/vox/lss/common/lodonly/LodOnlyWorldStorageRootInventoryTest.java    | 40 ++++++++++++++++
- docs/planning/lod-only-preservation-plan.md                                 | 59 +++++++++++++++++++++--
- .../src/main/java/dev/vox/lss/neoforge/lodonly/LodOnlyOfflineScanMain.java  |  9 ++++
- .../dev/vox/lss/neoforge/lodonly/LodOnlyOfflineWorldAnvilScannerTest.java   | 18 ++++++-
- 5 files changed, 198 insertions(+), 24 deletions(-)
-26c74efb1 (HEAD -> feat/lod-only-preservation-1.21.1, origin/feat/lod-only-preservation-1.21.1) Record dimension SavedData scan finding and validation plan
-
-> Configure project :fabric
-Fabric Loom: 1.17.13
-
-> Configure project :sponge
-SpongePowered Plugin 'GRADLE' Toolset Version '2.3.0'
-Targeting Minecraft '1.21.1' on a 'SERVER' platform
-
-> Task :neoforge:createMinecraftArtifacts
-Loaded 131 artifacts from /home/wdzizon/lod-server-support-lod-only/neoforge/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
-*** Started working on downloadJson
- ✓ Completed downloadJson in 0.07s
-*** Started working on downloadServer
-*** Started working on downloadClient
-*** Started working on downloadClientMappings
- ✓ Completed downloadServer in 0.05s
- ✓ Completed downloadClient in 0.05s
- ✓ Completed downloadClientMappings in 0.05s
-*** Started working on mergeMappings
- ♻ Used cache of mergeMappings in 0.00s
-*** Started working on stripClient
- ♻ Used cache of stripClient in 0.00s
-*** Started working on extractServer
- ♻ Used cache of extractServer in 0.00s
-*** Started working on stripServer
- ♻ Used cache of stripServer in 0.00s
-*** Started working on merge
- ♻ Used cache of merge in 0.00s
-*** Started working on rename
- ♻ Used cache of rename in 0.00s
-*** Started working on decompile
- ♻ Used cache of decompile in 0.00s
-*** Started working on inject
- ♻ Used cache of inject in 0.00s
-*** Started working on patch
- ♻ Used cache of patch in 0.00s
-*** Started working on applyNeoforgePatches
- ♻ Used cache of applyNeoforgePatches in 0.00s
-*** Started working on transformSources
- ♻ Used cache of transformSources in 0.00s
-*** Started working on recompile
- ♻ Used cache of recompile in 0.00s
-*** Started working on sourcesWithNeoForge
- ♻ Used cache of sourcesWithNeoForge in 0.00s
-*** Started working on compiledWithNeoForge
- ♻ Used cache of compiledWithNeoForge in 0.00s
-*** Started working on sourcesAndCompiledWithNeoForge
- ♻ Used cache of sourcesAndCompiledWithNeoForge in 0.00s
-
-> Task :common:compileJava
-Note: /home/wdzizon/lod-server-support-lod-only/common/src/main/java/dev/vox/lss/common/config/LegacySettingsMigration.java uses or overrides a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-
-> Task :common:compileSqliteBridgeJava
-
-> Task :neoforge:createMinecraftArtifacts
-Total runtime: 3.36s
-
-
-> Task :common:generateSqliteRuntime
-> Task :common:processResources
-> Task :common:classes
-> Task :common:shadowJar
-> Task :common:compileTestFixturesJava
-> Task :common:processTestFixturesResources
-> Task :common:testFixturesClasses
-> Task :common:testFixturesJar
-
-> Task :neoforge:compileJava
-Note: /home/wdzizon/lod-server-support-lod-only/xplat/src/main/java/dev/vox/lss/compat/XaeroTileExtractor.java uses or overrides a deprecated API.
-Note: Recompile with -Xlint:deprecation for details.
-
-> Task :neoforge:processResources
-> Task :neoforge:classes
-> Task :neoforge:jarJar NO-SOURCE
-> Task :neoforge:jar SKIPPED
-> Task :neoforge:generateJarJarMetadata
-> Task :neoforge:shadowJar
-
-> Task :common:compileTestJava
-Note: /home/wdzizon/lod-server-support-lod-only/common/src/test/java/dev/vox/lss/common/wire/IdentityCodecTest.java uses unchecked or unsafe operations.
-Note: Recompile with -Xlint:unchecked for details.
-
-> Task :neoforge:compileTestJava
-> Task :neoforge:processTestResources NO-SOURCE
-> Task :neoforge:testClasses
-> Task :common:processTestResources
-> Task :common:testClasses
-> Task :neoforge:test
-
-> Task :neoforge:compileGametestJava
-/home/wdzizon/lod-server-support-lod-only/neoforge/src/gametest/java/dev/vox/lss/neoforge/gametest/LSSNeoGameTests.java:292: warning: [removal] makeMockServerPlayerInLevel() in GameTestHelper has been deprecated and marked for removal
-            var firstPlayer = helper.makeMockServerPlayerInLevel();
-                                    ^
-/home/wdzizon/lod-server-support-lod-only/neoforge/src/gametest/java/dev/vox/lss/neoforge/gametest/LSSNeoGameTests.java:313: warning: [removal] makeMockServerPlayerInLevel() in GameTestHelper has been deprecated and marked for removal
-            var secondPlayer = helper.makeMockServerPlayerInLevel();
-                                     ^
-/home/wdzizon/lod-server-support-lod-only/neoforge/src/gametest/java/dev/vox/lss/neoforge/gametest/LSSNeoGameTests.java:430: warning: [removal] makeMockServerPlayerInLevel() in GameTestHelper has been deprecated and marked for removal
-        var player = helper.makeMockServerPlayerInLevel();
-                           ^
-/home/wdzizon/lod-server-support-lod-only/neoforge/src/gametest/java/dev/vox/lss/neoforge/gametest/LSSNeoGameTests.java:446: warning: [removal] makeMockServerPlayerInLevel() in GameTestHelper has been deprecated and marked for removal
-        var player = helper.makeMockServerPlayerInLevel();
-                           ^
-/home/wdzizon/lod-server-support-lod-only/neoforge/src/gametest/java/dev/vox/lss/neoforge/gametest/LSSNeoGameTests.java:463: warning: [removal] makeMockServerPlayerInLevel() in GameTestHelper has been deprecated and marked for removal
-        var player = helper.makeMockServerPlayerInLevel();
-                           ^
-5 warnings
-
-> Task :neoforge:processGametestResources
-> Task :neoforge:gametestClasses
-
-> Task :neoforge:downloadAssets
-Loaded 131 artifacts from /home/wdzizon/lod-server-support-lod-only/neoforge/build/tmp/downloadAssets/nfrt_artifact_manifest.properties
-Downloading asset index 17
-Using Minecraft asset root: /home/wdzizon/.gradle/caches/neoformruntime/assets
-  ↓ https://piston-meta.mojang.com/v1/packages/cad0b8152ca4f766217470e74695403d76592f92/17.json
-
-> Task :neoforge:writeGameTestServerLegacyClasspath
-> Task :neoforge:prepareGameTestServerRun
-
-> Task :neoforge:runGameTestServer
-WARN StatusConsoleListener Advanced terminal features are not available in this environment
-[23:12:25] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserverdev, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.267, --fml.neoFormVersion, 20240808.144430]
-[23:12:25] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: JVM identified as Ubuntu OpenJDK 64-Bit Server VM 21.0.13.1+2-1-24.04.1-Ubuntu
-[23:12:25] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Ubuntu; OS Linux arch amd64 version 6.18.40.1-microsoft-standard-WSL2
-[23:12:26] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserverdev
-[23:12:26] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/wdzizon/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%2398!/ Service=ModLauncher Env=SERVER
-[23:12:26] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
-[23:12:26] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]:
-     Mod List:
-                Name Version (Mod Id)
-
-                LOD Server Support 0.23.0 (lss)
-                LSS NeoForge GameTests 1.0.0 (lsstest)
-                Minecraft 1.21.1 (minecraft)
-                NeoForge 21.1.267 (neoforge)
-[23:12:27] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
-[23:12:27] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserverdev' with arguments [--gameDir, .]
-[23:12:28] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[23:12:34] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[23:12:34] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[23:12:34] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[23:12:34] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[23:12:34] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[23:12:34] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.267, for MC 1.21.1
-[23:12:34] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[23:12:34] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/wdzizon/lod-server-support-lod-only/neoforge/build/moddev/artifacts/neoforge-21.1.267.jar%23132!/assets/.mcassetsroot' uses unexpected schema
-[23:12:34] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/wdzizon/lod-server-support-lod-only/neoforge/build/moddev/artifacts/neoforge-21.1.267.jar%23132!/data/.mcassetsroot' uses unexpected schema
-[23:12:34] [main/INFO] [ne.ne.ne.ga.GameTestHooks/]: Enabled Gametest Namespaces: [lsstest]
-[23:12:35] [main/INFO] [minecraft/RecipeManager]: Loaded 1291 recipes
-[23:12:36] [main/INFO] [minecraft/AdvancementTree]: Loaded 1400 advancements
-[23:12:36] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
-[23:12:36] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
-[23:12:37] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 185 ms
-[23:12:37] [Server thread/INFO] [minecraft/GameTestServer]: Started game test server
-[23:12:37] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
-[23:12:37] [Server thread/INFO] [LSS/]: LOD-only durable archive ready: LOD-only archive: state=ready schema=2 queue=0/4096 visit_history=positive-only absence=unknown invalidations_pending=0 invalidation_jobs=0/0/0 invalidation_batches=0 archive_write_batches=0 invalidation_active=false invalidation_last_started_age_ms=-1 invalidation_last_completed_age_ms=-1 egress_invalidation_blocked=false egress_visit_publication_blocked=false archive_untrusted=false session_visits=0 session_visit_overflow=false session_invalidations=0 session_invalidation_overflow=false tracking_started_ms=1795961557415
-[23:12:37] [Server thread/INFO] [LSS/]: Starting LSS LOD request processing service
-[23:12:37] [Server thread/INFO] [LSS/]: LOD store active (driver=private/3.49.1.0). It stores served LOD bytes under <world>/lss-lod/ and, once fully warmed, occupies roughly as much space as the region files themselves. It is DERIVED data — deleting lss-lod/ is always safe. Set storage.lod_store.enabled to false and restart to disable; storage.lod_store.max_size_mib bounds its size after reload.
-[23:12:37] [Server thread/INFO] [LSS/]: Effective config: useNbtTranscode=true, diskReaderThreads=3, useCompressedColumns=true, useBackgroundReadSplit=true, useSelectiveNbtParse=true, maxConcurrentDiskReads=2
-[23:12:37] [LSS LOD Store SQLite/INFO] [LSS/]: LOD store sweep [minecraft:overworld]: 6 changed region(s), dropped 0 stale + 0 vanished-region row(s)
-[23:12:37] [LSS Store Backfill/INFO] [LSS/]: Store backfill: 93 region(s) to process, estimated ~56 MB of new deposits (uncapped)
-[23:12:37] [Server thread/INFO] [LSS/]: Dirty content filter: seeded 49 already-loaded chunk(s)
-[23:12:37] [Server thread/INFO] [minecraft/GameTestServer]: 48 tests are now running at position 13053009, -59, 14428620!
-[23:12:38] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilBatchInspection:0' (1 tests)...
-[23:12:38] [Server thread/INFO] [minecraft/GameTestServer]: [                                                ]
-[23:12:38] [Server thread/INFO] [minecraft/GameTestServer]: [                                                ]
-[23:12:38] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilMetadata:0' (4 tests)...
-[23:12:38] [Server thread/INFO] [minecraft/GameTestServer]: [+                                               ]
-[23:12:39] [Server thread/INFO] [minecraft/GameTestServer]: [+++                                             ]
-[23:12:39] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyPoiMutation:0' (1 tests)...
-[23:12:39] [Server thread/INFO] [minecraft/GameTestServer]: [+++++                                           ]
-[23:12:39] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyArchiveLifecycle:0' (1 tests)...
-[23:12:39] [Server thread/INFO] [minecraft/GameTestServer]: [++++++                                          ]
-[23:12:39] [Server thread/INFO] [minecraft/GameTestServer]: [++++++                                          ]
-[23:12:39] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 1 at (4.5, -60.0, 8.5)
-[23:12:39] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
-[23:12:39] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 2 at (-8.5, -60.0, 8.5)
-[23:12:39] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
-[23:12:39] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlySideStoreCombined:0' (1 tests)...
-[23:12:40] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++                                         ]
-[23:12:40] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilNbt:0' (3 tests)...
-[23:12:40] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++                                        ]
-[23:12:40] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedPoiMetadata:0' (1 tests)...
-[23:12:40] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++                                     ]
-[23:12:41] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyChunkMapMutation:0' (1 tests)...
-[23:12:41] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++                                    ]
-[23:12:41] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'defaultBatch:0' (12 tests)...
-[23:12:41] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++                                   ]
-[23:12:41] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 4 at (6.5, -60.0, 9.5)
-[23:12:41] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
-[23:12:41] [Server thread/INFO] [LSS/]: LSS handshake received from test-mock-player (protocol v20, capabilities=0)
-[23:12:41] [Server thread/INFO] [LSS/]: Player test-mock-player has no LOD consumer (caps=0), skipping LOD registration
-[23:12:41] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 5 at (3.5, -60.0, -7.5)
-[23:12:41] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
-[23:12:41] [Server thread/INFO] [LSS/]: LSS handshake received from test-mock-player (protocol v20, capabilities=1)
-[23:12:41] [Server thread/INFO] [LSS/]: Player test-mock-player registered for LSS LOD request processing (caps=1)
-[23:12:41] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 6 at (-3.5, -60.0, 3.5)
-[23:12:41] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
-[23:12:41] [Server thread/INFO] [LSS/]: LSS handshake received from test-mock-player (protocol v9999, capabilities=1)
-[23:12:41] [Server thread/WARN] [LSS/]: Player test-mock-player has incompatible LSS protocol version 9999 (server: 20), skipping LOD distribution
-[23:12:41] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++  ++++++                          ]
-[23:12:41] [Server thread/WARN] [LSS/]: Auxiliary snapshot eligibility inspection failed; normal LOD delivery continues without archiving
-java.lang.IllegalStateException: synthetic metadata observer failure
-        at TRANSFORMER/lsstest@1.0.0/dev.vox.lss.neoforge.gametest.LSSNeoGameTests.lambda$generationObserverFailurePreservesNormalResult$7(LSSNeoGameTests.java:407) ~[%23134!/:?] {re:classloading}
-        at TRANSFORMER/lss@0.23.0/dev.vox.lss.networking.server.ChunkGenerationService.tick(ChunkGenerationService.java:249) ~[%23135!/:?] {re:classloading}
-        at TRANSFORMER/lsstest@1.0.0/dev.vox.lss.neoforge.gametest.LSSNeoGameTests.generationObserverFailurePreservesNormalResult(LSSNeoGameTests.java:415) ~[%23134!/:?] {re:classloading}
-        at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?] {}
-        at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?] {}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.gametest.framework.GameTestRegistry.lambda$turnMethodIntoConsumer$5(GameTestRegistry.java:157) ~[neoforge-21.1.267.jar%23132!/:?] {re:classloading}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.gametest.framework.TestFunction.run(TestFunction.java:40) ~[neoforge-21.1.267.jar%23132!/:?] {re:classloading}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.gametest.framework.GameTestInfo.startTest(GameTestInfo.java:162) ~[neoforge-21.1.267.jar%23132!/:?] {re:classloading,pl:accesstransformer:B}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.gametest.framework.GameTestInfo.tickInternal(GameTestInfo.java:124) ~[neoforge-21.1.267.jar%23132!/:?] {re:classloading,pl:accesstransformer:B}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.gametest.framework.GameTestInfo.tick(GameTestInfo.java:107) ~[neoforge-21.1.267.jar%23132!/:?] {re:classloading,pl:accesstransformer:B}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.gametest.framework.GameTestTicker.lambda$tick$0(GameTestTicker.java:39) ~[neoforge-21.1.267.jar%23132!/:?] {re:classloading}
-        at java.base/java.util.concurrent.CopyOnWriteArrayList.forEach(CopyOnWriteArrayList.java:891) ~[?:?] {}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.gametest.framework.GameTestTicker.tick(GameTestTicker.java:39) ~[neoforge-21.1.267.jar%23132!/:?] {re:classloading}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1055) ~[neoforge-21.1.267.jar%23132!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lss.neoforge.mixins.json:ServerStopCompletionHook from mod lss,pl:mixin:A}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:917) ~[neoforge-21.1.267.jar%23132!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lss.neoforge.mixins.json:ServerStopCompletionHook from mod lss,pl:mixin:A}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.gametest.framework.GameTestServer.tickServer(GameTestServer.java:168) ~[neoforge-21.1.267.jar%23132!/:?] {re:classloading}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:707) ~[neoforge-21.1.267.jar%23132!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lss.neoforge.mixins.json:ServerStopCompletionHook from mod lss,pl:mixin:A}
-        at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[neoforge-21.1.267.jar%23132!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lss.neoforge.mixins.json:ServerStopCompletionHook from mod lss,pl:mixin:A}
-        at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
-[23:12:44] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++_+++++++++                       ]
-[23:12:44] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedEntityMetadata:0' (1 tests)...
-[23:12:44] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++                       ]
-[23:12:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlySideStoreLifecycle:0' (1 tests)...
-[23:12:45] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++                      ]
-[23:12:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyCoordinatedRemoval:0' (1 tests)...
-[23:12:45] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++                     ]
-[23:12:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityStored:0' (1 tests)...
-[23:12:45] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++                    ]
-[23:12:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyOfflineInspectionSession:0' (1 tests)...
-[23:12:45] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++                   ]
-[23:12:45] [Server thread/WARN] [minecraft/RegionFile]: Region file /tmp/lss-offline-inspection-staging-16678411427411875210/.lss-offline-stage-2018055212459158029/world/region/r.0.0.mca has truncated header: 1
-[23:12:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityMutation:0' (1 tests)...
-[23:12:45] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++                  ]
-[23:12:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityWorkerGate:0' (1 tests)...
-[23:12:45] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++                 ]
-[23:12:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilPayload:0' (4 tests)...
-[23:12:45] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++                ]
-[23:12:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyPoiWorkerGate:0' (1 tests)...
-[23:12:45] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++            ]
-[23:12:45] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++            ]
-[23:12:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyBroadcast:0' (1 tests)...
-[23:12:45] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++           ]
-[23:12:46] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyLiveChunkMapRemoval:0' (1 tests)...
-[23:12:46] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++          ]
-[23:12:46] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityAdmission:0' (1 tests)...
-[23:12:46] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++++         ]
-[23:12:46] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStorage:0' (6 tests)...
-[23:12:46] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++        ]
-[23:12:46] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyOfflineWorldSessionLease:0' (1 tests)...
-[23:12:46] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++++++++  ]
-[23:12:46] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyTicketMutation:0' (1 tests)...
-[23:12:46] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++++++++++++ ]
-[23:12:46] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++++++++++]
-[23:12:46] [Server thread/INFO] [minecraft/GameTestServer]: ========= 48 GAME TESTS COMPLETE IN 8.466 s ======================
-[23:12:46] [Server thread/INFO] [minecraft/GameTestServer]: All 48 required tests passed :)
-[23:12:46] [Server thread/INFO] [minecraft/GameTestServer]: ====================================================
-[23:12:46] [Server thread/INFO] [LSS/]: Stopping LSS LOD generation admissions before final world save
-[23:12:46] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
-[23:12:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
-[23:12:46] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: test-mock-player lost connection: Server closed
-[23:12:46] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player left the game
-[23:12:46] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: test-mock-player lost connection: Server closed
-[23:12:46] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player left the game
-[23:12:46] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: test-mock-player lost connection: Server closed
-[23:12:46] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player left the game
-[23:12:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
-[23:12:46] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:overworld
-
-> Task :common:test
-
-> Task :neoforge:runGameTestServer
-[23:12:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_end
-[23:12:49] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_nether
-[23:12:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[23:12:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[23:12:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[23:12:49] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
-[23:12:49] [Server thread/INFO] [LSS/]: Stopping LSS LOD request processing service
-[23:12:50] [LSS Store Backfill/INFO] [LSS/]: Store backfill stopped: 13 regions, 68 deposited, 2822 skipped, 0 errors, 3 pauses
-[23:12:50] [Server thread/INFO] [minecraft/GameTestServer]: Game test server shutting down
-
-> Task :neoforge:assemble
-> Task :neoforge:vssJar
-> Task :neoforge:check
-> Task :neoforge:build
-
-[Incubating] Problems report is available at: file:///home/wdzizon/lod-server-support-lod-only/build/reports/problems/problems-report.html
-
-Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
-
-You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
-
-For more on this, please refer to https://docs.gradle.org/9.5.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
-
-BUILD SUCCESSFUL in 2m 53s
-25 actionable tasks: 25 executed
+UNALIGNED	copy=295636	original=295636	comparison=IDENTICAL	path=entities/r.11.-6.mca
+UNALIGNED	copy=361245	original=361245	comparison=IDENTICAL	path=entities/r.12.-6.mca
+UNALIGNED	copy=307950	original=307950	comparison=IDENTICAL	path=entities/r.13.-6.mca
+UNALIGNED	copy=291530	original=291530	comparison=IDENTICAL	path=entities/r.14.-6.mca
+UNALIGNED	copy=74426	original=74426	comparison=IDENTICAL	path=entities/r.15.-6.mca
+UNALIGNED	copy=12871	original=12871	comparison=IDENTICAL	path=entities/r.15.2.mca
+UNALIGNED	copy=33063	original=33063	comparison=IDENTICAL	path=entities/r.16.-6.mca
+UNALIGNED	copy=33513	original=33513	comparison=IDENTICAL	path=entities/r.16.2.mca
+UNALIGNED	copy=308323	original=308323	comparison=IDENTICAL	path=entities/r.17.-1.mca
+UNALIGNED	copy=13054	original=13054	comparison=IDENTICAL	path=entities/r.17.-5.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=entities/r.17.-6.mca
+UNALIGNED	copy=582504	original=582504	comparison=IDENTICAL	path=entities/r.17.0.mca
+UNALIGNED	copy=328314	original=328314	comparison=IDENTICAL	path=entities/r.17.1.mca
+UNALIGNED	copy=17161	original=17161	comparison=IDENTICAL	path=entities/r.17.2.mca
+UNALIGNED	copy=287309	original=287309	comparison=IDENTICAL	path=entities/r.18.-1.mca
+UNALIGNED	copy=234267	original=234267	comparison=IDENTICAL	path=entities/r.18.0.mca
+UNALIGNED	copy=181044	original=181044	comparison=IDENTICAL	path=entities/r.18.1.mca
+UNALIGNED	copy=8967	original=8967	comparison=IDENTICAL	path=entities/r.18.2.mca
+UNALIGNED	copy=184617	original=184617	comparison=IDENTICAL	path=entities/r.19.-1.mca
+UNALIGNED	copy=69926	original=69926	comparison=IDENTICAL	path=entities/r.19.-2.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=entities/r.19.0.mca
+UNALIGNED	copy=94979	original=94979	comparison=IDENTICAL	path=entities/r.20.-3.mca
+UNALIGNED	copy=180809	original=180809	comparison=IDENTICAL	path=entities/r.20.-4.mca
+UNALIGNED	copy=238364	original=238364	comparison=IDENTICAL	path=entities/r.20.-5.mca
+UNALIGNED	copy=521033	original=521033	comparison=IDENTICAL	path=entities/r.23.-4.mca
+UNALIGNED	copy=12906	original=12906	comparison=IDENTICAL	path=entities/r.24.-3.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=entities/r.24.-9.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=entities/r.26.-9.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.-1.-2.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.-1.1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.-2.-1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.-2.-2.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.-2.0.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.-2.1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.0.-2.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.0.1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.1.-1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.1.-2.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.1.0.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.1.1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.10.-5.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.10.-6.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.10.-7.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.11.-1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.11.-3.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.11.-4.mca
+UNALIGNED	copy=98433	original=98433	comparison=IDENTICAL	path=poi/r.11.-6.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.11.-7.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.11.0.mca
+UNALIGNED	copy=41091	original=41091	comparison=IDENTICAL	path=poi/r.12.-6.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.12.-7.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.12.0.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.13.-2.mca
+UNALIGNED	copy=32900	original=32900	comparison=IDENTICAL	path=poi/r.13.-6.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.13.-7.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.13.1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.13.2.mca
+UNALIGNED	copy=65669	original=65669	comparison=IDENTICAL	path=poi/r.14.-6.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.14.-7.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.14.2.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.15.-10.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.15.-11.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.15.-12.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.15.-13.mca
+UNALIGNED	copy=28824	original=28824	comparison=IDENTICAL	path=poi/r.15.-6.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.15.-7.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.15.-8.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.15.2.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.16.-11.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.16.-13.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.16.-7.mca
+UNALIGNED	copy=20607	original=20607	comparison=IDENTICAL	path=poi/r.16.2.mca
+UNALIGNED	copy=57477	original=57477	comparison=IDENTICAL	path=poi/r.17.-1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.17.-5.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.17.-6.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.17.2.mca
+UNALIGNED	copy=53379	original=53379	comparison=IDENTICAL	path=poi/r.18.-1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.18.-13.mca
+UNALIGNED	copy=106623	original=106623	comparison=IDENTICAL	path=poi/r.18.1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.18.2.mca
+UNALIGNED	copy=28805	original=28805	comparison=IDENTICAL	path=poi/r.19.-1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.19.-13.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.19.-4.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.19.0.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.19.1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.20.-1.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.20.-13.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.20.-2.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.20.-3.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.20.-8.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.20.0.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.21.-13.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.21.-2.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.21.-3.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.21.-6.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.22.-12.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.22.-3.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.22.-5.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.22.-9.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.23.-3.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.23.-9.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.23.10.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.23.11.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.23.12.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.23.13.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.24.-3.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.24.-9.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.25.-6.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.25.10.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.26.-8.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.26.-9.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.26.10.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.26.12.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.26.13.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.27.10.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.27.11.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.27.12.mca
+ALIGNED_BUT_SHORT	copy=0	original=0	comparison=IDENTICAL	path=poi/r.27.13.mca
+UNALIGNED	copy=512480	original=512480	comparison=IDENTICAL	path=region/r.10.-5.mca
+UNALIGNED	copy=1778557	original=1778557	comparison=IDENTICAL	path=region/r.10.-6.mca
+UNALIGNED	copy=539573	original=539573	comparison=IDENTICAL	path=region/r.10.-7.mca
+UNALIGNED	copy=2916670	original=2916670	comparison=IDENTICAL	path=region/r.11.-5.mca
+UNALIGNED	copy=12934993	original=12934993	comparison=IDENTICAL	path=region/r.11.-6.mca
+UNALIGNED	copy=1761324	original=1761324	comparison=IDENTICAL	path=region/r.11.-7.mca
+UNALIGNED	copy=12234389	original=12234389	comparison=IDENTICAL	path=region/r.12.-6.mca
+UNALIGNED	copy=1541203	original=1541203	comparison=IDENTICAL	path=region/r.12.-7.mca
+UNALIGNED	copy=10052111	original=10052111	comparison=IDENTICAL	path=region/r.13.-6.mca
+UNALIGNED	copy=987933	original=987933	comparison=IDENTICAL	path=region/r.13.-7.mca
+UNALIGNED	copy=9585233	original=9585233	comparison=IDENTICAL	path=region/r.14.-3.mca
+UNALIGNED	copy=10008573	original=10008573	comparison=IDENTICAL	path=region/r.14.-4.mca
+UNALIGNED	copy=9554381	original=9554381	comparison=IDENTICAL	path=region/r.14.-6.mca
+UNALIGNED	copy=663968	original=663968	comparison=IDENTICAL	path=region/r.14.-7.mca
+UNALIGNED	copy=10327226	original=10327226	comparison=IDENTICAL	path=region/r.15.-6.mca
+UNALIGNED	copy=381343	original=381343	comparison=IDENTICAL	path=region/r.15.-7.mca
+UNALIGNED	copy=2021907	original=2021907	comparison=IDENTICAL	path=region/r.15.2.mca
+UNALIGNED	copy=2375859	original=2375859	comparison=IDENTICAL	path=region/r.16.2.mca
+UNALIGNED	copy=11077039	original=11077039	comparison=IDENTICAL	path=region/r.17.-1.mca
+UNALIGNED	copy=6378424	original=6378424	comparison=IDENTICAL	path=region/r.17.-4.mca
+UNALIGNED	copy=4674136	original=4674136	comparison=IDENTICAL	path=region/r.17.-5.mca
+UNALIGNED	copy=2391952	original=2391952	comparison=IDENTICAL	path=region/r.17.2.mca
+UNALIGNED	copy=10326567	original=10326567	comparison=IDENTICAL	path=region/r.18.-1.mca
+UNALIGNED	copy=9431631	original=9431631	comparison=IDENTICAL	path=region/r.18.0.mca
+UNALIGNED	copy=10604564	original=10604564	comparison=IDENTICAL	path=region/r.18.1.mca
+UNALIGNED	copy=2519426	original=2519426	comparison=IDENTICAL	path=region/r.18.2.mca
+UNALIGNED	copy=13193979	original=13193979	comparison=IDENTICAL	path=region/r.19.-3.mca
+UNALIGNED	copy=9911267	original=9911267	comparison=IDENTICAL	path=region/r.19.-5.mca
+UNALIGNED	copy=1331617	original=1331617	comparison=IDENTICAL	path=region/r.20.-2.mca
+UNALIGNED	copy=10488577	original=10488577	comparison=IDENTICAL	path=region/r.20.-3.mca
+UNALIGNED	copy=139681	original=139681	comparison=IDENTICAL	path=region/r.21.-2.mca
+UNALIGNED	copy=1057185	original=1057185	comparison=IDENTICAL	path=region/r.21.-3.mca
+UNALIGNED	copy=1139702	original=1139702	comparison=IDENTICAL	path=region/r.22.-3.mca
+UNALIGNED	copy=1896592	original=1896592	comparison=IDENTICAL	path=region/r.23.-3.mca
+UNALIGNED	copy=906011	original=906011	comparison=IDENTICAL	path=region/r.24.-3.mca
