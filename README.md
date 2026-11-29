@@ -2,22 +2,21 @@ cd ~/lod-server-support-lod-only &&
 > git pull --ff-only origin feat/lod-only-preservation-1.21.1 &&
 > git log -1 --oneline &&
 > ./gradlew --console=plain :common:test :neoforge:test :neoforge:compileGametestJava :neoforge:runGameTestServer :neoforge:build
-remote: Enumerating objects: 44, done.
-remote: Counting objects: 100% (44/44), done.
-remote: Compressing objects: 100% (18/18), done.
-remote: Total 24 (delta 10), reused 0 (delta 0), pack-reused 0 (from 0)
-Unpacking objects: 100% (24/24), 5.84 KiB | 332.00 KiB/s, done.
+remote: Enumerating objects: 42, done.
+remote: Counting objects: 100% (42/42), done.
+remote: Compressing objects: 100% (17/17), done.
+remote: Total 23 (delta 9), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (23/23), 5.67 KiB | 305.00 KiB/s, done.
 From https://github.com/WDzizon/lod-server-support-lod-only
  * branch                feat/lod-only-preservation-1.21.1 -> FETCH_HEAD
-   15949749b..3961e2788  feat/lod-only-preservation-1.21.1 -> origin/feat/lod-only-preservation-1.21.1
-Updating 15949749b..3961e2788
+   3961e2788..638c0c2df  feat/lod-only-preservation-1.21.1 -> origin/feat/lod-only-preservation-1.21.1
+Updating 3961e2788..638c0c2df
 Fast-forward
- docs/planning/lod-only-preservation-plan.md                                 |  49 ++++++++++++++++-
- .../dev/vox/lss/neoforge/lodonly/LodOnlyOfflineChunkRetentionInspector.java | 107 ++++++++++++++++++++++++++++++++++--
- .../java/dev/vox/lss/neoforge/lodonly/LodOnlyOfflineWorldAnvilScanner.java  |   2 +-
- .../vox/lss/neoforge/lodonly/LodOnlyOfflineChunkRetentionInspectorTest.java |  86 +++++++++++++++++++++++++++++
- 4 files changed, 236 insertions(+), 8 deletions(-)
-3961e2788 (HEAD -> feat/lod-only-preservation-1.21.1, origin/feat/lod-only-preservation-1.21.1) Use complete root inventory for side-store coverage
+ docs/planning/lod-only-preservation-plan.md                                 | 71 +++++++++++++++++++++++++++++++++++--
+ .../dev/vox/lss/neoforge/lodonly/LodOnlyOfflineVisitEvidenceInspector.java  | 37 +++++++++++++++----
+ .../dev/vox/lss/neoforge/lodonly/LodOnlyOfflineWorldAnvilScannerTest.java   | 68 +++++++++++++++++++++++++++++++++++
+ 3 files changed, 168 insertions(+), 8 deletions(-)
+638c0c2df (HEAD -> feat/lod-only-preservation-1.21.1, origin/feat/lod-only-preservation-1.21.1) Page offline visit evidence lookups for large scans
 
 > Configure project :fabric
 Fabric Loom: 1.17.13
@@ -61,13 +60,13 @@ Targeting Minecraft '1.21.1' on a 'SERVER' platform
 
 > Task :neoforge:runGameTestServer
 WARN StatusConsoleListener Advanced terminal features are not available in this environment
-[13:50:29] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserverdev, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.267, --fml.neoFormVersion, 20240808.144430]
-[13:50:29] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: JVM identified as Ubuntu OpenJDK 64-Bit Server VM 21.0.13.1+2-1-24.04.1-Ubuntu
-[13:50:29] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Ubuntu; OS Linux arch amd64 version 6.18.40.1-microsoft-standard-WSL2
-[13:50:29] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserverdev
-[13:50:29] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/wdzizon/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%2398!/ Service=ModLauncher Env=SERVER
-[13:50:30] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
-[13:50:30] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]:
+[14:16:37] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserverdev, --gameDir, ., --fml.fmlVersion, 4.0.45, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.267, --fml.neoFormVersion, 20240808.144430]
+[14:16:37] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: JVM identified as Ubuntu OpenJDK 64-Bit Server VM 21.0.13.1+2-1-24.04.1-Ubuntu
+[14:16:37] [main/INFO] [cp.mo.mo.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 21.0.13.1 by Ubuntu; OS Linux arch amd64 version 6.18.40.1-microsoft-standard-WSL2
+[14:16:37] [main/INFO] [ne.ne.fm.lo.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserverdev
+[14:16:37] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/wdzizon/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/26d01f0567ab46e9ca0d2ed89d0ecc11aadbd433/sponge-mixin-0.16.4+mixin.0.8.7.jar%2398!/ Service=ModLauncher Env=SERVER
+[14:16:37] [main/INFO] [ne.ne.fm.lo.mo.lo.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[14:16:37] [main/INFO] [ne.ne.fm.lo.mo.ModDiscoverer/]:
      Mod List:
                 Name Version (Mod Id)
 
@@ -75,74 +74,75 @@ WARN StatusConsoleListener Advanced terminal features are not available in this 
                 LSS NeoForge GameTests 1.0.0 (lsstest)
                 Minecraft 1.21.1 (minecraft)
                 NeoForge 21.1.267 (neoforge)
-[13:50:30] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
-[13:50:30] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserverdev' with arguments [--gameDir, .]
-[13:50:32] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[13:50:39] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[13:50:39] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
-[13:50:39] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[13:50:39] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
-[13:50:39] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
-[13:50:39] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.267, for MC 1.21.1
-[13:50:40] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[13:50:40] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/wdzizon/lod-server-support-lod-only/neoforge/build/moddev/artifacts/neoforge-21.1.267.jar%23132!/assets/.mcassetsroot' uses unexpected schema
-[13:50:40] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/wdzizon/lod-server-support-lod-only/neoforge/build/moddev/artifacts/neoforge-21.1.267.jar%23132!/data/.mcassetsroot' uses unexpected schema
-[13:50:40] [main/INFO] [ne.ne.ne.ga.GameTestHooks/]: Enabled Gametest Namespaces: [lsstest]
-[13:50:41] [main/INFO] [minecraft/RecipeManager]: Loaded 1291 recipes
-[13:50:42] [main/INFO] [minecraft/AdvancementTree]: Loaded 1400 advancements
-[13:50:43] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
-[13:50:43] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
-[13:50:43] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 219 ms
-[13:50:43] [Server thread/INFO] [minecraft/GameTestServer]: Started game test server
-[13:50:43] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
-[13:50:44] [Server thread/INFO] [LSS/]: LOD-only durable archive ready: LOD-only archive: state=ready schema=2 queue=0/4096 visit_history=positive-only absence=unknown invalidations_pending=0 invalidation_jobs=0/0/0 invalidation_batches=0 archive_write_batches=0 invalidation_active=false invalidation_last_started_age_ms=-1 invalidation_last_completed_age_ms=-1 egress_invalidation_blocked=false egress_visit_publication_blocked=false archive_untrusted=false session_visits=0 session_visit_overflow=false session_invalidations=0 session_invalidation_overflow=false tracking_started_ms=1795927844004
-[13:50:44] [Server thread/INFO] [LSS/]: Starting LSS LOD request processing service
-[13:50:44] [Server thread/INFO] [LSS/]: LOD store active (driver=private/3.49.1.0). It stores served LOD bytes under <world>/lss-lod/ and, once fully warmed, occupies roughly as much space as the region files themselves. It is DERIVED data — deleting lss-lod/ is always safe. Set storage.lod_store.enabled to false and restart to disable; storage.lod_store.max_size_mib bounds its size after reload.
-[13:50:44] [Server thread/INFO] [LSS/]: Effective config: useNbtTranscode=true, diskReaderThreads=3, useCompressedColumns=true, useBackgroundReadSplit=true, useSelectiveNbtParse=true, maxConcurrentDiskReads=2
-[13:50:44] [LSS LOD Store SQLite/INFO] [LSS/]: LOD store sweep [minecraft:overworld]: 4 changed region(s), dropped 0 stale + 0 vanished-region row(s)
-[13:50:44] [LSS Store Backfill/INFO] [LSS/]: Store backfill: 97 region(s) to process, estimated ~60 MB of new deposits (uncapped)
-[13:50:44] [Server thread/INFO] [LSS/]: Dirty content filter: seeded 49 already-loaded chunk(s)
-[13:50:44] [Server thread/INFO] [minecraft/GameTestServer]: 48 tests are now running at position -10674719, -59, 4857652!
-[13:50:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilBatchInspection:0' (1 tests)...
-[13:50:45] [Server thread/INFO] [minecraft/GameTestServer]: [                                                ]
-[13:50:45] [Server thread/INFO] [minecraft/GameTestServer]: [                                                ]
-[13:50:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilMetadata:0' (4 tests)...
-[13:50:45] [Server thread/INFO] [minecraft/GameTestServer]: [+                                               ]
-[13:50:45] [Server thread/INFO] [minecraft/GameTestServer]: [+++                                             ]
-[13:50:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyPoiMutation:0' (1 tests)...
-[13:50:45] [Server thread/INFO] [minecraft/GameTestServer]: [+++++                                           ]
-[13:50:45] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyArchiveLifecycle:0' (1 tests)...
-[13:50:45] [Server thread/INFO] [minecraft/GameTestServer]: [++++++                                          ]
-[13:50:46] [Server thread/INFO] [minecraft/GameTestServer]: [++++++                                          ]
-[13:50:46] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 1 at (3.5, -60.0, 5.5)
-[13:50:46] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
-[13:50:46] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 2 at (7.5, -60.0, -2.5)
-[13:50:46] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
-[13:50:46] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlySideStoreCombined:0' (1 tests)...
-[13:50:46] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++                                         ]
-[13:50:46] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++                                         ]
-[13:50:46] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilNbt:0' (3 tests)...
-[13:50:47] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++                                        ]
-[13:50:47] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedPoiMetadata:0' (1 tests)...
-[13:50:47] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++                                     ]
-[13:50:47] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyChunkMapMutation:0' (1 tests)...
-[13:50:47] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++                                    ]
-[13:50:47] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'defaultBatch:0' (12 tests)...
-[13:50:48] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++                                   ]
-[13:50:51] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++                                ]
-[13:50:51] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 4 at (8.5, -60.0, -7.5)
-[13:50:51] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
-[13:50:51] [Server thread/INFO] [LSS/]: LSS handshake received from test-mock-player (protocol v20, capabilities=0)
-[13:50:51] [Server thread/INFO] [LSS/]: Player test-mock-player has no LOD consumer (caps=0), skipping LOD registration
-[13:50:51] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 5 at (1.5, -60.0, 6.5)
-[13:50:51] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
-[13:50:51] [Server thread/INFO] [LSS/]: LSS handshake received from test-mock-player (protocol v20, capabilities=1)
-[13:50:51] [Server thread/INFO] [LSS/]: Player test-mock-player registered for LSS LOD request processing (caps=1)
-[13:50:51] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 6 at (-6.5, -60.0, -7.5)
-[13:50:51] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
-[13:50:51] [Server thread/INFO] [LSS/]: LSS handshake received from test-mock-player (protocol v9999, capabilities=1)
-[13:50:51] [Server thread/WARN] [LSS/]: Player test-mock-player has incompatible LSS protocol version 9999 (server: 20), skipping LOD distribution
-[13:50:51] [Server thread/WARN] [LSS/]: Auxiliary snapshot eligibility inspection failed; normal LOD delivery continues without archiving
+[14:16:38] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[14:16:38] [main/INFO] [cp.mo.mo.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserverdev' with arguments [--gameDir, .]
+[14:16:39] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[14:16:46] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[14:16:46] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, location] and [teleport, targets] with inputs: [0.1 -0.5 .9, 0 0 0]
+[14:16:46] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, destination] and [teleport, targets] with inputs: [Player, 0123, @e, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[14:16:46] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets] and [teleport, destination] with inputs: [Player, 0123, dd12be42-52a9-4a91-a8a1-11c01849e498]
+[14:16:46] [main/WARN] [minecraft/Commands]: Ambiguity between arguments [teleport, targets, location] and [teleport, targets, destination] with inputs: [0.1 -0.5 .9, 0 0 0]
+[14:16:46] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.267, for MC 1.21.1
+[14:16:47] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[14:16:47] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/wdzizon/lod-server-support-lod-only/neoforge/build/moddev/artifacts/neoforge-21.1.267.jar%23132!/assets/.mcassetsroot' uses unexpected schema
+[14:16:47] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/wdzizon/lod-server-support-lod-only/neoforge/build/moddev/artifacts/neoforge-21.1.267.jar%23132!/data/.mcassetsroot' uses unexpected schema
+[14:16:47] [main/INFO] [ne.ne.ne.ga.GameTestHooks/]: Enabled Gametest Namespaces: [lsstest]
+[14:16:48] [main/INFO] [minecraft/RecipeManager]: Loaded 1291 recipes
+[14:16:49] [main/INFO] [minecraft/AdvancementTree]: Loaded 1400 advancements
+[14:16:50] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[14:16:50] [worldgen/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 2%
+[14:16:50] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 238 ms
+[14:16:50] [Server thread/INFO] [minecraft/GameTestServer]: Started game test server
+[14:16:50] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[14:16:50] [Server thread/INFO] [LSS/]: LOD-only durable archive ready: LOD-only archive: state=ready schema=2 queue=0/4096 visit_history=positive-only absence=unknown invalidations_pending=0 invalidation_jobs=0/0/0 invalidation_batches=0 archive_write_batches=0 invalidation_active=false invalidation_last_started_age_ms=-1 invalidation_last_completed_age_ms=-1 egress_invalidation_blocked=false egress_visit_publication_blocked=false archive_untrusted=false session_visits=0 session_visit_overflow=false session_invalidations=0 session_invalidation_overflow=false tracking_started_ms=1795929410664
+[14:16:50] [Server thread/INFO] [LSS/]: Starting LSS LOD request processing service
+[14:16:50] [Server thread/INFO] [LSS/]: LOD store active (driver=private/3.49.1.0). It stores served LOD bytes under <world>/lss-lod/ and, once fully warmed, occupies roughly as much space as the region files themselves. It is DERIVED data — deleting lss-lod/ is always safe. Set storage.lod_store.enabled to false and restart to disable; storage.lod_store.max_size_mib bounds its size after reload.
+[14:16:50] [Server thread/INFO] [LSS/]: Effective config: useNbtTranscode=true, diskReaderThreads=3, useCompressedColumns=true, useBackgroundReadSplit=true, useSelectiveNbtParse=true, maxConcurrentDiskReads=2
+[14:16:50] [LSS LOD Store SQLite/INFO] [LSS/]: LOD store sweep [minecraft:overworld]: 1 changed region(s), dropped 0 stale + 0 vanished-region row(s)
+[14:16:50] [LSS Store Backfill/INFO] [LSS/]: Store backfill: 100 region(s) to process, estimated ~61 MB of new deposits (uncapped)
+[14:16:51] [Server thread/INFO] [LSS/]: Dirty content filter: seeded 49 already-loaded chunk(s)
+[14:16:51] [Server thread/INFO] [minecraft/GameTestServer]: 48 tests are now running at position -10462919, -59, 10194145!
+[14:16:51] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilBatchInspection:0' (1 tests)...
+[14:16:51] [Server thread/INFO] [minecraft/GameTestServer]: [                                                ]
+[14:16:51] [Server thread/INFO] [minecraft/GameTestServer]: [                                                ]
+[14:16:51] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilMetadata:0' (4 tests)...
+[14:16:51] [Server thread/INFO] [minecraft/GameTestServer]: [+                                               ]
+[14:16:51] [Server thread/INFO] [minecraft/GameTestServer]: [++                                              ]
+[14:16:51] [Server thread/INFO] [minecraft/GameTestServer]: [++                                              ]
+[14:16:51] [Server thread/INFO] [minecraft/GameTestServer]: [++                                              ]
+[14:16:51] [Server thread/INFO] [minecraft/GameTestServer]: [++                                              ]
+[14:16:51] [Server thread/INFO] [minecraft/GameTestServer]: [++                                              ]
+[14:16:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyPoiMutation:0' (1 tests)...
+[14:16:52] [Server thread/INFO] [minecraft/GameTestServer]: [+++++                                           ]
+[14:16:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyArchiveLifecycle:0' (1 tests)...
+[14:16:52] [Server thread/INFO] [minecraft/GameTestServer]: [++++++                                          ]
+[14:16:52] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 1 at (7.5, -60.0, 9.5)
+[14:16:52] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
+[14:16:52] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 2 at (5.5, -60.0, 10.5)
+[14:16:52] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
+[14:16:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlySideStoreCombined:0' (1 tests)...
+[14:16:52] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++                                         ]
+[14:16:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilNbt:0' (3 tests)...
+[14:16:53] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++                                        ]
+[14:16:53] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedPoiMetadata:0' (1 tests)...
+[14:16:53] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++                                     ]
+[14:16:53] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyChunkMapMutation:0' (1 tests)...
+[14:16:53] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++                                    ]
+[14:16:53] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'defaultBatch:0' (12 tests)...
+[14:16:53] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++                                   ]
+[14:16:53] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 4 at (1.5, -60.0, -6.5)
+[14:16:53] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
+[14:16:53] [Server thread/INFO] [LSS/]: LSS handshake received from test-mock-player (protocol v20, capabilities=0)
+[14:16:53] [Server thread/INFO] [LSS/]: Player test-mock-player has no LOD consumer (caps=0), skipping LOD registration
+[14:16:53] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 5 at (-5.5, -60.0, -7.5)
+[14:16:53] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
+[14:16:53] [Server thread/INFO] [LSS/]: LSS handshake received from test-mock-player (protocol v20, capabilities=1)
+[14:16:53] [Server thread/INFO] [LSS/]: Player test-mock-player registered for LSS LOD request processing (caps=1)
+[14:16:53] [Server thread/INFO] [minecraft/PlayerList]: test-mock-player[embedded] logged in with entity id 6 at (-6.5, -60.0, -4.5)
+[14:16:53] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player joined the game
+[14:16:53] [Server thread/INFO] [LSS/]: LSS handshake received from test-mock-player (protocol v9999, capabilities=1)
+[14:16:53] [Server thread/WARN] [LSS/]: Player test-mock-player has incompatible LSS protocol version 9999 (server: 20), skipping LOD distribution
+[14:16:53] [Server thread/WARN] [LSS/]: Auxiliary snapshot eligibility inspection failed; normal LOD delivery continues without archiving
 java.lang.IllegalStateException: synthetic metadata observer failure
         at TRANSFORMER/lsstest@1.0.0/dev.vox.lss.neoforge.gametest.LSSNeoGameTests.lambda$generationObserverFailurePreservesNormalResult$7(LSSNeoGameTests.java:407) ~[%23134!/:?] {re:classloading}
         at TRANSFORMER/lss@0.23.0/dev.vox.lss.networking.server.ChunkGenerationService.tick(ChunkGenerationService.java:249) ~[%23135!/:?] {re:classloading}
@@ -163,62 +163,65 @@ java.lang.IllegalStateException: synthetic metadata observer failure
         at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:707) ~[neoforge-21.1.267.jar%23132!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lss.neoforge.mixins.json:ServerStopCompletionHook from mod lss,pl:mixin:A}
         at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[neoforge-21.1.267.jar%23132!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:lss.neoforge.mixins.json:ServerStopCompletionHook from mod lss,pl:mixin:A}
         at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {}
-[13:50:51] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedEntityMetadata:0' (1 tests)...
-[13:50:51] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++                       ]
-[13:50:51] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlySideStoreLifecycle:0' (1 tests)...
-[13:50:51] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++                      ]
-[13:50:51] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyCoordinatedRemoval:0' (1 tests)...
-[13:50:51] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++                     ]
-[13:50:51] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityStored:0' (1 tests)...
-[13:50:51] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++                    ]
-[13:50:51] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyOfflineInspectionSession:0' (1 tests)...
-[13:50:51] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++                   ]
-[13:50:51] [Server thread/WARN] [minecraft/RegionFile]: Region file /tmp/lss-offline-inspection-staging-6793790918185139843/.lss-offline-stage-1722873448561672217/region/r.0.0.mca has truncated header: 1
-[13:50:51] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityMutation:0' (1 tests)...
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++                  ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityWorkerGate:0' (1 tests)...
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++                 ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilPayload:0' (4 tests)...
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++                ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++                ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyPoiWorkerGate:0' (1 tests)...
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++            ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyBroadcast:0' (1 tests)...
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++           ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyLiveChunkMapRemoval:0' (1 tests)...
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++          ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityAdmission:0' (1 tests)...
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++++         ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStorage:0' (6 tests)...
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++        ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyOfflineWorldSessionLease:0' (1 tests)...
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++++++++  ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyTicketMutation:0' (1 tests)...
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++++++++++++ ]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++++++++++]
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: ========= 48 GAME TESTS COMPLETE IN 8.088 s ======================
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: All 48 required tests passed :)
-[13:50:52] [Server thread/INFO] [minecraft/GameTestServer]: ====================================================
-[13:50:52] [Server thread/INFO] [LSS/]: Stopping LSS LOD generation admissions before final world save
-[13:50:52] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
-[13:50:52] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
-[13:50:52] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: test-mock-player lost connection: Server closed
-[13:50:52] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player left the game
-[13:50:52] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: test-mock-player lost connection: Server closed
-[13:50:52] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player left the game
-[13:50:52] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: test-mock-player lost connection: Server closed
-[13:50:52] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player left the game
-[13:50:52] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
-[13:50:53] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:overworld
-[13:50:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_nether
-[13:50:56] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_end
-[13:50:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
-[13:50:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
-[13:50:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
-[13:50:56] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
-[13:50:56] [Server thread/INFO] [LSS/]: Stopping LSS LOD request processing service
-[13:50:56] [LSS Store Backfill/INFO] [LSS/]: Store backfill stopped: 5 regions, 1 deposited, 1121 skipped, 0 errors, 1 pauses
-[13:50:56] [Server thread/INFO] [minecraft/GameTestServer]: Game test server shutting down
+[14:16:53] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++_++++++++                        ]
+[14:16:56] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedEntityMetadata:0' (1 tests)...
+[14:16:56] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++                       ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlySideStoreLifecycle:0' (1 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++                      ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++                      ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyCoordinatedRemoval:0' (1 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++                     ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityStored:0' (1 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++                    ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyOfflineInspectionSession:0' (1 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++                   ]
+[14:16:57] [Server thread/WARN] [minecraft/RegionFile]: Region file /tmp/lss-offline-inspection-staging-10625057567777409578/.lss-offline-stage-113881112933093971/region/r.0.0.mca has truncated header: 1
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityMutation:0' (1 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++                  ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityWorkerGate:0' (1 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++                 ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStagedAnvilPayload:0' (4 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++                ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyPoiWorkerGate:0' (1 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++            ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyBroadcast:0' (1 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++           ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyLiveChunkMapRemoval:0' (1 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++          ]
+[14:16:57] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyEntityAdmission:0' (1 tests)...
+[14:16:57] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++++         ]
+[14:16:58] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++++         ]
+[14:16:58] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyStorage:0' (6 tests)...
+[14:16:58] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++        ]
+[14:16:58] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyOfflineWorldSessionLease:0' (1 tests)...
+[14:16:58] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++++++++  ]
+[14:16:58] [Server thread/INFO] [minecraft/GameTestRunner]: Running test batch 'lodOnlyTicketMutation:0' (1 tests)...
+[14:16:58] [Server thread/INFO] [minecraft/GameTestServer]: [+++++++++++++++++++++++++++++++++++++++++++++++ ]
+[14:16:58] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++++++++++]
+[14:16:58] [Server thread/INFO] [minecraft/GameTestServer]: [++++++++++++++++++++++++++++++++++++++++++++++++]
+[14:16:58] [Server thread/INFO] [minecraft/GameTestServer]: ========= 48 GAME TESTS COMPLETE IN 7.382 s ======================
+[14:16:58] [Server thread/INFO] [minecraft/GameTestServer]: All 48 required tests passed :)
+[14:16:58] [Server thread/INFO] [minecraft/GameTestServer]: ====================================================
+[14:16:58] [Server thread/INFO] [LSS/]: Stopping LSS LOD generation admissions before final world save
+[14:16:58] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[14:16:58] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[14:16:58] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: test-mock-player lost connection: Server closed
+[14:16:58] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player left the game
+[14:16:58] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: test-mock-player lost connection: Server closed
+[14:16:58] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player left the game
+[14:16:58] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: test-mock-player lost connection: Server closed
+[14:16:58] [Server thread/INFO] [minecraft/MinecraftServer]: test-mock-player left the game
+[14:16:58] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[14:16:58] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:overworld
+[14:17:02] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_end
+[14:17:02] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[Test Level]'/minecraft:the_nether
+[14:17:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:17:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:17:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:17:02] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:17:02] [Server thread/INFO] [LSS/]: Stopping LSS LOD request processing service
+[14:17:02] [LSS Store Backfill/INFO] [LSS/]: Store backfill stopped: 9 regions, 50 deposited, 1594 skipped, 0 errors, 8 pauses
+[14:17:02] [Server thread/INFO] [minecraft/GameTestServer]: Game test server shutting down
 
 > Task :neoforge:assemble
 > Task :neoforge:check
@@ -233,5 +236,5 @@ You can use '--warning-mode all' to show the individual deprecation warnings and
 
 For more on this, please refer to https://docs.gradle.org/9.5.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
 
-BUILD SUCCESSFUL in 40s
+BUILD SUCCESSFUL in 34s
 25 actionable tasks: 6 executed, 19 up-to-date
