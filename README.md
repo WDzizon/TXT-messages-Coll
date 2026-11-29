@@ -317,3 +317,107 @@ For more on this, please refer to https://docs.gradle.org/9.5.1/userguide/comman
 
 BUILD SUCCESSFUL in 2m 57s
 25 actionable tasks: 25 executed
+wdzizon@DESKTOP-LS6DH9N:~/lod-server-support-lod-only$ cd ~/lod-server-support-lod-only &&
+> git pull --ff-only origin feat/lod-only-preservation-1.21.1 &&
+> git log -1 --oneline &&
+> ./gradlew --console=plain --rerun-tasks :common:test :neoforge:test :neoforge:compileGametestJava :neoforge:runGameTestServer :neoforge:build
+remote: Enumerating objects: 86, done.
+remote: Counting objects: 100% (86/86), done.
+remote: Compressing objects: 100% (42/42), done.
+remote: Total 58 (delta 22), reused 0 (delta 0), pack-reused 0 (from 0)
+Unpacking objects: 100% (58/58), 13.62 KiB | 50.00 KiB/s, done.
+From https://github.com/WDzizon/lod-server-support-lod-only
+ * branch                feat/lod-only-preservation-1.21.1 -> FETCH_HEAD
+   37057a9aa..48ce7fddb  feat/lod-only-preservation-1.21.1 -> origin/feat/lod-only-preservation-1.21.1
+Updating 37057a9aa..48ce7fddb
+Fast-forward
+ common/src/main/java/dev/vox/lss/common/lodonly/LodOnlyWorldStagingCopier.java           | 438 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-----
+ common/src/test/java/dev/vox/lss/common/lodonly/LodOnlyWorldStagingCopierTest.java       |  51 ++++++++++
+ docs/planning/lod-only-preservation-plan.md                                              |  51 ++++++++++
+ neoforge/src/main/java/dev/vox/lss/neoforge/lodonly/LodOnlyOfflineScanIndex.java         |  15 ++-
+ neoforge/src/main/java/dev/vox/lss/neoforge/lodonly/LodOnlyOfflineWorldAnvilScanner.java |   4 +-
+ neoforge/src/main/java/dev/vox/lss/neoforge/lodonly/LodOnlyStagedAnvilBatchReader.java   | 182 +++++++++++++++++----------------
+ neoforge/src/main/java/dev/vox/lss/neoforge/lodonly/LodOnlyStagedAnvilReader.java        |  26 +----
+ 7 files changed, 630 insertions(+), 137 deletions(-)
+48ce7fddb (HEAD -> feat/lod-only-preservation-1.21.1, origin/feat/lod-only-preservation-1.21.1) Preserve staging receipt API compatibility
+
+> Configure project :fabric
+Fabric Loom: 1.17.13
+
+> Configure project :sponge
+SpongePowered Plugin 'GRADLE' Toolset Version '2.3.0'
+Targeting Minecraft '1.21.1' on a 'SERVER' platform
+
+> Task :common:compileJava
+/home/wdzizon/lod-server-support-lod-only/common/src/main/java/dev/vox/lss/common/lodonly/LodOnlyWorldStagingCopier.java:463: error: local variables referenced from an inner class must be final or effectively final
+                        staged.addReceipt(new FileReceipt(slash(relative), expected.size(), hash));
+                        ^
+Note: /home/wdzizon/lod-server-support-lod-only/common/src/main/java/dev/vox/lss/common/config/LegacySettingsMigration.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+1 error
+
+> Task :common:compileJava FAILED
+
+> Task :neoforge:createMinecraftArtifacts
+Loaded 131 artifacts from /home/wdzizon/lod-server-support-lod-only/neoforge/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+*** Started working on downloadJson
+ ✓ Completed downloadJson in 0.04s
+*** Started working on downloadClientMappings
+*** Started working on downloadClient
+*** Started working on downloadServer
+ ✓ Completed downloadClientMappings in 0.05s
+ ✓ Completed downloadClient in 0.05s
+ ✓ Completed downloadServer in 0.05s
+*** Started working on mergeMappings
+ ♻ Used cache of mergeMappings in 0.01s
+*** Started working on stripClient
+ ♻ Used cache of stripClient in 0.00s
+*** Started working on extractServer
+ ♻ Used cache of extractServer in 0.00s
+*** Started working on stripServer
+ ♻ Used cache of stripServer in 0.00s
+*** Started working on merge
+ ♻ Used cache of merge in 0.00s
+*** Started working on rename
+ ♻ Used cache of rename in 0.00s
+*** Started working on decompile
+ ♻ Used cache of decompile in 0.00s
+*** Started working on inject
+ ♻ Used cache of inject in 0.00s
+*** Started working on patch
+ ♻ Used cache of patch in 0.00s
+*** Started working on applyNeoforgePatches
+ ♻ Used cache of applyNeoforgePatches in 0.00s
+*** Started working on transformSources
+ ♻ Used cache of transformSources in 0.00s
+*** Started working on recompile
+ ♻ Used cache of recompile in 0.01s
+*** Started working on sourcesWithNeoForge
+ ♻ Used cache of sourcesWithNeoForge in 0.00s
+*** Started working on compiledWithNeoForge
+ ♻ Used cache of compiledWithNeoForge in 0.00s
+*** Started working on sourcesAndCompiledWithNeoForge
+ ♻ Used cache of sourcesAndCompiledWithNeoForge in 0.00s
+Total runtime: 4.86s
+
+
+[Incubating] Problems report is available at: file:///home/wdzizon/lod-server-support-lod-only/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':common:compileJava' (registered by plugin class 'org.gradle.api.plugins.JavaBasePlugin').
+> Compilation failed; see the compiler output below.
+  Note: /home/wdzizon/lod-server-support-lod-only/common/src/main/java/dev/vox/lss/common/config/LegacySettingsMigration.java uses or overrides a deprecated API.
+  /home/wdzizon/lod-server-support-lod-only/common/src/main/java/dev/vox/lss/common/lodonly/LodOnlyWorldStagingCopier.java:463: error: local variables referenced from an inner class must be final or effectively final
+                          staged.addReceipt(new FileReceipt(slash(relative), expected.size(), hash));
+                          ^
+  Note: Recompile with -Xlint:deprecation for details.
+  1 error
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+
+BUILD FAILED in 12s
+2 actionable tasks: 2 executed
