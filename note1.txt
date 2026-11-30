@@ -1,362 +1,1611 @@
-===== 현재 서버 mods =====
-파일 수: 176
-aerocopycats-1.1.1.jar (0.01 MB)
-aeronautics_blast_physics-0.1.0.jar (0.01 MB)
-aeronauticscompat-1.1.3.jar (0.04 MB)
-aeroworks-1.5.0.jar (0.75 MB)
-alltheleaks-1.1.16-1.21.1-neoforge.jar (0.55 MB)
-almostunified-neoforge-1.21.1-1.4.2.jar (0.28 MB)
-alternate_current-mc1.21-1.9.0.jar (0.05 MB)
-amendments-1.21-2.3.1-neoforge.jar (1.18 MB)
-appleskin-neoforge-mc1.21-3.0.9.jar (0.07 MB)
-architectury-13.0.12-neoforge.jar (0.56 MB)
-ArmorPoser-neoforge-1.21.1-6.2.4.jar (0.12 MB)
-ash_api-neoforge-21.1.1.jar (0.03 MB)
-asynclogger-2.2.3+1.21.1-neoforge.jar (0.56 MB)
-azimuth-1.4.10.jar (0.14 MB)
-baguettelib-1.21.1-NeoForge-2.0.7.jar (0.08 MB)
-better-compatability-checker-neoforge-21.1.8.jar (0.02 MB)
-biomespy-neoforge-1.21.1-1.3.3.jar (0.04 MB)
-bits_n_bobs-2.3.5.jar (2.32 MB)
-boatiview-neoforge-0.0.6-1.21.1.jar (0.05 MB)
-byepregen-1.21.1-1.1.3.4.jar (0.87 MB)
-c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar (3.55 MB)
-cc-tweaked-1.21.1-forge-1.120.2.jar (2.98 MB)
-cerulean-neoforge-1.0.0-1.21.1.jar (0.32 MB)
-chunksending-1.21-4.1.jar (0.03 MB)
-Chunky-NeoForge-1.4.23.jar (0.32 MB)
-climbable_ropes-2.2.3.jar (0.10 MB)
-cloth-config-15.0.140-neoforge.jar (1.11 MB)
-Clumps-neoforge-1.21.1-19.0.0.1.jar (0.02 MB)
-coastersengineered-1.21.1-1.1.1.jar (0.51 MB)
-compactflap-neoforge-1.21.1-1.0.4.1.jar (0.14 MB)
-connector-2.0.0-beta.17+1.21.1-full.jar (4.36 MB)
-Controlling-neoforge-1.21.1-19.0.5.jar (0.07 MB)
-copycats-3.0.11-mc.1.21.1-neoforge.jar (1.72 MB)
-coroutil-neoforge-1.21.0-1.3.9.jar (0.06 MB)
-cosmeticarmorreworked-1.21.1-v1-neoforge.jar (0.09 MB)
-create-1.21.1-6.0.10.jar (18.24 MB)
-create-access-denied-0.0.4+c6.0.10.mc1.21.1.jar (0.09 MB)
-create-aeronautics-bundled-1.21.1-1.3.3.jar (31.60 MB)
-create-aeronautics-lift-patch-1.1.0.jar (0.01 MB)
-Create-Encased-1.21.1-1.10.1-fix1.jar (3.24 MB)
-create-enchantment-industry-2.4.2.jar (1.22 MB)
-create-frogport-reworked-1.0.1.jar (0.28 MB)
-create-shufflefilter-2.2.0-neo.jar (0.21 MB)
-create-stockmarket-1.1.1+mc1.21.1.jar (0.44 MB)
-create-stuff-additions1.21.1_v2.1.4b.jar (1.28 MB)
-create_aero_radar-0.1.1-1.21.1.jar (0.15 MB)
-create_aeronautics_toolgun-0.3.9.jar (1.88 MB)
-create_aeronautics_transmission_linkage-0.2.9.jar (0.70 MB)
-create_connected-1.3.3-mc1.21.1.jar (6.47 MB)
-create_flight_control-neoforge-0.8.5.jar (5.82 MB)
-create_oxidized-0.1.3.jar (0.12 MB)
-create_package_tooltip-1.2.jar (0.02 MB)
-create_pattern_schematics-2.0.10.jar (0.21 MB)
-create_power_loader-2.0.5-mc1.21.1.jar (0.42 MB)
-create_radar-5.1.3-1.21.1.jar (5.47 MB)
-create_sa_curios_jetpacks-neoforge-1.21.1-1.2.4.jar (0.04 MB)
-create_sophback_compat-1.0.jar (0.65 MB)
-create_submarine-3.4.8.jar (11.86 MB)
-create_tweaked_controllers-1.21.1-1.2.7.jar (0.29 MB)
-create_vibrant_vaults-0.3.2.jar (2.56 MB)
-createaddoncompatibility-neoforge-1.21.1-1.0.0.jar (0.15 MB)
-createaeronauticscurios-neoforge-1.21.1-2.3.jar (0.04 MB)
-createbigcannons-5.11.7+mc.1.21.1.jar (3.60 MB)
-createcobblestone-1.5.1+neoforge-1.21.1-160.jar (0.55 MB)
-createdeco-2.1.3.jar (3.17 MB)
-createdieselgenerators-1.21.1-1.3.16.jar (3.01 MB)
-CreateDragonsPlus-1.11.9.jar (1.04 MB)
-createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar (0.55 MB)
-createframed-1.21.1-1.8.2.jar (2.74 MB)
-createliquidfuel-3.0.0-1.21.1.jar (0.02 MB)
-createnuclear-2.0.2-neoforge.jar (8.16 MB)
-createpropulsion-1.1.5.jar (1.63 MB)
-createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar (4.46 MB)
-createredstonelinkgui-1.21.1-1.9.2.jar (0.23 MB)
-CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar (1.18 MB)
-cristellib-neoforge-1.21.1-3.1.7.jar (0.56 MB)
-crotachat-1.0.0.jar (0.02 MB)
-cupboard-1.21.1-4.2.jar (0.03 MB)
-curios-neoforge-9.6.1-1.21.1.jar (0.39 MB)
-deployer-1.0.0.jar (1.98 MB)
-Design-n-Decor-1.21.1-2.2b.jar (6.04 MB)
-diegesis-neoforge-1.21.1-1.0.0-beta.19.4.jar (1.21 MB)
-dragonlib-3.0.29+mc1.21.1-neoforge.jar (2.02 MB)
-drivebysable-r2.1.0.jar (2.03 MB)
-easy-villagers-neoforge-1.21.1-1.1.49.jar (0.44 MB)
-electroenergetics-1.21.1-1.1.4.jar (4.55 MB)
-explosiveenhancement-neoforge-1.21.1-1.2.0.jar (0.09 MB)
-exposure-neoforge-1.21.1-1.9.21.jar (2.10 MB)
-extra_gauges-2.2.0.jar (1.04 MB)
-FarmersDelight-1.21.1-1.3.4.jar (3.01 MB)
-fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar (0.01 MB)
-fastasyncworldsave-1.21-2.6.jar (0.01 MB)
-FastFurnace-1.21.1-9.0.1.jar (0.00 MB)
-FastSuite-1.21.1-6.0.7.jar (0.03 MB)
-FastWorkbench-1.21.1-9.1.3.jar (0.03 MB)
-ferritecore-7.0.3-neoforge.jar (0.12 MB)
-forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar (5.35 MB)
-fzzy_config-0.7.7+fix1+1.21+neoforge.jar (2.28 MB)
-gadgets-and-gizmos-bundled-2.0-pre-release-4.jar (34.78 MB)
-geckolib-neoforge-1.21.1-4.9.5.jar (0.61 MB)
-immersive_paintings-neoforge-1.21.1-0.8.1.jar (5.29 MB)
-Jade-1.21.1-NeoForge-15.10.6.jar (0.69 MB)
-jasione-1.0.9+1.21.1-neoforge.jar (0.71 MB)
-jei-1.21.1-neoforge-19.76.1.482.jar (6.77 MB)
-kotlinforforge-5.13.0-all.jar (7.02 MB)
-krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar (0.97 MB)
-larion-neoforge-1.21.1-4.3.0.jar (0.08 MB)
-leaky-1.21-3.8.jar (0.04 MB)
-lever-drugster-1.8.8.jar (0.46 MB)
-linearbearing-1.2.6.jar (0.14 MB)
-lithium-neoforge-0.15.4+mc1.21.1.jar (0.74 MB)
-loconautics-0.1.4BETA.jar (5.04 MB)
-lucis-1.21.1-1.0.2.jar (0.15 MB)
-mezz_config-1.21.1-neoforge-0.7.1-standalone.jar (0.33 MB)
-modernfix-neoforge-5.28.0-mc1.21.1.jar (0.61 MB)
-moonlight-1.21.1-3.8.5-neoforge.jar (2.22 MB)
-NaturesCompass-1.21.1-3.4.0-neoforge.jar (0.21 MB)
-packetfixer-3.3.1-1.20.5-1.21.X-merged.jar (0.04 MB)
-Placebo-1.21.1-9.9.4.jar (0.31 MB)
-Platform-neoforge-1.21.1-1.4.2.jar (0.53 MB)
-polymorph-neoforge-1.1.0+1.21.1.jar (0.17 MB)
-puzzleslib-v21.1.66-mc1.21.1+neoforge.jar (1.38 MB)
-quick-pack-neoforge-1.5.2-1.21.1.jar (0.02 MB)
-ragdoll_corpse-1.21.1-0.3.0.jar (0.84 MB)
-ragdoll_reactions-1.21.1-0.7.0.jar (0.22 MB)
-ragdollpushmod-1.1.jar (0.01 MB)
-railways-0.2.1+neoforge-mc1.21.1.jar (11.56 MB)
-recipeessentials-1.21.1-4.7.jar (0.04 MB)
-resourcefulconfig-neoforge-1.21-3.0.11.jar (0.33 MB)
-ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar (0.07 MB)
-rubberworks-neoforge-1.21.1-1.1.4.jar (0.25 MB)
-sable-dynamic-lights-1.21.1-1.0.0.jar (0.05 MB)
-sable-neoforge-1.21.1-2.0.6.jar (12.38 MB)
-sable_player_ragdoll-1.21.1-0.7.5.jar (1.40 MB)
-sable_sa_compat-1.0.4.jar (0.03 MB)
-sablecleanup-0.3.0.jar (0.16 MB)
-sablephysicscompat-1.3.0.jar (0.02 MB)
-Scribble-1.5.1+mc1.21-neoforge.jar (0.08 MB)
-Searchables-neoforge-1.21.1-1.0.2.jar (0.07 MB)
-servercore-neoforge-1.5.19+1.21.1.jar (1.39 MB)
-simulatedcoasters-0.1.6.jar (1.82 MB)
-sliceanddice-4.3.4-neoforge.jar (1.29 MB)
-smoothchunk-1.21-4.4.jar (0.02 MB)
-snassets-1.0.3.jar (34.13 MB)
-sophisticatedairtank-1.1.0-1.21.1.jar (0.11 MB)
-sophisticatedbackpacks-1.21.1-3.26.23.2263.jar (1.21 MB)
-sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar (0.09 MB)
-sophisticatedcore-1.21.1-1.5.43.2504.jar (1.77 MB)
-sound-physics-remastered-neoforge-1.21.1-1.5.2.jar (0.19 MB)
-spark-1.10.124-neoforge.jar (3.47 MB)
-SSRD-1.8.5-1.21.1.jar (0.07 MB)
-Stam1oCreateTweaks-1.0.8+1.21.1-Neo.jar (0.17 MB)
-StrawStatues-v21.1.0-1.21.1-NeoForge.jar (0.30 MB)
-structure_layout_optimizer-neoforge-1.0.13.jar (0.09 MB)
-structureessentials-1.21.1-5.1.jar (0.06 MB)
-struts-1.3.1.jar (0.21 MB)
-supplementaries-1.21.1-4.1.4-neoforge.jar (13.30 MB)
-threadtweak-1.21.1-NeoForge-1.0.0.jar (0.02 MB)
-touch_n_motion_neoforge_1.21.1_1.0.5.jar (1.06 MB)
-tracks_plus-1.0.6b7.jar (0.59 MB)
-tradeworks-1.0.7.jar (1.56 MB)
-treeplacer-neoforge-1.21.1-2.2.0.jar (0.03 MB)
-tt20-0.9.3-mc1.21.1-neoforge.jar (0.66 MB)
-txnilib-neoforge-1.0.24-1.21.1.jar (5.99 MB)
-VanillaBackport-neoforge-1.21.1-1.2.2.jar (60.91 MB)
-vista-1.21.1-5.6.10-neoforge.jar (5.62 MB)
-voicechat-neoforge-1.21.1-2.6.22.jar (4.69 MB)
-voxy-server-side-neoforge.jar (13.94 MB)
-VS-Sable-HoseConnectors-0.2.2-1.21.1.jar (1.99 MB)
-wakes-1.21.1-NeoForge-1.4.1.jar (0.21 MB)
-watut-neoforge-1.21.0-1.2.7.jar (0.41 MB)
-wwoo-neoforge-2.6.7.jar (5.50 MB)
-xaerominimap-neoforge-1.21.1-26.6.0.jar (2.09 MB)
-xaeroworldmap-neoforge-1.21.1-1.47.0.jar (1.36 MB)
-yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar (1.07 MB)
-zfastnoise-1.0.13+1.21.1+neoforge.jar (0.04 MB)
+CROTA CLOUD FILE INVENTORY
+Generated: 2026-11-30 15:45:11
+User home: /home/wjdtmddnjs129f
 
-===== 비활성화 모드 =====
-파일 수: 2
-shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar (0.36 MB)
-Voxy SeedGen 0.3.1 1.21.1 NeoForge.jar (1.30 MB)
+==========================================================================================
+ROOT: /home/wjdtmddnjs129f
+==========================================================================================
+[DIR] /home/wjdtmddnjs129f/.cache
+[DIR] /home/wjdtmddnjs129f/.ssh
+[DIR] /home/wjdtmddnjs129f/crota-test
+[FILE] /home/wjdtmddnjs129f/.bash_history | 10.98 KB | 2026-11-30 13:13:46
+[FILE] /home/wjdtmddnjs129f/.bash_logout | 220.00 B | 2024-03-31 08:41:03
+[FILE] /home/wjdtmddnjs129f/.bashrc | 3.68 KB | 2024-03-31 08:41:03
+[FILE] /home/wjdtmddnjs129f/.profile | 807.00 B | 2024-03-31 08:41:03
+[FILE] /home/wjdtmddnjs129f/crota-asynclogger-20261128-175027.zip | 1.45 KB | 2026-11-28 08:52:40
+  --- ZIP CONTENTS: crota-asynclogger-20261128-175027.zip ---
+  config\asynclogger.toml (2.41 KB)
+  config\asynclogger\default.toml (395.00 B)
+[FILE] /home/wjdtmddnjs129f/crota-asynclogger-fixed.zip | 1.45 KB | 2026-11-28 09:10:16
+  --- ZIP CONTENTS: crota-asynclogger-fixed.zip ---
+  config\asynclogger.toml (2.41 KB)
+  config\asynclogger\default.toml (395.00 B)
+[FILE] /home/wjdtmddnjs129f/crota-mods.zip | 420.00 MB | 2026-11-30 14:07:31
+  --- ZIP CONTENTS: crota-mods.zip ---
+  aerocopycats-1.1.1.jar (14.36 KB)
+  aeronautics_blast_physics-0.1.0.jar (12.07 KB)
+  aeronauticscompat-1.1.3.jar (42.74 KB)
+  aeroworks-1.5.0.jar (771.63 KB)
+  alltheleaks-1.1.16-1.21.1-neoforge.jar (560.31 KB)
+  almostunified-neoforge-1.21.1-1.4.2.jar (288.18 KB)
+  alternate_current-mc1.21-1.9.0.jar (49.24 KB)
+  amendments-1.21-2.3.2-neoforge.jar (1.18 MB)
+  appleskin-neoforge-mc1.21-3.0.9.jar (74.03 KB)
+  architectury-13.0.12-neoforge.jar (571.03 KB)
+  ArmorPoser-neoforge-1.21.1-6.2.4.jar (123.60 KB)
+  ash_api-neoforge-21.1.1.jar (29.77 KB)
+  asynclogger-2.2.3+1.21.1-neoforge.jar (575.82 KB)
+  azimuth-1.4.10.jar (140.45 KB)
+  baguettelib-1.21.1-NeoForge-2.0.7.jar (83.73 KB)
+  better-compatability-checker-neoforge-21.1.8.jar (24.50 KB)
+  biomespy-neoforge-1.21.1-1.3.3.jar (37.66 KB)
+  bits_n_bobs-2.3.5.jar (2.32 MB)
+  boatiview-neoforge-0.0.6-1.21.1.jar (51.56 KB)
+  byepregen-1.21.1-1.1.3.4.jar (888.90 KB)
+  c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar (3.55 MB)
+  cc-tweaked-1.21.1-forge-1.120.2.jar (2.98 MB)
+  cerulean-neoforge-1.0.0-1.21.1.jar (332.54 KB)
+  chunksending-1.21-4.1.jar (26.58 KB)
+  Chunky-NeoForge-1.4.23.jar (332.59 KB)
+  climbable_ropes-2.2.3.jar (101.94 KB)
+  cloth-config-15.0.140-neoforge.jar (1.11 MB)
+  Clumps-neoforge-1.21.1-19.0.0.1.jar (17.95 KB)
+  coastersengineered-1.21.1-1.1.1.jar (527.01 KB)
+  compactflap-neoforge-1.21.1-1.0.4.1.jar (141.83 KB)
+  connector-2.0.0-beta.17+1.21.1-full.jar (4.36 MB)
+  Controlling-neoforge-1.21.1-19.0.7.jar (75.72 KB)
+  copycats-3.0.11-mc.1.21.1-neoforge.jar (1.72 MB)
+  coroutil-neoforge-1.21.0-1.3.9.jar (64.18 KB)
+  cosmeticarmorreworked-1.21.1-v1-neoforge.jar (90.55 KB)
+  create-1.21.1-6.0.10.jar (18.24 MB)
+  create-access-denied-0.0.4+c6.0.10.mc1.21.1.jar (88.92 KB)
+  create-aeronautics-bundled-1.21.1-1.3.3.jar (31.60 MB)
+  create-aeronautics-lift-patch-1.1.0.jar (6.21 KB)
+  Create-Encased-1.21.1-1.10.1-fix1.jar (3.24 MB)
+  create-enchantment-industry-2.4.2.jar (1.22 MB)
+  create-frogport-reworked-1.0.1.jar (287.42 KB)
+  create-shufflefilter-2.2.0-neo.jar (217.66 KB)
+  create-stockmarket-1.1.1+mc1.21.1.jar (453.69 KB)
+  create-stuff-additions1.21.1_v2.1.4b.jar (1.28 MB)
+  create_aero_radar-0.1.1-1.21.1.jar (156.46 KB)
+  create_aeronautics_toolgun-0.3.9.jar (1.88 MB)
+  create_aeronautics_transmission_linkage-0.2.9.jar (719.30 KB)
+  create_connected-1.3.4-mc1.21.1.jar (6.49 MB)
+  create_flight_control-neoforge-0.8.5.jar (5.82 MB)
+  create_oxidized-0.1.3.jar (118.45 KB)
+  create_package_tooltip-1.2.jar (20.99 KB)
+  create_pattern_schematics-2.0.10.jar (216.57 KB)
+  create_power_loader-2.0.5-mc1.21.1.jar (432.00 KB)
+  create_radar-5.1.3-1.21.1.jar (5.47 MB)
+  create_sa_curios_jetpacks-neoforge-1.21.1-1.2.4.jar (44.24 KB)
+  create_sophback_compat-1.0.jar (663.92 KB)
+  create_submarine-3.4.8.jar (11.86 MB)
+  create_tweaked_controllers-1.21.1-1.2.7.jar (296.23 KB)
+  create_vibrant_vaults-0.3.2.jar (2.56 MB)
+  createaddoncompatibility-neoforge-1.21.1-1.0.0.jar (154.68 KB)
+  createaeronauticscurios-neoforge-1.21.1-2.3.jar (44.20 KB)
+  createbigcannons-5.11.7+mc.1.21.1.jar (3.60 MB)
+  createcobblestone-1.5.1+neoforge-1.21.1-160.jar (560.14 KB)
+  createdeco-2.1.3.jar (3.17 MB)
+  createdieselgenerators-1.21.1-1.3.16.jar (3.01 MB)
+  CreateDragonsPlus-1.11.9.jar (1.04 MB)
+  createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar (562.25 KB)
+  createframed-1.21.1-1.8.2.jar (2.74 MB)
+  createliquidfuel-3.0.0-1.21.1.jar (21.30 KB)
+  createnuclear-2.0.2-neoforge.jar (8.16 MB)
+  createpropulsion-2.0.jar (2.08 MB)
+  createrailwaysnavigator-0.10.1-beta-mc1.21.1-neoforge.jar (4.46 MB)
+  createredstonelinkgui-1.21.1-1.9.2.jar (238.26 KB)
+  CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar (1.18 MB)
+  cristellib-neoforge-1.21.1-3.1.7.jar (569.85 KB)
+  crotachat-1.0.0.jar (20.02 KB)
+  cupboard-1.21.1-4.2.jar (29.80 KB)
+  curios-neoforge-9.6.1-1.21.1.jar (402.28 KB)
+  deployer-1.0.2.jar (1.98 MB)
+  Design-n-Decor-1.21.1-2.2b.jar (6.04 MB)
+  diegesis-neoforge-1.21.1-1.0.0-beta.19.4.jar (1.21 MB)
+  dragonlib-3.0.29+mc1.21.1-neoforge.jar (2.02 MB)
+  drivebysable-r2.1.0.jar (2.03 MB)
+  easy-villagers-neoforge-1.21.1-1.1.49.jar (445.93 KB)
+  electroenergetics-1.21.1-1.1.4.jar (4.55 MB)
+  explosiveenhancement-neoforge-1.21.1-1.2.0.jar (93.96 KB)
+  exposure-neoforge-1.21.1-1.9.21.jar (2.10 MB)
+  extra_gauges-2.2.0.jar (1.04 MB)
+  FarmersDelight-1.21.1-1.3.4.jar (3.01 MB)
+  fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar (10.17 KB)
+  fastasyncworldsave-1.21-2.6.jar (10.79 KB)
+  FastFurnace-1.21.1-9.0.1.jar (4.51 KB)
+  FastSuite-1.21.1-6.0.7.jar (27.53 KB)
+  FastWorkbench-1.21.1-9.1.3.jar (27.96 KB)
+  ferritecore-7.0.3-neoforge.jar (118.71 KB)
+  forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar (5.35 MB)
+  fzzy_config-0.7.7+fix1+1.21+neoforge.jar (2.28 MB)
+  gadgets-and-gizmos-bundled-2.0.0-Pre-Release-5.jar (37.50 MB)
+  geckolib-neoforge-1.21.1-4.9.5.jar (623.99 KB)
+  immersive_paintings-neoforge-1.21.1-0.8.1.jar (5.29 MB)
+  Jade-1.21.1-NeoForge-15.10.6.jar (709.82 KB)
+  jasione-1.0.9+1.21.1-neoforge.jar (730.60 KB)
+  jei-1.21.1-neoforge-19.76.1.484.jar (6.78 MB)
+  kotlinforforge-5.13.0-all.jar (7.02 MB)
+  krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar (992.06 KB)
+  larion-neoforge-1.21.1-4.3.0.jar (77.46 KB)
+  leaky-1.21-3.8.jar (39.56 KB)
+  lever-drugster-1.8.8.jar (466.02 KB)
+  linearbearing-1.2.6.jar (144.92 KB)
+  lithium-neoforge-0.15.4+mc1.21.1.jar (756.07 KB)
+  loconautics-0.1.4BETA.jar (5.04 MB)
+  lucis-1.21.1-1.0.2.jar (149.98 KB)
+  mezz_config-1.21.1-neoforge-0.7.1-standalone.jar (339.11 KB)
+  modernfix-neoforge-5.28.0-mc1.21.1.jar (628.05 KB)
+  moonlight-1.21.1-3.8.5-neoforge.jar (2.22 MB)
+  NaturesCompass-1.21.1-3.4.0-neoforge.jar (219.39 KB)
+  packetfixer-3.3.1-1.20.5-1.21.X-merged.jar (45.53 KB)
+  Placebo-1.21.1-9.9.4.jar (318.42 KB)
+  Platform-neoforge-1.21.1-1.4.2.jar (537.86 KB)
+  polymorph-neoforge-1.1.0+1.21.1.jar (170.87 KB)
+  puzzleslib-v21.1.66-mc1.21.1+neoforge.jar (1.38 MB)
+  quick-pack-neoforge-1.5.2-1.21.1.jar (20.97 KB)
+  ragdoll_corpse-1.21.1-0.3.0.jar (865.21 KB)
+  ragdoll_reactions-1.21.1-0.7.0.jar (221.20 KB)
+  ragdollpushmod-1.1.jar (14.39 KB)
+  railways-0.2.1+neoforge-mc1.21.1.jar (11.56 MB)
+  recipeessentials-1.21.1-4.7.jar (42.95 KB)
+  resourcefulconfig-neoforge-1.21-3.0.11.jar (333.02 KB)
+  ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar (74.58 KB)
+  rubberworks-neoforge-1.21.1-1.1.5.jar (256.42 KB)
+  sable-dynamic-lights-1.21.1-1.0.0.jar (50.64 KB)
+  sable-neoforge-1.21.1-2.0.6.jar (12.38 MB)
+  sable_player_ragdoll-1.21.1-0.7.5.jar (1.40 MB)
+  sable_sa_compat-1.0.4.jar (34.06 KB)
+  sablecleanup-0.3.0.jar (164.76 KB)
+  sablephysicscompat-1.3.0.jar (24.74 KB)
+  Scribble-1.5.1+mc1.21-neoforge.jar (84.91 KB)
+  Searchables-neoforge-1.21.1-1.0.2.jar (75.51 KB)
+  servercore-neoforge-1.5.19+1.21.1.jar (1.39 MB)
+  shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar (372.27 KB)
+  simulatedcoasters-0.1.6.jar (1.82 MB)
+  sliceanddice-4.3.4-neoforge.jar (1.29 MB)
+  smoothchunk-1.21-4.4.jar (15.38 KB)
+  snassets-1.0.3.jar (34.13 MB)
+  sophisticatedairtank-1.1.0-1.21.1.jar (107.68 KB)
+  sophisticatedbackpacks-1.21.1-3.26.23.2263.jar (1.21 MB)
+  sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar (91.85 KB)
+  sophisticatedcore-1.21.1-1.5.44.2506.jar (1.77 MB)
+  sound-physics-remastered-neoforge-1.21.1-1.5.2.jar (199.44 KB)
+  spark-1.10.124-neoforge.jar (3.47 MB)
+  SSRD-1.8.5-1.21.1.jar (69.29 KB)
+  Stam1oCreateTweaks-1.0.8+1.21.1-Neo.jar (173.69 KB)
+  StrawStatues-v21.1.0-1.21.1-NeoForge.jar (305.71 KB)
+  structure_layout_optimizer-neoforge-1.0.13.jar (92.84 KB)
+  structureessentials-1.21.1-5.1.jar (59.50 KB)
+  struts-1.3.1.jar (211.60 KB)
+  supplementaries-1.21.1-4.1.4-neoforge.jar (13.30 MB)
+  threadtweak-1.21.1-NeoForge-1.0.0.jar (18.94 KB)
+  tracks_plus-1.0.6b7.jar (599.16 KB)
+  tradeworks-1.0.8.jar (1.58 MB)
+  treeplacer-neoforge-1.21.1-2.2.0.jar (32.66 KB)
+  tt20-0.9.3-mc1.21.1-neoforge.jar (670.96 KB)
+  txnilib-neoforge-1.0.24-1.21.1.jar (5.99 MB)
+  VanillaBackport-neoforge-1.21.1-1.2.2.jar (60.91 MB)
+  vista-1.21.1-5.6.12-neoforge.jar (5.62 MB)
+  voicechat-neoforge-1.21.1-2.6.22.jar (4.69 MB)
+  voxy-server-side-neoforge.jar (14.01 MB)
+  VS-Sable-HoseConnectors-0.2.2-1.21.1.jar (1.99 MB)
+  wakes-1.21.1-NeoForge-1.4.1.jar (217.22 KB)
+  watut-neoforge-1.21.0-1.2.7.jar (422.14 KB)
+  wwoo-neoforge-2.6.7.jar (5.50 MB)
+  xaerominimap-neoforge-1.21.1-26.6.0.jar (2.09 MB)
+  xaeroworldmap-neoforge-1.21.1-1.47.0.jar (1.36 MB)
+  yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar (1.07 MB)
+  zfastnoise-1.0.13+1.21.1+neoforge.jar (38.60 KB)
+[FILE] /home/wjdtmddnjs129f/mods.zip | 415.98 MB | 2026-11-28 06:27:17
+  --- ZIP CONTENTS: mods.zip ---
+  aerocopycats-1.1.1.jar (14.36 KB)
+  aeronautics_blast_physics-0.1.0.jar (12.07 KB)
+  aeronauticscompat-1.1.3.jar (42.74 KB)
+  aeroworks-1.5.0.jar (771.63 KB)
+  alltheleaks-1.1.16-1.21.1-neoforge.jar (560.31 KB)
+  almostunified-neoforge-1.21.1-1.4.2.jar (288.18 KB)
+  alternate_current-mc1.21-1.9.0.jar (49.24 KB)
+  amendments-1.21-2.3.1-neoforge.jar (1.18 MB)
+  appleskin-neoforge-mc1.21-3.0.9.jar (74.03 KB)
+  architectury-13.0.12-neoforge.jar (571.03 KB)
+  ArmorPoser-neoforge-1.21.1-6.2.4.jar (123.60 KB)
+  ash_api-neoforge-21.1.1.jar (29.77 KB)
+  asynclogger-2.2.3+1.21.1-neoforge.jar (575.82 KB)
+  azimuth-1.4.10.jar (140.45 KB)
+  baguettelib-1.21.1-NeoForge-2.0.7.jar (83.73 KB)
+  better-compatability-checker-neoforge-21.1.8.jar (24.50 KB)
+  biomespy-neoforge-1.21.1-1.3.3.jar (37.66 KB)
+  bits_n_bobs-2.3.5.jar (2.32 MB)
+  boatiview-neoforge-0.0.6-1.21.1.jar (51.56 KB)
+  byepregen-1.21.1-1.1.3.4.jar (888.90 KB)
+  c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar (3.55 MB)
+  cc-tweaked-1.21.1-forge-1.120.2.jar (2.98 MB)
+  cerulean-neoforge-1.0.0-1.21.1.jar (332.54 KB)
+  chunksending-1.21-4.1.jar (26.58 KB)
+  Chunky-NeoForge-1.4.23.jar (332.59 KB)
+  climbable_ropes-2.2.3.jar (101.94 KB)
+  cloth-config-15.0.140-neoforge.jar (1.11 MB)
+  Clumps-neoforge-1.21.1-19.0.0.1.jar (17.95 KB)
+  coastersengineered-1.21.1-1.1.1.jar (527.01 KB)
+  compactflap-neoforge-1.21.1-1.0.4.1.jar (141.83 KB)
+  connector-2.0.0-beta.17+1.21.1-full.jar (4.36 MB)
+  Controlling-neoforge-1.21.1-19.0.5.jar (75.74 KB)
+  copycats-3.0.11-mc.1.21.1-neoforge.jar (1.72 MB)
+  coroutil-neoforge-1.21.0-1.3.9.jar (64.18 KB)
+  cosmeticarmorreworked-1.21.1-v1-neoforge.jar (90.55 KB)
+  create-1.21.1-6.0.10.jar (18.24 MB)
+  create-access-denied-0.0.4+c6.0.10.mc1.21.1.jar (88.92 KB)
+  create-aeronautics-bundled-1.21.1-1.3.3.jar (31.60 MB)
+  create-aeronautics-lift-patch-1.1.0.jar (6.21 KB)
+  Create-Encased-1.21.1-1.10.1-fix1.jar (3.24 MB)
+  create-enchantment-industry-2.4.2.jar (1.22 MB)
+  create-frogport-reworked-1.0.1.jar (287.42 KB)
+  create-shufflefilter-2.2.0-neo.jar (217.66 KB)
+  create-stockmarket-1.1.1+mc1.21.1.jar (453.69 KB)
+  create-stuff-additions1.21.1_v2.1.4b.jar (1.28 MB)
+  create_aero_radar-0.1.1-1.21.1.jar (156.46 KB)
+  create_aeronautics_toolgun-0.3.9.jar (1.88 MB)
+  create_aeronautics_transmission_linkage-0.2.9.jar (719.30 KB)
+  create_connected-1.3.3-mc1.21.1.jar (6.47 MB)
+  create_flight_control-neoforge-0.8.5.jar (5.82 MB)
+  create_oxidized-0.1.3.jar (118.45 KB)
+  create_package_tooltip-1.2.jar (20.99 KB)
+  create_pattern_schematics-2.0.10.jar (216.57 KB)
+  create_power_loader-2.0.5-mc1.21.1.jar (432.00 KB)
+  create_radar-5.1.3-1.21.1.jar (5.47 MB)
+  create_sa_curios_jetpacks-neoforge-1.21.1-1.2.4.jar (44.24 KB)
+  create_sophback_compat-1.0.jar (663.92 KB)
+  create_submarine-3.4.8.jar (11.86 MB)
+  create_tweaked_controllers-1.21.1-1.2.7.jar (296.23 KB)
+  create_vibrant_vaults-0.3.2.jar (2.56 MB)
+  createaddoncompatibility-neoforge-1.21.1-1.0.0.jar (154.68 KB)
+  createaeronauticscurios-neoforge-1.21.1-2.3.jar (44.20 KB)
+  createbigcannons-5.11.7+mc.1.21.1.jar (3.60 MB)
+  createcobblestone-1.5.1+neoforge-1.21.1-160.jar (560.14 KB)
+  createdeco-2.1.3.jar (3.17 MB)
+  createdieselgenerators-1.21.1-1.3.16.jar (3.01 MB)
+  CreateDragonsPlus-1.11.9.jar (1.04 MB)
+  createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar (562.25 KB)
+  createframed-1.21.1-1.8.2.jar (2.74 MB)
+  createliquidfuel-3.0.0-1.21.1.jar (21.30 KB)
+  createnuclear-2.0.2-neoforge.jar (8.16 MB)
+  createpropulsion-1.1.5.jar (1.63 MB)
+  createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar (4.46 MB)
+  createredstonelinkgui-1.21.1-1.9.2.jar (238.26 KB)
+  CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar (1.18 MB)
+  cristellib-neoforge-1.21.1-3.1.7.jar (569.85 KB)
+  crotachat-1.0.0.jar (20.02 KB)
+  cupboard-1.21.1-4.2.jar (29.80 KB)
+  curios-neoforge-9.6.1-1.21.1.jar (402.28 KB)
+  deployer-1.0.0.jar (1.98 MB)
+  Design-n-Decor-1.21.1-2.2b.jar (6.04 MB)
+  dragonlib-3.0.29+mc1.21.1-neoforge.jar (2.02 MB)
+  drivebysable-r2.1.0.jar (2.03 MB)
+  easy-villagers-neoforge-1.21.1-1.1.49.jar (445.93 KB)
+  electroenergetics-1.21.1-1.1.4.jar (4.55 MB)
+  explosiveenhancement-neoforge-1.21.1-1.2.0.jar (93.96 KB)
+  extra_gauges-2.2.0.jar (1.04 MB)
+  FarmersDelight-1.21.1-1.3.4.jar (3.01 MB)
+  fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar (10.17 KB)
+  fastasyncworldsave-1.21-2.6.jar (10.79 KB)
+  FastFurnace-1.21.1-9.0.1.jar (4.51 KB)
+  FastSuite-1.21.1-6.0.7.jar (27.53 KB)
+  FastWorkbench-1.21.1-9.1.3.jar (27.96 KB)
+  ferritecore-7.0.3-neoforge.jar (118.71 KB)
+  forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar (5.35 MB)
+  fzzy_config-0.7.7+fix1+1.21+neoforge.jar (2.28 MB)
+  gadgets-and-gizmos-bundled-2.0-pre-release-4.jar (34.78 MB)
+  geckolib-neoforge-1.21.1-4.9.5.jar (623.99 KB)
+  immersive_paintings-neoforge-1.21.1-0.8.1.jar (5.29 MB)
+  Jade-1.21.1-NeoForge-15.10.6.jar (709.82 KB)
+  jasione-1.0.9+1.21.1-neoforge.jar (730.60 KB)
+  jei-1.21.1-neoforge-19.76.1.482.jar (6.77 MB)
+  kotlinforforge-5.13.0-all.jar (7.02 MB)
+  krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar (992.06 KB)
+  larion-neoforge-1.21.1-4.3.0.jar (77.46 KB)
+  leaky-1.21-3.8.jar (39.56 KB)
+  lever-drugster-1.8.8.jar (466.02 KB)
+  linearbearing-1.2.6.jar (144.92 KB)
+  lithium-neoforge-0.15.4+mc1.21.1.jar (756.07 KB)
+  loconautics-0.1.4BETA.jar (5.04 MB)
+  lucis-1.21.1-1.0.2.jar (149.98 KB)
+  mezz_config-1.21.1-neoforge-0.7.1-standalone.jar (339.11 KB)
+  modernfix-neoforge-5.28.0-mc1.21.1.jar (628.05 KB)
+  moonlight-1.21.1-3.8.5-neoforge.jar (2.22 MB)
+  NaturesCompass-1.21.1-3.4.0-neoforge.jar (219.39 KB)
+  packetfixer-3.3.1-1.20.5-1.21.X-merged.jar (45.53 KB)
+  Placebo-1.21.1-9.9.4.jar (318.42 KB)
+  Platform-neoforge-1.21.1-1.4.2.jar (537.86 KB)
+  polymorph-neoforge-1.1.0+1.21.1.jar (170.87 KB)
+  puzzleslib-v21.1.66-mc1.21.1+neoforge.jar (1.38 MB)
+  quick-pack-neoforge-1.5.2-1.21.1.jar (20.97 KB)
+  ragdoll_corpse-1.21.1-0.3.0.jar (865.21 KB)
+  ragdoll_reactions-1.21.1-0.7.0.jar (221.20 KB)
+  ragdollpushmod-1.1.jar (14.39 KB)
+  railways-0.2.1+neoforge-mc1.21.1.jar (11.56 MB)
+  recipeessentials-1.21.1-4.7.jar (42.95 KB)
+  resourcefulconfig-neoforge-1.21-3.0.11.jar (333.02 KB)
+  ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar (74.58 KB)
+  rubberworks-neoforge-1.21.1-1.1.4.jar (253.37 KB)
+  sable-dynamic-lights-1.21.1-1.0.0.jar (50.64 KB)
+  sable-neoforge-1.21.1-2.0.6.jar (12.38 MB)
+  sable_player_ragdoll-1.21.1-0.7.5.jar (1.40 MB)
+  sable_sa_compat-1.0.4.jar (34.06 KB)
+  sablecleanup-0.3.0.jar (164.76 KB)
+  sablephysicscompat-1.3.0.jar (24.74 KB)
+  Scribble-1.5.1+mc1.21-neoforge.jar (84.91 KB)
+  Searchables-neoforge-1.21.1-1.0.2.jar (75.51 KB)
+  servercore-neoforge-1.5.19+1.21.1.jar (1.39 MB)
+  shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar (372.27 KB)
+  simulatedcoasters-0.1.6.jar (1.82 MB)
+  sliceanddice-4.3.4-neoforge.jar (1.29 MB)
+  smoothchunk-1.21-4.4.jar (15.38 KB)
+  snassets-1.0.3.jar (34.13 MB)
+  sophisticatedairtank-1.1.0-1.21.1.jar (107.68 KB)
+  sophisticatedbackpacks-1.21.1-3.26.23.2263.jar (1.21 MB)
+  sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar (91.85 KB)
+  sophisticatedcore-1.21.1-1.5.43.2504.jar (1.77 MB)
+  sound-physics-remastered-neoforge-1.21.1-1.5.2.jar (199.44 KB)
+  spark-1.10.124-neoforge.jar (3.47 MB)
+  SSRD-1.8.5-1.21.1.jar (69.29 KB)
+  Stam1oCreateTweaks-1.0.8+1.21.1-Neo.jar (173.69 KB)
+  StrawStatues-v21.1.0-1.21.1-NeoForge.jar (305.71 KB)
+  structure_layout_optimizer-neoforge-1.0.13.jar (92.84 KB)
+  structureessentials-1.21.1-5.1.jar (59.50 KB)
+  struts-1.3.1.jar (211.60 KB)
+  supplementaries-1.21.1-4.1.4-neoforge.jar (13.30 MB)
+  threadtweak-1.21.1-NeoForge-1.0.0.jar (18.94 KB)
+  touch_n_motion_neoforge_1.21.1_1.0.5.jar (1.06 MB)
+  tracks_plus-1.0.6b7.jar (599.16 KB)
+  tradeworks-1.0.7.jar (1.56 MB)
+  treeplacer-neoforge-1.21.1-2.2.0.jar (32.66 KB)
+  tt20-0.9.3-mc1.21.1-neoforge.jar (670.96 KB)
+  txnilib-neoforge-1.0.24-1.21.1.jar (5.99 MB)
+  VanillaBackport-neoforge-1.21.1-1.2.2.jar (60.91 MB)
+  vista-1.21.1-5.6.10-neoforge.jar (5.62 MB)
+  voicechat-neoforge-1.21.1-2.6.22.jar (4.69 MB)
+  Voxy SeedGen 0.3.1 1.21.1 NeoForge.jar (1.30 MB)
+  voxy-server-side-neoforge.jar (13.94 MB)
+  VS-Sable-HoseConnectors-0.2.2-1.21.1.jar (1.99 MB)
+  wakes-1.21.1-NeoForge-1.4.1.jar (217.22 KB)
+  watut-neoforge-1.21.0-1.2.7.jar (422.14 KB)
+  wwoo-neoforge-2.6.7.jar (5.50 MB)
+  xaerominimap-neoforge-1.21.1-26.6.0.jar (2.09 MB)
+  xaeroworldmap-neoforge-1.21.1-1.47.0.jar (1.36 MB)
+  yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar (1.07 MB)
+  zfastnoise-1.0.13+1.21.1+neoforge.jar (38.60 KB)
+  [DIR] /home/wjdtmddnjs129f/.cache/JNA
+  [FILE] /home/wjdtmddnjs129f/.cache/motd.legal-displayed | 0.00 B | 2026-11-28 05:19:12
+    [DIR] /home/wjdtmddnjs129f/.cache/JNA/temp
+  [DIR] /home/wjdtmddnjs129f/crota-test/disabled-mods
+  [DIR] /home/wjdtmddnjs129f/crota-test/server
+    [FILE] /home/wjdtmddnjs129f/crota-test/disabled-mods/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar | 372.27 KB | 2026-11-28 06:41:49
+    [FILE] /home/wjdtmddnjs129f/crota-test/disabled-mods/Voxy SeedGen 0.3.1 1.21.1 NeoForge.jar | 1.30 MB | 2026-11-28 06:41:49
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/.lss
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/.sable
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/cache
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/config
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/create_radar_debug
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/defaultconfigs
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/logs
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/mods
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/moonlight-global-datapacks
+    [DIR] /home/wjdtmddnjs129f/crota-test/server/world
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/banned-ips.json | 2.00 B | 2026-11-30 12:55:38
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/banned-players.json | 2.00 B | 2026-11-30 12:55:38
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/config\asynclogger.toml | 2.41 KB | 2026-11-28 08:55:43
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/config\asynclogger\default.toml | 395.00 B | 2026-11-28 08:55:43
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/eula.txt | 10.00 B | 2026-11-28 06:48:25
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/neoforge-21.1.267-installer.jar | 6.67 MB | 2026-11-17 03:19:17
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/neoforge-21.1.267-installer.jar.log | 471.48 KB | 2026-11-28 05:30:38
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/ops.json | 135.00 B | 2026-11-30 12:55:38
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/run.bat | 366.00 B | 2026-11-28 05:30:22
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/run.sh | 358.00 B | 2026-11-28 05:30:22
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/server.properties | 1.40 KB | 2026-11-30 12:55:32
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/user_jvm_args.txt | 35.00 B | 2026-11-28 06:47:31
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/usercache.json | 106.00 B | 2026-11-30 12:55:38
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/usernamecache.json | 55.00 B | 2026-11-28 08:42:38
+    [FILE] /home/wjdtmddnjs129f/crota-test/server/whitelist.json | 85.00 B | 2026-11-28 07:13:11
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/.lss/sqlite-runtime
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/.lss/sqlite-runtime/natives
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/.lss/sqlite-runtime/sqlite-jdbc-3.49.1.0-c4273190414104eaa2236632c23e6953c4ee444e546b5220351010ce0dec7efa.jar | 4.75 MB | 2026-11-28 06:52:50
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/kinetics
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/trains
+                  [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/kinetics/belt
+                  [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/kinetics/crusher
+                    [FILE] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/kinetics/belt/BeltBlock.class | 62.04 KB | 2026-11-30 12:55:18
+                    [FILE] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/kinetics/belt/BeltBlockEntity.class | 40.03 KB | 2026-11-30 12:55:18
+                    [FILE] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/kinetics/crusher/CrushingWheelBlock.class | 15.70 KB | 2026-11-30 12:55:18
+                    [FILE] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/kinetics/crusher/CrushingWheelControllerBlock.class | 18.21 KB | 2026-11-30 12:55:18
+                  [DIR] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/trains/display
+                    [FILE] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/trains/display/FlapDisplayBlock.class | 24.82 KB | 2026-11-30 12:55:19
+                    [FILE] /home/wjdtmddnjs129f/crota-test/server/.mixin.out/class/com/simibubi/create/content/trains/display/FlapDisplayBlockEntity.class | 18.23 KB | 2026-11-30 12:55:19
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/.sable/natives
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/.sable/natives/sable_rapier_x86_64_linux.so | 1.80 MB | 2026-11-30 12:55:39
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_0.class | 176.77 KB | 2026-11-30 12:55:40
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_0.class.gv | 559.01 KB | 2026-11-30 12:55:40
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_0.class.unoptimized.gv | 539.74 KB | 2026-11-30 12:55:40
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_1.class | 20.47 KB | 2026-11-30 12:55:41
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_1.class.gv | 10.63 KB | 2026-11-30 12:55:41
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_1.class.unoptimized.gv | 9.05 KB | 2026-11-30 12:55:41
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_2.class | 13.55 KB | 2026-11-30 12:55:41
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_2.class.gv | 7.97 KB | 2026-11-30 12:55:41
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_2.class.unoptimized.gv | 6.93 KB | 2026-11-30 12:55:41
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_3.class | 4.69 KB | 2026-11-30 12:55:44
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_3.class.gv | 609.00 B | 2026-11-30 12:55:44
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_3.class.unoptimized.gv | 515.00 B | 2026-11-30 12:55:44
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_4.class | 4.69 KB | 2026-11-30 12:55:44
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_4.class.gv | 609.00 B | 2026-11-30 12:55:44
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/cache/c2me-dfc/classes/DfcCompiled_4.class.unoptimized.gv | 515.00 B | 2026-11-30 12:55:44
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/almostunified
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/asynclogger
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/chunky
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/CoroUtil
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/cristellib
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/immersive_paintings
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/jade
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/jei
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/servercore
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/sound_physics_remastered
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/spark
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/tt20
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/vanilla_structures
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/voicechat
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/wwoo
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/config/xaero
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/aeronautics-server.toml | 2.89 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/aeronautics_blast_physics-server.toml | 932.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/aeronautics_utility_objects-server.toml | 6.58 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/aeroworks-common.toml | 2.65 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/alltheleaks.json | 398.00 B | 2026-11-30 12:55:06
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/amendments-client.toml | 5.85 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/amendments-common.toml | 5.99 KB | 2026-11-28 06:52:07
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/analogleverdrag-common.toml | 1.67 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/armorposer-common.toml | 502.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/asynclogger.toml | 2.37 KB | 2026-11-30 12:54:55
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/azimuth-common.toml | 103.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/bcc-common.toml | 380.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/bits_n_bobs-common.toml | 2.23 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/bits_n_bobs-server.toml | 1.88 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/byepregen.toml | 4.83 KB | 2026-11-30 12:55:04
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/c2me.toml | 11.93 KB | 2026-11-30 12:55:29
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cerulean-common.toml | 46.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cerulean-server.toml | 41.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cerulean.yml | 2.42 KB | 2026-11-28 06:52:06
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/chunksending.json | 2.57 KB | 2026-11-28 06:51:52
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/climbable_ropes-server.toml | 2.60 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/coastersengineered-server.toml | 5.19 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/computercraft-server.toml | 10.01 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/connector.json | 176.00 B | 2026-11-28 06:51:44
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/copycats-common.toml | 2.04 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/copycats-server.toml | 351.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cosmeticarmorreworked-common.toml | 367.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create-common.toml | 146.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create-server.toml | 15.91 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create-stuff-additions.toml | 837.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_aero_radar-server.toml | 6.91 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_aeronautics_toolgun-container.toml | 1.45 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_aeronautics_toolgun-server.toml | 1.20 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_connected-common.toml | 1.65 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_connected-server.toml | 1.96 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_dragons_plus-common.toml | 1.75 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_dragons_plus-server.toml | 1.19 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_dragons_plus-simulated-extension-server.toml | 2.93 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_enchantment_industry-common.toml | 386.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_enchantment_industry-server.toml | 6.78 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_flight_control-server.toml | 1.36 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_high_seas-server.toml | 3.99 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_power_loader-server.toml | 2.93 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_radar-server.toml | 12.80 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_sa_curios_jetpacks-common.toml | 734.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_submarine-common.toml | 759.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/create_submarine-server.toml | 6.10 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createbigcannons-server.toml | 11.13 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createcasing-common.toml | 27.65 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createcobblestone-common.toml | 1.49 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createdieselgenerators-common.toml | 398.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createdieselgenerators-server.toml | 1.66 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createenchantablemachinery-common.toml | 583.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createnuclear-common.toml | 215.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createnuclear-server.toml | 4.95 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createnuclear-telemetry-environment.toml | 1.98 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createnuclear-telemetry-reactor.toml | 2.42 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createnuclear-telemetry.toml | 1.00 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createpropulsion-common.toml | 16.39 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createrailwaysnavigator-common.toml | 2.33 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createrailwaysnavigator-server.toml | 3.95 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createredstonelinkgui-common.toml | 103.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createthrusters-common.toml | 7.18 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createthrusters-fuels.json | 10.66 KB | 2026-11-28 06:52:24
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/createthrusters-server.toml | 13.54 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/creativecore.json | 274.00 B | 2026-11-30 12:55:39
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/CT_tablet_apps.json | 839.00 B | 2026-11-28 06:52:24
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cupboard.json | 1.29 KB | 2026-11-28 06:52:07
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/curios-common.toml | 155.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/curios-server.toml | 467.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/deployer-server.toml | 270.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/dndecor-server.toml | 5.12 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/dragonlib-common.toml | 2.98 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/dragonlib-server.toml | 1.00 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/drivebysable-common.toml | 7.57 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/easy_villagers-server.toml | 1.87 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/electroenergetics-server.toml | 5.46 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/exposure-common.toml | 344.00 B | 2026-11-28 08:37:41
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/exposure-server.toml | 5.13 KB | 2026-11-28 08:37:50
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/extra_gauges-server.toml | 403.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/farmersdelight-common.toml | 3.67 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/fastbench.cfg | 522.00 B | 2026-11-28 06:52:06
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/fastsuite.cfg | 894.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/ferritecore-mixin.toml | 1.54 KB | 2026-11-30 12:55:05
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/fml.toml | 1.48 KB | 2026-11-30 12:54:55
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/frogport_overhaul-server.toml | 5.88 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/gadgetsandgizmos_mob_haunting.json | 625.00 B | 2026-11-28 06:52:24
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/gadgetsngizmos-server.toml | 469.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/jasione.toml | 539.00 B | 2026-11-30 12:54:55
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/krypton_fnp.yaml | 947.00 B | 2026-11-30 12:55:04
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/ldfix-common.toml | 828.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/leaky.json | 2.71 KB | 2026-11-28 06:52:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/lithium.properties | 267.00 B | 2026-11-28 06:51:50
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/loconautics-experimental.toml | 279.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/loconautics-server.toml | 7.92 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/lucis-server.toml | 701.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/modernfix-common.toml | 103.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/modernfix-mixins.properties | 5.70 KB | 2026-11-30 12:55:04
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/moonlight-common.toml | 949.00 B | 2026-11-28 06:52:07
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/naturescompass-common.toml | 2.14 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/neoforge-common.toml | 1.01 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/neoforge-server.toml | 1.14 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/offroad-server.toml | 1.10 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/packetfixer.properties | 473.00 B | 2026-11-30 12:55:05
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/placebo.cfg | 478.00 B | 2026-11-28 06:52:06
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/quick-pack.json | 77.00 B | 2026-11-28 06:52:06
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/ragdoll_corpse-common.toml | 428.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/ragdoll_reactions-server.toml | 8.31 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/ragdollpushmod-common.toml | 654.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/railways-common.toml | 327.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/railways-server.toml | 1.73 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/recipeessentials.json | 1.15 KB | 2026-11-28 06:51:52
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/resourceful-config-web.json | 196.00 B | 2026-11-28 06:52:03
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/ritchiesprojectilelib-server.toml | 690.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/rubberworks-common.toml | 148.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/rubberworks-server.toml | 416.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/sable-common.toml | 2.15 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/sable-server.toml | 322.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/sable_player_ragdoll-server.toml | 3.39 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/sable_sa_compat-common.toml | 242.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/shulkerboxtooltip.json5 | 3.47 KB | 2026-11-28 09:30:02
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/simulated-server.toml | 6.85 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/simulatedcoasters-common.toml | 836.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/sliceanddice-common.toml | 451.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/smoothchunk.json | 1.11 KB | 2026-11-28 06:52:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/sophisticatedbackpacks-common.toml | 114.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/sophisticatedbackpacks-server.toml | 22.97 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/sophisticatedcore-common.toml | 3.74 KB | 2026-11-28 06:52:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/ssrd-common.toml | 406.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/stockmarket-server.toml | 1.62 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/structure_layout_optimizer.jsonc | 1.03 KB | 2026-11-30 12:55:17
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/structureessentials.json | 3.75 KB | 2026-11-28 06:51:52
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/submarine_hull.json | 666.36 KB | 2026-11-28 08:37:42
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/supplementaries-common.toml | 31.70 KB | 2026-11-28 06:52:03
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/threadtweak.json | 176.00 B | 2026-11-30 12:55:08
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/tracks-server.toml | 290.00 B | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/vanillabackport-common.toml | 5.11 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/vista-common.toml | 2.80 KB | 2026-11-28 06:52:03
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/voxyseedgen-server.json | 35.00 B | 2026-11-28 06:52:05
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/vsfluidlink-server.toml | 2.70 KB | 2026-11-28 06:52:25
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/vss-server-config.yaml | 11.41 KB | 2026-11-28 06:52:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/watut-client.toml | 3.30 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/watut-common.toml | 161.00 B | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/watut-item-arm-adjustments.json | 3.29 KB | 2026-11-28 06:52:08
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/watut-server.toml | 2.83 KB | 2026-11-28 06:52:16
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/yacl.json5 | 250.00 B | 2026-11-28 06:52:08
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/config/zfastnoise.mixin.properties | 76.00 B | 2026-11-30 12:55:05
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/config/almostunified/unification
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/almostunified/.gitignore | 11.00 B | 2026-11-28 06:52:22
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/almostunified/debug.json | 196.00 B | 2026-11-28 06:52:22
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/almostunified/duplicates.json | 724.00 B | 2026-11-28 06:52:22
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/almostunified/placeholders.json | 675.00 B | 2026-11-28 06:52:22
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/almostunified/startup.json | 60.00 B | 2026-11-28 06:52:11
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/almostunified/tags.json | 192.00 B | 2026-11-28 06:52:22
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/almostunified/unification/materials.json | 1.28 KB | 2026-11-28 06:52:22
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/asynclogger/default.toml | 395.00 B | 2026-11-28 09:12:22
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/config/chunky/tasks
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/chunky/config.json | 146.00 B | 2026-11-28 06:52:49
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/CoroUtil/General.toml | 121.00 B | 2026-11-28 06:52:16
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/loconautics
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/supplementaries
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/vanillabackport
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/auto_config_settings.json5 | 895.00 B | 2026-11-28 06:52:06
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/built_in_packs.json5 | 568.00 B | 2026-11-28 06:52:06
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/loconautics/structure_placement_config.json5 | 121.00 B | 2026-11-28 06:52:06
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/loconautics/structure_toggle_config.json5 | 87.00 B | 2026-11-28 06:52:06
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/supplementaries/structure_placement_config.json5 | 201.00 B | 2026-11-28 06:52:06
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/supplementaries/structure_toggle_config.json5 | 125.00 B | 2026-11-28 06:52:06
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/vanillabackport/structure_placement_config.json5 | 127.00 B | 2026-11-28 06:52:06
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/cristellib/vanillabackport/structure_toggle_config.json5 | 783.00 B | 2026-11-28 06:52:06
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/immersive_paintings/client_config.toml | 381.00 B | 2026-11-28 06:52:17
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/immersive_paintings/common_config.toml | 504.00 B | 2026-11-28 06:52:17
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/jade/server-plugin-overrides.json | 2.00 B | 2026-11-28 06:52:17
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/jade/sort-order.json | 1.13 KB | 2026-11-28 08:37:43
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/config/jei/server
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/config/jei/server/world
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/config/jei/server/world/default
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/config/jei/server/world/default/jei-server.ini | 738.00 B | 2026-11-28 06:52:49
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/servercore/config.yml | 11.55 KB | 2026-11-28 06:52:04
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/servercore/optimizations.yml | 1.36 KB | 2026-11-28 06:51:50
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/sound_physics_remastered/soundphysics.properties | 4.89 KB | 2026-11-30 12:55:30
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/config/spark/tmp-client
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/spark/config.json | 117.00 B | 2026-11-28 06:52:26
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/spark/tmp-client/about.txt | 575.00 B | 2026-11-30 12:55:38
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/tt20/block_entity_mask.json | 54.00 B | 2026-11-30 12:55:18
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/tt20/config.json | 702.00 B | 2026-11-30 12:55:18
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/vanilla_structures/placement_structure_config.json5 | 1.89 KB | 2026-11-28 06:52:06
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/vanilla_structures/toggle_structure_config.json5 | 1.55 KB | 2026-11-28 06:52:06
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/voicechat/translations.properties | 1.14 KB | 2026-11-30 12:55:29
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/voicechat/voicechat-server.properties | 2.94 KB | 2026-11-30 12:55:29
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/config/wwoo/config.json5 | 629.00 B | 2026-11-28 06:52:05
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/config/xaero/lib
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/config/xaero/minimap
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/config/xaero/world-map
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/config/xaero/lib/server_profiles
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/xaero/lib/common.cfg | 236.00 B | 2026-11-30 12:55:21
+            [FILE] /home/wjdtmddnjs129f/crota-test/server/config/xaero/lib/server_profiles/default.cfg | 75.00 B | 2026-11-30 12:55:21
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/config/xaero/minimap/server_profiles
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/xaero/minimap/common.cfg | 147.00 B | 2026-11-30 12:55:19
+            [FILE] /home/wjdtmddnjs129f/crota-test/server/config/xaero/minimap/server_profiles/default.cfg | 75.00 B | 2026-11-30 12:55:19
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/config/xaero/world-map/server_profiles
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/config/xaero/world-map/common.cfg | 141.00 B | 2026-11-30 12:55:19
+            [FILE] /home/wjdtmddnjs129f/crota-test/server/config/xaero/world-map/server_profiles/default.cfg | 75.00 B | 2026-11-30 12:55:19
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/create_radar_debug/boot-current.jsonl | 16.15 KB | 2026-11-30 12:57:02
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/create_radar_debug/boot-previous-1.jsonl | 16.15 KB | 2026-11-28 09:57:03
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/create_radar_debug/boot-previous-2.jsonl | 16.15 KB | 2026-11-28 09:37:31
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/hash.txt | 64.00 B | 2026-11-30 12:55:32
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/neoforge
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/neoforge/data_maps
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/neoforge/data_maps/block
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/neoforge/data_maps/block/oxidizables.json | 825.00 B | 2026-11-28 09:35:07
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/neoforge/data_maps/block/waxables.json | 997.00 B | 2026-11-28 09:35:07
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/tags
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_dark_oak
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_pale_oak
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_dark_oak
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_pale_oak
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_acacia.json | 861.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_birch.json | 858.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_cherry.json | 861.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_jungle.json | 861.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_mangrove.json | 867.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_poplar.json | 861.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_spruce.json | 861.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_raft_bamboo.json | 861.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_acacia.json | 619.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_bamboo.json | 619.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_birch.json | 617.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_cherry.json | 619.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_crimson.json | 621.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_jungle.json | 619.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_mangrove.json | 623.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_poplar.json | 619.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_spruce.json | 619.00 B | 2026-11-28 09:35:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_warped.json | 619.00 B | 2026-11-28 09:35:07
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_dark_oak/minecraft
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_dark_oak/minecraft/dark_oak.json | 867.00 B | 2026-11-28 09:35:07
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_pale_oak/minecraft
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/cannon_boat_pale_oak/minecraft/pale_oak.json | 867.00 B | 2026-11-28 09:35:07
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_dark_oak/minecraft
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_dark_oak/minecraft/dark_oak.json | 623.00 B | 2026-11-28 09:35:07
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_pale_oak/minecraft
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/recipe/way_sign_pale_oak/minecraft/pale_oak.json | 623.00 B | 2026-11-28 09:35:07
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/tags/item
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/tags/item/cannon_boats.json | 500.00 B | 2026-11-28 09:35:07
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/dynamic-data-pack-cache/supplementaries-generated_pack/data/supplementaries/tags/item/way_signs.json | 611.00 B | 2026-11-28 09:35:07
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-beanutils
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-collections
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-io
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-logging
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/de
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/it
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/electronwill
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/github
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/machinezoo
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/opencsv
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/electronwill/night-config
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/electronwill/night-config/core
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/electronwill/night-config/toml
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/electronwill/night-config/core/3.8.3
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/electronwill/night-config/core/3.8.3/core-3.8.3.jar | 373.94 KB | 2026-11-28 05:30:11
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/electronwill/night-config/toml/3.8.3
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/electronwill/night-config/toml/3.8.3/toml-3.8.3.jar | 38.59 KB | 2026-11-28 05:30:11
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/github/oshi
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/github/oshi/oshi-core
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/github/oshi/oshi-core/6.4.10
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/github/oshi/oshi-core/6.4.10/oshi-core-6.4.10.jar | 956.26 KB | 2026-11-28 05:30:22
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/errorprone
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/j2objc
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code/findbugs
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code/gson
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code/findbugs/jsr305
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code/findbugs/jsr305/3.0.2
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar | 19.47 KB | 2026-11-28 05:30:17
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code/gson/gson
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code/gson/gson/2.10.1
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code/gson/gson/2.8.9
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar | 276.73 KB | 2026-11-28 05:30:16
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/code/gson/gson/2.8.9/gson-2.8.9.jar | 252.03 KB | 2026-11-28 05:30:19
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/errorprone/error_prone_annotations
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/errorprone/error_prone_annotations/2.18.0
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/errorprone/error_prone_annotations/2.18.0/error_prone_annotations-2.18.0.jar | 15.64 KB | 2026-11-28 05:30:17
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/failureaccess
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/guava
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/listenablefuture
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/failureaccess/1.0.1
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/failureaccess/1.0.1/failureaccess-1.0.1.jar | 4.51 KB | 2026-11-28 05:30:17
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/guava/20.0
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/guava/32.1.2-jre
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/guava/20.0/guava-20.0.jar | 2.33 MB | 2026-11-28 05:30:20
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/guava/32.1.2-jre/guava-32.1.2-jre.jar | 2.90 MB | 2026-11-28 05:30:16
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar | 2.15 KB | 2026-11-28 05:30:17
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/j2objc/j2objc-annotations
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/j2objc/j2objc-annotations/2.8
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/google/j2objc/j2objc-annotations/2.8/j2objc-annotations-2.8.jar | 9.08 KB | 2026-11-28 05:30:17
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/machinezoo/noexception
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/machinezoo/noexception/noexception
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/machinezoo/noexception/noexception/1.7.1
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/machinezoo/noexception/noexception/1.7.1/noexception-1.7.1.jar | 244.98 KB | 2026-11-28 05:30:17
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/authlib
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/brigadier
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/datafixerupper
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/logging
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/authlib/6.0.54
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/authlib/6.0.54/authlib-6.0.54.jar | 112.54 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/brigadier/1.3.10
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar | 78.21 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/datafixerupper/8.0.16
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/datafixerupper/8.0.16/datafixerupper-8.0.16.jar | 707.34 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/logging/1.2.7
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/mojang/logging/1.2.7/logging-1.2.7.jar | 14.98 KB | 2026-11-28 05:30:15
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/opencsv/opencsv
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/com/opencsv/opencsv/4.4
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/com/opencsv/opencsv/4.4/opencsv-4.4.jar | 163.25 KB | 2026-11-28 05:30:20
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-beanutils/commons-beanutils
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-beanutils/commons-beanutils/1.9.3
+            [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-beanutils/commons-beanutils/1.9.3/commons-beanutils-1.9.3.jar | 240.40 KB | 2026-11-28 05:30:21
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-collections/commons-collections
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-collections/commons-collections/3.2.2
+            [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar | 574.55 KB | 2026-11-28 05:30:22
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-io/commons-io
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-io/commons-io/2.15.1
+            [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-io/commons-io/2.15.1/commons-io-2.15.1.jar | 489.47 KB | 2026-11-28 05:30:15
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-logging/commons-logging
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-logging/commons-logging/1.2
+            [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/commons-logging/commons-logging/1.2/commons-logging-1.2.jar | 60.38 KB | 2026-11-28 05:30:21
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw/mods
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw/mods/bootstraplauncher
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw/mods/modlauncher
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw/mods/securejarhandler
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw/mods/bootstraplauncher/2.0.2
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw/mods/bootstraplauncher/2.0.2/bootstraplauncher-2.0.2.jar | 10.86 KB | 2026-11-28 05:30:14
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw/mods/modlauncher/11.0.5
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw/mods/modlauncher/11.0.5/modlauncher-11.0.5.jar | 113.76 KB | 2026-11-28 05:30:10
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw/mods/securejarhandler/3.0.8
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar | 101.33 KB | 2026-11-28 05:30:14
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/de/siegmar
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/de/siegmar/fastcsv
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/de/siegmar/fastcsv/2.0.0
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/de/siegmar/fastcsv/2.0.0/fastcsv-2.0.0.jar | 28.79 KB | 2026-11-28 05:30:19
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-buffer
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-codec
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-common
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-handler
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-resolver
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport-classes-epoll
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport-native-epoll
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport-native-unix-common
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-buffer/4.1.97.Final
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-buffer/4.1.97.Final/netty-buffer-4.1.97.Final.jar | 299.40 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-codec/4.1.97.Final
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-codec/4.1.97.Final/netty-codec-4.1.97.Final.jar | 337.18 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-common/4.1.97.Final
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-common/4.1.97.Final/netty-common-4.1.97.Final.jar | 644.46 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-handler/4.1.97.Final
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-handler/4.1.97.Final/netty-handler-4.1.97.Final.jar | 546.91 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-resolver/4.1.97.Final
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-resolver/4.1.97.Final/netty-resolver-4.1.97.Final.jar | 36.91 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport/4.1.97.Final
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport/4.1.97.Final/netty-transport-4.1.97.Final.jar | 478.15 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport-classes-epoll/4.1.97.Final
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport-classes-epoll/4.1.97.Final/netty-transport-classes-epoll-4.1.97.Final.jar | 143.69 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport-native-epoll/4.1.97.Final
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar | 39.48 KB | 2026-11-28 05:30:22
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport-native-epoll/4.1.97.Final/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar | 38.04 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport-native-unix-common/4.1.97.Final
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/io/netty/netty-transport-native-unix-common/4.1.97.Final/netty-transport-native-unix-common-4.1.97.Final.jar | 42.87 KB | 2026-11-28 05:30:22
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/it/unimi
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/it/unimi/dsi
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/it/unimi/dsi/fastutil
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/it/unimi/dsi/fastutil/8.5.12
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/it/unimi/dsi/fastutil/8.5.12/fastutil-8.5.12.jar | 22.25 MB | 2026-11-28 05:30:22
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/fabricmc
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/java
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/jodah
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/md-5
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraftforge
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecrell
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/sf
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/fabricmc/sponge-mixin
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar | 1.43 MB | 2026-11-28 05:30:12
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/java/dev
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/java/dev/jna
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/java/dev/jna/jna
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/java/dev/jna/jna-platform
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/java/dev/jna/jna/5.14.0
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/java/dev/jna/jna/5.14.0/jna-5.14.0.jar | 1.79 MB | 2026-11-28 05:30:23
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/java/dev/jna/jna-platform/5.14.0
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/java/dev/jna/jna-platform/5.14.0/jna-platform-5.14.0.jar | 1.31 MB | 2026-11-28 05:30:23
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/jodah/typetools
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/jodah/typetools/0.6.3
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/jodah/typetools/0.6.3/typetools-0.6.3.jar | 17.85 KB | 2026-11-28 05:30:12
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/md-5/SpecialSource
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/md-5/SpecialSource/1.11.0
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/md-5/SpecialSource/1.11.0/SpecialSource-1.11.0.jar | 86.66 KB | 2026-11-28 05:30:19
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server/1.21.1
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server/1.21.1-20240808.144430
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server/1.21.1/server-1.21.1.jar | 49.24 MB | 2026-11-28 05:30:07
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-extra.jar | 6.29 MB | 2026-11-28 05:30:29
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-extra.jar.cache | 142.00 B | 2026-11-28 05:30:30
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-mappings.txt | 7.11 MB | 2026-11-28 05:30:25
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-slim.jar | 10.53 MB | 2026-11-28 05:30:29
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-slim.jar.cache | 142.00 B | 2026-11-28 05:30:29
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-srg.jar | 13.59 MB | 2026-11-28 05:30:34
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraft/server/1.21.1-20240808.144430/server-1.21.1-20240808.144430-unpacked.jar | 16.82 MB | 2026-11-28 05:30:23
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraftforge/srgutils
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraftforge/srgutils/0.4.15
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecraftforge/srgutils/0.4.15/srgutils-0.4.15.jar | 67.77 KB | 2026-11-28 05:30:16
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecrell/terminalconsoleappender
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecrell/terminalconsoleappender/1.3.0
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/minecrell/terminalconsoleappender/1.3.0/terminalconsoleappender-1.3.0.jar | 16.55 KB | 2026-11-28 05:30:12
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/accesstransformers
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/AutoRenamingTool
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/bus
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/coremods
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/fancymodloader
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/JarJarFileSystems
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/JarJarMetadata
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/JarJarSelector
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/mergetool
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoforge
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoform
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/srgutils
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/accesstransformers/10.0.1
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/accesstransformers/at-modlauncher
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/accesstransformers/10.0.1/accesstransformers-10.0.1.jar | 65.66 KB | 2026-11-28 05:30:10
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/accesstransformers/at-modlauncher/10.0.1
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/accesstransformers/at-modlauncher/10.0.1/at-modlauncher-10.0.1.jar | 2.29 KB | 2026-11-28 05:30:09
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/AutoRenamingTool/2.0.3
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/AutoRenamingTool/2.0.3/AutoRenamingTool-2.0.3-all.jar | 729.41 KB | 2026-11-28 05:30:18
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/bus/8.0.5
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/bus/8.0.5/bus-8.0.5.jar | 29.63 KB | 2026-11-28 05:30:10
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/coremods/7.0.3
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/coremods/7.0.3/coremods-7.0.3.jar | 22.13 KB | 2026-11-28 05:30:10
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/fancymodloader/earlydisplay
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/fancymodloader/loader
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/fancymodloader/earlydisplay/4.0.45
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/fancymodloader/earlydisplay/4.0.45/earlydisplay-4.0.45.jar | 255.58 KB | 2026-11-28 05:30:09
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/fancymodloader/loader/4.0.45
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/fancymodloader/loader/4.0.45/loader-4.0.45.jar | 493.84 KB | 2026-11-28 05:30:09
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/binarypatcher
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/cli-utils
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/installertools
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/jarsplitter
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/binarypatcher/2.1.2
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/binarypatcher/2.1.2/binarypatcher-2.1.2-fatjar.jar | 609.59 KB | 2026-11-28 05:30:18
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/cli-utils/2.1.2
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/cli-utils/2.1.2/cli-utils-2.1.2.jar | 9.16 KB | 2026-11-28 05:30:20
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/installertools/2.1.2
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/installertools/2.1.2/installertools-2.1.2.jar | 81.58 KB | 2026-11-28 05:30:18
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/jarsplitter/2.1.2
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/installertools/jarsplitter/2.1.2/jarsplitter-2.1.2.jar | 7.61 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/JarJarFileSystems/0.4.1
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar | 31.06 KB | 2026-11-28 05:30:15
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/JarJarMetadata/0.4.1
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/JarJarMetadata/0.4.1/JarJarMetadata-0.4.1.jar | 15.28 KB | 2026-11-28 05:30:11
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/JarJarSelector/0.4.1
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/JarJarSelector/0.4.1/JarJarSelector-0.4.1.jar | 16.77 KB | 2026-11-28 05:30:11
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/mergetool/2.0.0
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/mergetool/2.0.0/mergetool-2.0.0-api.jar | 2.49 KB | 2026-11-28 05:30:10
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoforge/21.1.267
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoforge/21.1.267/neoforge-21.1.267-server.jar | 5.43 MB | 2026-11-28 05:30:38
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoforge/21.1.267/neoforge-21.1.267-universal.jar | 3.40 MB | 2026-11-28 05:30:22
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoforge/21.1.267/unix_args.txt | 5.98 KB | 2026-11-28 05:30:22
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoforge/21.1.267/win_args.txt | 5.98 KB | 2026-11-28 05:30:22
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoform/1.21.1-20240808.144430
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings-merged.txt | 5.04 MB | 2026-11-28 05:30:27
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430-mappings.txt | 5.34 MB | 2026-11-28 05:30:23
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/neoform/1.21.1-20240808.144430/neoform-1.21.1-20240808.144430.zip | 1.61 MB | 2026-11-28 05:30:18
+                --- ZIP CONTENTS: neoform-1.21.1-20240808.144430.zip ---
+                config.json (8.22 KB)
+                config/joined.tsrg (5.34 MB)
+                patches/client/com/mojang/blaze3d/font/TrueTypeGlyphProvider.java.patch (629.00 B)
+                patches/client/com/mojang/realmsclient/gui/screens/RealmsSelectWorldTemplateScreen.java.patch (3.70 KB)
+                patches/client/net/minecraft/client/resources/model/BlockStateModelLoader.java.patch (745.00 B)
+                patches/client/net/minecraft/client/gui/spectator/categories/TeleportToPlayerMenuCategory.java.patch (550.00 B)
+                patches/client/net/minecraft/client/gui/screens/PresetFlatWorldScreen.java.patch (661.00 B)
+                patches/client/net/minecraft/client/gui/screens/inventory/BookViewScreen.java.patch (747.00 B)
+                patches/client/net/minecraft/client/gui/screens/worldselection/WorldOpenFlows.java.patch (619.00 B)
+                patches/client/net/minecraft/client/gui/screens/worldselection/WorldCreationUiState.java.patch (616.00 B)
+                patches/client/net/minecraft/client/sounds/SoundEngineExecutor.java.patch (288.00 B)
+                patches/client/net/minecraft/client/Minecraft.java.patch (570.00 B)
+                patches/client/net/minecraft/commands/execution/tasks/BuildContexts.java.patch (1.66 KB)
+                patches/client/net/minecraft/commands/synchronization/ArgumentTypeInfos.java.patch (1.93 KB)
+                patches/client/net/minecraft/commands/synchronization/SuggestionProviders.java.patch (558.00 B)
+                patches/client/net/minecraft/commands/arguments/item/ItemInput.java.patch (445.00 B)
+                patches/client/net/minecraft/commands/arguments/OperationArgument.java.patch (545.00 B)
+                patches/client/net/minecraft/commands/arguments/ArgumentSignatures.java.patch (624.00 B)
+                patches/client/net/minecraft/commands/Commands.java.patch (721.00 B)
+                patches/client/net/minecraft/resources/HolderSetCodec.java.patch (530.00 B)
+                patches/client/net/minecraft/server/dedicated/Settings.java.patch (618.00 B)
+                patches/client/net/minecraft/server/commands/ReturnCommand.java.patch (679.00 B)
+                patches/client/net/minecraft/server/level/ChunkTaskPriorityQueue.java.patch (1.02 KB)
+                patches/client/net/minecraft/server/level/ServerLevel.java.patch (561.00 B)
+                patches/client/net/minecraft/server/level/ServerChunkCache.java.patch (361.00 B)
+                patches/client/net/minecraft/server/MinecraftServer.java.patch (338.00 B)
+                patches/client/net/minecraft/server/network/ServerGamePacketListenerImpl.java.patch (1.64 KB)
+                patches/client/net/minecraft/core/registries/BuiltInRegistries.java.patch (604.00 B)
+                patches/client/net/minecraft/core/Registry.java.patch (488.00 B)
+                patches/client/net/minecraft/core/component/DataComponentType.java.patch (471.00 B)
+                patches/client/net/minecraft/core/component/TypedDataComponent.java.patch (1.12 KB)
+                patches/client/net/minecraft/core/component/DataComponentPatch.java.patch (736.00 B)
+                patches/client/net/minecraft/core/RegistrySetBuilder.java.patch (764.00 B)
+                patches/client/net/minecraft/nbt/NbtOps.java.patch (631.00 B)
+                patches/client/net/minecraft/nbt/TagParser.java.patch (688.00 B)
+                patches/client/net/minecraft/data/tags/ItemTagsProvider.java.patch (790.00 B)
+                patches/client/net/minecraft/data/info/RegistryDumpReport.java.patch (520.00 B)
+                patches/client/net/minecraft/world/item/EitherHolder.java.patch (499.00 B)
+                patches/client/net/minecraft/world/item/AdventureModePredicate.java.patch (512.00 B)
+                patches/client/net/minecraft/world/item/enchantment/ConditionalEffect.java.patch (790.00 B)
+                patches/client/net/minecraft/world/item/crafting/RecipeManager.java.patch (590.00 B)
+                patches/client/net/minecraft/world/inventory/AbstractFurnaceMenu.java.patch (569.00 B)
+                patches/client/net/minecraft/world/entity/ai/behavior/InteractWith.java.patch (787.00 B)
+                patches/client/net/minecraft/world/entity/ai/Brain.java.patch (851.00 B)
+                patches/client/net/minecraft/world/entity/Leashable.java.patch (2.24 KB)
+                patches/client/net/minecraft/world/entity/Entity.java.patch (394.00 B)
+                patches/client/net/minecraft/world/entity/monster/piglin/PiglinAi.java.patch (2.99 KB)
+                patches/client/net/minecraft/world/entity/monster/piglin/StartHuntingHoglin.java.patch (1.45 KB)
+                patches/client/net/minecraft/world/entity/monster/hoglin/HoglinAi.java.patch (654.00 B)
+                patches/client/net/minecraft/world/entity/animal/axolotl/AxolotlAi.java.patch (637.00 B)
+                patches/client/net/minecraft/world/entity/animal/Sheep.java.patch (590.00 B)
+                patches/client/net/minecraft/world/entity/SpawnPlacements.java.patch (673.00 B)
+                patches/client/net/minecraft/world/entity/TamableAnimal.java.patch (453.00 B)
+                patches/client/net/minecraft/world/entity/projectile/AbstractArrow.java.patch (552.00 B)
+                patches/client/net/minecraft/world/ticks/SavedTick.java.patch (506.00 B)
+                patches/client/net/minecraft/world/level/levelgen/presets/WorldPresets.java.patch (774.00 B)
+                patches/client/net/minecraft/world/level/biome/Climate.java.patch (711.00 B)
+                patches/client/net/minecraft/world/level/chunk/PalettedContainer.java.patch (698.00 B)
+                patches/client/net/minecraft/world/level/block/entity/AbstractFurnaceBlockEntity.java.patch (585.00 B)
+                patches/client/net/minecraft/world/level/block/BaseEntityBlock.java.patch (513.00 B)
+                patches/client/net/minecraft/world/level/storage/loot/predicates/LootItemBlockStatePropertyCondition.java.patch (817.00 B)
+                patches/client/net/minecraft/world/level/GameRules.java.patch (661.00 B)
+                patches/client/net/minecraft/util/SortedArraySet.java.patch (440.00 B)
+                patches/client/net/minecraft/util/ExtraCodecs.java.patch (1.31 KB)
+                patches/client/net/minecraft/util/datafix/fixes/AddNewChoices.java.patch (530.00 B)
+                patches/client/net/minecraft/util/datafix/fixes/ChunkBedBlockEntityInjecterFix.java.patch (874.00 B)
+                patches/client/net/minecraft/util/datafix/fixes/ItemSpawnEggFix.java.patch (859.00 B)
+                patches/client/net/minecraft/util/datafix/fixes/OptionsKeyLwjgl3Fix.java.patch (607.00 B)
+                patches/client/net/minecraft/util/datafix/fixes/BlockEntityUUIDFix.java.patch (580.00 B)
+                patches/client/net/minecraft/util/datafix/fixes/LeavesFix.java.patch (716.00 B)
+                patches/client/net/minecraft/util/datafix/fixes/OptionsKeyTranslationFix.java.patch (571.00 B)
+                patches/client/net/minecraft/util/datafix/fixes/FixProjectileStoredItem.java.patch (734.00 B)
+                patches/client/net/minecraft/util/datafix/fixes/ChunkProtoTickListFix.java.patch (680.00 B)
+                patches/client/net/minecraft/util/datafix/fixes/ChunkHeightAndBiomeFix.java.patch (602.00 B)
+                patches/client/net/minecraft/util/datafix/DataFixers.java.patch (1.38 KB)
+                patches/client/net/minecraft/util/EncoderCache.java.patch (571.00 B)
+                patches/client/net/minecraft/advancements/critereon/EntitySubPredicates.java.patch (1.19 KB)
+                patches/client/net/minecraft/advancements/critereon/MinMaxBounds.java.patch (1.63 KB)
+                patches/client/net/minecraft/advancements/critereon/PlayerPredicate.java.patch (1.05 KB)
+                patches/client/net/minecraft/network/protocol/common/custom/CustomPacketPayload.java.patch (646.00 B)
+                patches/client/net/minecraft/network/protocol/configuration/ClientboundUpdateEnabledFeaturesPacket.java.patch (590.00 B)
+                patches/client/net/minecraft/network/protocol/ProtocolInfoBuilder.java.patch (679.00 B)
+                patches/client/net/minecraft/network/chat/LastSeenMessages.java.patch (631.00 B)
+                patches/client/net/minecraft/network/codec/StreamCodec.java.patch (283.00 B)
+                patches/client/net/minecraft/network/syncher/EntityDataSerializer.java.patch (469.00 B)
+                patches/server/net/minecraft/commands/execution/tasks/BuildContexts.java.patch (1.66 KB)
+                patches/server/net/minecraft/commands/synchronization/ArgumentTypeInfos.java.patch (1.93 KB)
+                patches/server/net/minecraft/commands/synchronization/SuggestionProviders.java.patch (558.00 B)
+                patches/server/net/minecraft/commands/arguments/item/ItemInput.java.patch (445.00 B)
+                patches/server/net/minecraft/commands/arguments/OperationArgument.java.patch (545.00 B)
+                patches/server/net/minecraft/commands/arguments/ArgumentSignatures.java.patch (624.00 B)
+                patches/server/net/minecraft/commands/Commands.java.patch (721.00 B)
+                patches/server/net/minecraft/resources/HolderSetCodec.java.patch (530.00 B)
+                patches/server/net/minecraft/server/dedicated/Settings.java.patch (618.00 B)
+                patches/server/net/minecraft/server/commands/ReturnCommand.java.patch (679.00 B)
+                patches/server/net/minecraft/server/level/ChunkTaskPriorityQueue.java.patch (1.02 KB)
+                patches/server/net/minecraft/server/level/ServerLevel.java.patch (561.00 B)
+                patches/server/net/minecraft/server/level/ServerChunkCache.java.patch (361.00 B)
+                patches/server/net/minecraft/server/MinecraftServer.java.patch (338.00 B)
+                patches/server/net/minecraft/server/network/ServerGamePacketListenerImpl.java.patch (1.64 KB)
+                patches/server/net/minecraft/core/registries/BuiltInRegistries.java.patch (604.00 B)
+                patches/server/net/minecraft/core/Registry.java.patch (488.00 B)
+                patches/server/net/minecraft/core/component/DataComponentType.java.patch (471.00 B)
+                patches/server/net/minecraft/core/component/TypedDataComponent.java.patch (1.12 KB)
+                patches/server/net/minecraft/core/component/DataComponentPatch.java.patch (736.00 B)
+                patches/server/net/minecraft/core/RegistrySetBuilder.java.patch (764.00 B)
+                patches/server/net/minecraft/nbt/NbtOps.java.patch (631.00 B)
+                patches/server/net/minecraft/nbt/TagParser.java.patch (688.00 B)
+                patches/server/net/minecraft/data/tags/ItemTagsProvider.java.patch (790.00 B)
+                patches/server/net/minecraft/data/info/RegistryDumpReport.java.patch (520.00 B)
+                patches/server/net/minecraft/world/item/EitherHolder.java.patch (499.00 B)
+                patches/server/net/minecraft/world/item/AdventureModePredicate.java.patch (512.00 B)
+                patches/server/net/minecraft/world/item/enchantment/ConditionalEffect.java.patch (790.00 B)
+                patches/server/net/minecraft/world/item/crafting/RecipeManager.java.patch (590.00 B)
+                patches/server/net/minecraft/world/inventory/AbstractFurnaceMenu.java.patch (569.00 B)
+                patches/server/net/minecraft/world/entity/ai/behavior/InteractWith.java.patch (787.00 B)
+                patches/server/net/minecraft/world/entity/ai/Brain.java.patch (851.00 B)
+                patches/server/net/minecraft/world/entity/Leashable.java.patch (2.24 KB)
+                patches/server/net/minecraft/world/entity/Entity.java.patch (394.00 B)
+                patches/server/net/minecraft/world/entity/monster/piglin/PiglinAi.java.patch (2.99 KB)
+                patches/server/net/minecraft/world/entity/monster/piglin/StartHuntingHoglin.java.patch (1.45 KB)
+                patches/server/net/minecraft/world/entity/monster/hoglin/HoglinAi.java.patch (654.00 B)
+                patches/server/net/minecraft/world/entity/animal/axolotl/AxolotlAi.java.patch (637.00 B)
+                patches/server/net/minecraft/world/entity/animal/Sheep.java.patch (590.00 B)
+                patches/server/net/minecraft/world/entity/SpawnPlacements.java.patch (673.00 B)
+                patches/server/net/minecraft/world/entity/TamableAnimal.java.patch (453.00 B)
+                patches/server/net/minecraft/world/entity/projectile/AbstractArrow.java.patch (552.00 B)
+                patches/server/net/minecraft/world/ticks/SavedTick.java.patch (506.00 B)
+                patches/server/net/minecraft/world/level/levelgen/presets/WorldPresets.java.patch (774.00 B)
+                patches/server/net/minecraft/world/level/biome/Climate.java.patch (711.00 B)
+                patches/server/net/minecraft/world/level/chunk/PalettedContainer.java.patch (698.00 B)
+                patches/server/net/minecraft/world/level/block/entity/AbstractFurnaceBlockEntity.java.patch (585.00 B)
+                patches/server/net/minecraft/world/level/block/BaseEntityBlock.java.patch (513.00 B)
+                patches/server/net/minecraft/world/level/storage/loot/predicates/LootItemBlockStatePropertyCondition.java.patch (817.00 B)
+                patches/server/net/minecraft/world/level/GameRules.java.patch (661.00 B)
+                patches/server/net/minecraft/util/SortedArraySet.java.patch (440.00 B)
+                patches/server/net/minecraft/util/ExtraCodecs.java.patch (1.31 KB)
+                patches/server/net/minecraft/util/datafix/fixes/AddNewChoices.java.patch (530.00 B)
+                patches/server/net/minecraft/util/datafix/fixes/ChunkBedBlockEntityInjecterFix.java.patch (874.00 B)
+                patches/server/net/minecraft/util/datafix/fixes/ItemSpawnEggFix.java.patch (859.00 B)
+                patches/server/net/minecraft/util/datafix/fixes/OptionsKeyLwjgl3Fix.java.patch (607.00 B)
+                patches/server/net/minecraft/util/datafix/fixes/BlockEntityUUIDFix.java.patch (580.00 B)
+                patches/server/net/minecraft/util/datafix/fixes/LeavesFix.java.patch (716.00 B)
+                patches/server/net/minecraft/util/datafix/fixes/OptionsKeyTranslationFix.java.patch (571.00 B)
+                patches/server/net/minecraft/util/datafix/fixes/FixProjectileStoredItem.java.patch (734.00 B)
+                patches/server/net/minecraft/util/datafix/fixes/ChunkProtoTickListFix.java.patch (680.00 B)
+                patches/server/net/minecraft/util/datafix/fixes/ChunkHeightAndBiomeFix.java.patch (602.00 B)
+                patches/server/net/minecraft/util/datafix/DataFixers.java.patch (1.38 KB)
+                patches/server/net/minecraft/util/EncoderCache.java.patch (571.00 B)
+                patches/server/net/minecraft/advancements/critereon/EntitySubPredicates.java.patch (1.19 KB)
+                patches/server/net/minecraft/advancements/critereon/MinMaxBounds.java.patch (1.63 KB)
+                patches/server/net/minecraft/advancements/critereon/PlayerPredicate.java.patch (1.05 KB)
+                patches/server/net/minecraft/network/protocol/common/custom/CustomPacketPayload.java.patch (646.00 B)
+                patches/server/net/minecraft/network/protocol/configuration/ClientboundUpdateEnabledFeaturesPacket.java.patch (590.00 B)
+                patches/server/net/minecraft/network/protocol/ProtocolInfoBuilder.java.patch (679.00 B)
+                patches/server/net/minecraft/network/chat/LastSeenMessages.java.patch (631.00 B)
+                patches/server/net/minecraft/network/codec/StreamCodec.java.patch (283.00 B)
+                patches/server/net/minecraft/network/syncher/EntityDataSerializer.java.patch (469.00 B)
+                patches/joined/com/mojang/blaze3d/font/TrueTypeGlyphProvider.java.patch (629.00 B)
+                patches/joined/com/mojang/realmsclient/gui/screens/RealmsSelectWorldTemplateScreen.java.patch (3.71 KB)
+                patches/joined/net/minecraft/client/resources/model/BlockStateModelLoader.java.patch (745.00 B)
+                patches/joined/net/minecraft/client/gui/spectator/categories/TeleportToPlayerMenuCategory.java.patch (550.00 B)
+                patches/joined/net/minecraft/client/gui/screens/PresetFlatWorldScreen.java.patch (661.00 B)
+                patches/joined/net/minecraft/client/gui/screens/inventory/BookViewScreen.java.patch (747.00 B)
+                patches/joined/net/minecraft/client/gui/screens/worldselection/WorldOpenFlows.java.patch (619.00 B)
+                patches/joined/net/minecraft/client/gui/screens/worldselection/WorldCreationUiState.java.patch (616.00 B)
+                patches/joined/net/minecraft/client/sounds/SoundEngineExecutor.java.patch (288.00 B)
+                patches/joined/net/minecraft/client/Minecraft.java.patch (570.00 B)
+                patches/joined/net/minecraft/commands/execution/tasks/BuildContexts.java.patch (1.66 KB)
+                patches/joined/net/minecraft/commands/synchronization/ArgumentTypeInfos.java.patch (1.93 KB)
+                patches/joined/net/minecraft/commands/synchronization/SuggestionProviders.java.patch (558.00 B)
+                patches/joined/net/minecraft/commands/arguments/item/ItemInput.java.patch (445.00 B)
+                patches/joined/net/minecraft/commands/arguments/OperationArgument.java.patch (545.00 B)
+                patches/joined/net/minecraft/commands/arguments/ArgumentSignatures.java.patch (624.00 B)
+                patches/joined/net/minecraft/commands/Commands.java.patch (721.00 B)
+                patches/joined/net/minecraft/resources/HolderSetCodec.java.patch (530.00 B)
+                patches/joined/net/minecraft/server/dedicated/Settings.java.patch (618.00 B)
+                patches/joined/net/minecraft/server/commands/ReturnCommand.java.patch (679.00 B)
+                patches/joined/net/minecraft/server/level/ChunkTaskPriorityQueue.java.patch (1.02 KB)
+                patches/joined/net/minecraft/server/level/ServerLevel.java.patch (561.00 B)
+                patches/joined/net/minecraft/server/level/ServerChunkCache.java.patch (361.00 B)
+                patches/joined/net/minecraft/server/MinecraftServer.java.patch (338.00 B)
+                patches/joined/net/minecraft/server/network/ServerGamePacketListenerImpl.java.patch (1.64 KB)
+                patches/joined/net/minecraft/core/registries/BuiltInRegistries.java.patch (604.00 B)
+                patches/joined/net/minecraft/core/Registry.java.patch (488.00 B)
+                patches/joined/net/minecraft/core/component/DataComponentType.java.patch (471.00 B)
+                patches/joined/net/minecraft/core/component/TypedDataComponent.java.patch (1.12 KB)
+                patches/joined/net/minecraft/core/component/DataComponentPatch.java.patch (736.00 B)
+                patches/joined/net/minecraft/core/RegistrySetBuilder.java.patch (764.00 B)
+                patches/joined/net/minecraft/nbt/NbtOps.java.patch (631.00 B)
+                patches/joined/net/minecraft/nbt/TagParser.java.patch (688.00 B)
+                patches/joined/net/minecraft/data/tags/ItemTagsProvider.java.patch (790.00 B)
+                patches/joined/net/minecraft/data/info/RegistryDumpReport.java.patch (520.00 B)
+                patches/joined/net/minecraft/world/item/EitherHolder.java.patch (499.00 B)
+                patches/joined/net/minecraft/world/item/AdventureModePredicate.java.patch (512.00 B)
+                patches/joined/net/minecraft/world/item/enchantment/ConditionalEffect.java.patch (790.00 B)
+                patches/joined/net/minecraft/world/item/crafting/RecipeManager.java.patch (590.00 B)
+                patches/joined/net/minecraft/world/inventory/AbstractFurnaceMenu.java.patch (569.00 B)
+                patches/joined/net/minecraft/world/entity/ai/behavior/InteractWith.java.patch (787.00 B)
+                patches/joined/net/minecraft/world/entity/ai/Brain.java.patch (851.00 B)
+                patches/joined/net/minecraft/world/entity/Leashable.java.patch (2.24 KB)
+                patches/joined/net/minecraft/world/entity/Entity.java.patch (394.00 B)
+                patches/joined/net/minecraft/world/entity/monster/piglin/PiglinAi.java.patch (2.99 KB)
+                patches/joined/net/minecraft/world/entity/monster/piglin/StartHuntingHoglin.java.patch (1.45 KB)
+                patches/joined/net/minecraft/world/entity/monster/hoglin/HoglinAi.java.patch (654.00 B)
+                patches/joined/net/minecraft/world/entity/animal/axolotl/AxolotlAi.java.patch (637.00 B)
+                patches/joined/net/minecraft/world/entity/animal/Sheep.java.patch (590.00 B)
+                patches/joined/net/minecraft/world/entity/SpawnPlacements.java.patch (673.00 B)
+                patches/joined/net/minecraft/world/entity/TamableAnimal.java.patch (453.00 B)
+                patches/joined/net/minecraft/world/entity/projectile/AbstractArrow.java.patch (552.00 B)
+                patches/joined/net/minecraft/world/ticks/SavedTick.java.patch (506.00 B)
+                patches/joined/net/minecraft/world/level/levelgen/presets/WorldPresets.java.patch (774.00 B)
+                patches/joined/net/minecraft/world/level/biome/Climate.java.patch (711.00 B)
+                patches/joined/net/minecraft/world/level/chunk/PalettedContainer.java.patch (698.00 B)
+                patches/joined/net/minecraft/world/level/block/entity/AbstractFurnaceBlockEntity.java.patch (585.00 B)
+                patches/joined/net/minecraft/world/level/block/BaseEntityBlock.java.patch (513.00 B)
+                patches/joined/net/minecraft/world/level/storage/loot/predicates/LootItemBlockStatePropertyCondition.java.patch (817.00 B)
+                patches/joined/net/minecraft/world/level/GameRules.java.patch (661.00 B)
+                patches/joined/net/minecraft/util/SortedArraySet.java.patch (440.00 B)
+                patches/joined/net/minecraft/util/ExtraCodecs.java.patch (1.31 KB)
+                patches/joined/net/minecraft/util/datafix/fixes/AddNewChoices.java.patch (530.00 B)
+                patches/joined/net/minecraft/util/datafix/fixes/ChunkBedBlockEntityInjecterFix.java.patch (874.00 B)
+                patches/joined/net/minecraft/util/datafix/fixes/ItemSpawnEggFix.java.patch (859.00 B)
+                patches/joined/net/minecraft/util/datafix/fixes/OptionsKeyLwjgl3Fix.java.patch (607.00 B)
+                patches/joined/net/minecraft/util/datafix/fixes/BlockEntityUUIDFix.java.patch (580.00 B)
+                patches/joined/net/minecraft/util/datafix/fixes/LeavesFix.java.patch (716.00 B)
+                patches/joined/net/minecraft/util/datafix/fixes/OptionsKeyTranslationFix.java.patch (571.00 B)
+                patches/joined/net/minecraft/util/datafix/fixes/FixProjectileStoredItem.java.patch (734.00 B)
+                patches/joined/net/minecraft/util/datafix/fixes/ChunkProtoTickListFix.java.patch (680.00 B)
+                patches/joined/net/minecraft/util/datafix/fixes/ChunkHeightAndBiomeFix.java.patch (602.00 B)
+                patches/joined/net/minecraft/util/datafix/DataFixers.java.patch (1.38 KB)
+                patches/joined/net/minecraft/util/EncoderCache.java.patch (571.00 B)
+                patches/joined/net/minecraft/advancements/critereon/EntitySubPredicates.java.patch (1.19 KB)
+                patches/joined/net/minecraft/advancements/critereon/MinMaxBounds.java.patch (1.63 KB)
+                patches/joined/net/minecraft/advancements/critereon/PlayerPredicate.java.patch (1.05 KB)
+                patches/joined/net/minecraft/network/protocol/common/custom/CustomPacketPayload.java.patch (646.00 B)
+                patches/joined/net/minecraft/network/protocol/configuration/ClientboundUpdateEnabledFeaturesPacket.java.patch (590.00 B)
+                patches/joined/net/minecraft/network/protocol/ProtocolInfoBuilder.java.patch (679.00 B)
+                patches/joined/net/minecraft/network/chat/LastSeenMessages.java.patch (631.00 B)
+                patches/joined/net/minecraft/network/codec/StreamCodec.java.patch (283.00 B)
+                patches/joined/net/minecraft/network/syncher/EntityDataSerializer.java.patch (469.00 B)
+                config/inject/mcp/client/Start.java (1.63 KB)
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/srgutils/1.0.0
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/neoforged/srgutils/1.0.0/srgutils-1.0.0.jar | 69.75 KB | 2026-11-28 05:30:19
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/sf/jopt-simple
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/sf/jopt-simple/jopt-simple
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/net/sf/jopt-simple/jopt-simple/5.0.4
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar | 76.31 KB | 2026-11-28 05:30:15
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/antlr
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/checkerframework
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/codehaus
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/jline
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/joml
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/lz4
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/openjdk
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/slf4j
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/antlr/antlr4-runtime
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/antlr/antlr4-runtime/4.13.1
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/antlr/antlr4-runtime/4.13.1/antlr4-runtime-4.13.1.jar | 318.66 KB | 2026-11-28 05:30:16
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/maven
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-collections4
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-lang3
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-text
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-collections4/4.2
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-collections4/4.2/commons-collections4-4.2.jar | 735.15 KB | 2026-11-28 05:30:21
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-lang3/3.14.0
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-lang3/3.8.1
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-lang3/3.14.0/commons-lang3-3.14.0.jar | 642.53 KB | 2026-11-28 05:30:13
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-lang3/3.8.1/commons-lang3-3.8.1.jar | 490.12 KB | 2026-11-28 05:30:21
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-text/1.3
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/commons/commons-text/1.3/commons-text-1.3.jar | 178.67 KB | 2026-11-28 05:30:21
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging/log4j
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging/log4j/log4j-api
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging/log4j/log4j-core
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging/log4j/log4j-slf4j2-impl
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging/log4j/log4j-api/2.22.1
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging/log4j/log4j-api/2.22.1/log4j-api-2.22.1.jar | 327.15 KB | 2026-11-28 05:30:16
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging/log4j/log4j-core/2.22.1
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging/log4j/log4j-core/2.22.1/log4j-core-2.22.1.jar | 1.81 MB | 2026-11-28 05:30:15
+                [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1
+                  [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.22.1/log4j-slf4j2-impl-2.22.1.jar | 26.72 KB | 2026-11-28 05:30:15
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/maven/maven-artifact
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/maven/maven-artifact/3.8.5
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/apache/maven/maven-artifact/3.8.5/maven-artifact-3.8.5.jar | 56.72 KB | 2026-11-28 05:30:11
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/checkerframework/checker-qual
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/checkerframework/checker-qual/3.33.0
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/checkerframework/checker-qual/3.33.0/checker-qual-3.33.0.jar | 218.73 KB | 2026-11-28 05:30:17
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/codehaus/plexus
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/codehaus/plexus/plexus-utils
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/codehaus/plexus/plexus-utils/3.3.0
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/codehaus/plexus/plexus-utils/3.3.0/plexus-utils-3.3.0.jar | 257.08 KB | 2026-11-28 05:30:16
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/jline/jline-reader
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/jline/jline-terminal
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/jline/jline-reader/3.20.0
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/jline/jline-reader/3.20.0/jline-reader-3.20.0.jar | 167.04 KB | 2026-11-28 05:30:17
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/jline/jline-terminal/3.20.0
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/jline/jline-terminal/3.20.0/jline-terminal-3.20.0.jar | 223.13 KB | 2026-11-28 05:30:17
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/joml/joml
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/joml/joml/1.10.5
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/joml/joml/1.10.5/joml-1.10.5.jar | 695.39 KB | 2026-11-28 05:30:23
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/lz4/lz4-java
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/lz4/lz4-java/1.8.0
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/lz4/lz4-java/1.8.0/lz4-java-1.8.0.jar | 666.80 KB | 2026-11-28 05:30:23
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/openjdk/nashorn
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/openjdk/nashorn/nashorn-core
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/openjdk/nashorn/nashorn-core/15.4
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar | 2.07 MB | 2026-11-28 05:30:13
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-analysis
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-commons
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-tree
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-util
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm/9.10.1
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm/9.3
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar | 123.19 KB | 2026-11-28 05:30:15
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm/9.3/asm-9.3.jar | 119.31 KB | 2026-11-28 05:30:20
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-analysis/9.10.1
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-analysis/9.3
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar | 34.32 KB | 2026-11-28 05:30:14
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-analysis/9.3/asm-analysis-9.3.jar | 33.47 KB | 2026-11-28 05:30:20
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-commons/9.10.1
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-commons/9.3
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar | 73.09 KB | 2026-11-28 05:30:14
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-commons/9.3/asm-commons-9.3.jar | 71.01 KB | 2026-11-28 05:30:19
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-tree/9.10.1
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-tree/9.3
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar | 50.74 KB | 2026-11-28 05:30:14
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-tree/9.3/asm-tree-9.3.jar | 51.43 KB | 2026-11-28 05:30:20
+              [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-util/9.10.1
+                [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar | 93.39 KB | 2026-11-28 05:30:14
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/slf4j/slf4j-api
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/libraries/org/slf4j/slf4j-api/2.0.9
+              [FILE] /home/wjdtmddnjs129f/crota-test/server/libraries/org/slf4j/slf4j-api/2.0.9/slf4j-api-2.0.9.jar | 63.07 KB | 2026-11-28 05:30:16
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/logs/almostunified
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/2026-11-28-1.log.gz | 46.10 KB | 2026-11-28 09:20:46
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/2026-11-28-2.log.gz | 44.52 KB | 2026-11-28 09:22:43
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/2026-11-28-3.log.gz | 44.30 KB | 2026-11-28 09:29:23
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/2026-11-28-4.log.gz | 44.36 KB | 2026-11-28 09:34:27
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/2026-11-28-5.log.gz | 43.90 KB | 2026-11-28 09:53:37
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/2026-11-28-6.log.gz | 42.92 KB | 2026-11-30 12:54:54
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/debug-1.log.gz | 435.69 KB | 2026-11-30 12:54:55
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/debug-2.log.gz | 451.34 KB | 2026-11-28 09:53:37
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/debug-3.log.gz | 447.18 KB | 2026-11-28 09:34:27
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/debug-4.log.gz | 441.90 KB | 2026-11-28 09:29:24
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/debug-5.log.gz | 447.30 KB | 2026-11-28 09:22:43
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/debug.log | 5.57 MB | 2026-11-30 12:57:03
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/latest.log | 425.56 KB | 2026-11-30 12:57:03
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/logs/almostunified/almostunified.log | 2.18 KB | 2026-11-30 12:55:36
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/aerocopycats-1.1.1.jar | 14.36 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/aeronautics_blast_physics-0.1.0.jar | 12.07 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/aeronauticscompat-1.1.3.jar | 42.74 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/aeroworks-1.5.0.jar | 771.63 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/alltheleaks-1.1.16-1.21.1-neoforge.jar | 560.31 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/almostunified-neoforge-1.21.1-1.4.2.jar | 288.18 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/alternate_current-mc1.21-1.9.0.jar | 49.24 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/amendments-1.21-2.3.1-neoforge.jar | 1.18 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/appleskin-neoforge-mc1.21-3.0.9.jar | 74.03 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/architectury-13.0.12-neoforge.jar | 571.03 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/ArmorPoser-neoforge-1.21.1-6.2.4.jar | 123.60 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/ash_api-neoforge-21.1.1.jar | 29.77 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/asynclogger-2.2.3+1.21.1-neoforge.jar | 575.82 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/azimuth-1.4.10.jar | 140.45 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/baguettelib-1.21.1-NeoForge-2.0.7.jar | 83.73 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/better-compatability-checker-neoforge-21.1.8.jar | 24.50 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/biomespy-neoforge-1.21.1-1.3.3.jar | 37.66 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/bits_n_bobs-2.3.5.jar | 2.32 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/boatiview-neoforge-0.0.6-1.21.1.jar | 51.56 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/byepregen-1.21.1-1.1.3.4.jar | 888.90 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar | 3.55 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/cc-tweaked-1.21.1-forge-1.120.2.jar | 2.98 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/cerulean-neoforge-1.0.0-1.21.1.jar | 332.54 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/chunksending-1.21-4.1.jar | 26.58 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Chunky-NeoForge-1.4.23.jar | 332.59 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/climbable_ropes-2.2.3.jar | 101.94 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/cloth-config-15.0.140-neoforge.jar | 1.11 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Clumps-neoforge-1.21.1-19.0.0.1.jar | 17.95 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/coastersengineered-1.21.1-1.1.1.jar | 527.01 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/compactflap-neoforge-1.21.1-1.0.4.1.jar | 141.83 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/connector-2.0.0-beta.17+1.21.1-full.jar | 4.36 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Controlling-neoforge-1.21.1-19.0.5.jar | 75.74 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/copycats-3.0.11-mc.1.21.1-neoforge.jar | 1.72 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/coroutil-neoforge-1.21.0-1.3.9.jar | 64.18 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/cosmeticarmorreworked-1.21.1-v1-neoforge.jar | 90.55 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create-1.21.1-6.0.10.jar | 18.24 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create-access-denied-0.0.4+c6.0.10.mc1.21.1.jar | 88.92 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create-aeronautics-bundled-1.21.1-1.3.3.jar | 31.60 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create-aeronautics-lift-patch-1.1.0.jar | 6.21 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Create-Encased-1.21.1-1.10.1-fix1.jar | 3.24 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create-enchantment-industry-2.4.2.jar | 1.22 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create-frogport-reworked-1.0.1.jar | 287.42 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create-shufflefilter-2.2.0-neo.jar | 217.66 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create-stockmarket-1.1.1+mc1.21.1.jar | 453.69 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create-stuff-additions1.21.1_v2.1.4b.jar | 1.28 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_aero_radar-0.1.1-1.21.1.jar | 156.46 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_aeronautics_toolgun-0.3.9.jar | 1.88 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_aeronautics_transmission_linkage-0.2.9.jar | 719.30 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_connected-1.3.3-mc1.21.1.jar | 6.47 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_flight_control-neoforge-0.8.5.jar | 5.82 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_oxidized-0.1.3.jar | 118.45 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_package_tooltip-1.2.jar | 20.99 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_pattern_schematics-2.0.10.jar | 216.57 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_power_loader-2.0.5-mc1.21.1.jar | 432.00 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_radar-5.1.3-1.21.1.jar | 5.47 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_sa_curios_jetpacks-neoforge-1.21.1-1.2.4.jar | 44.24 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_sophback_compat-1.0.jar | 663.92 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_submarine-3.4.8.jar | 11.86 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_tweaked_controllers-1.21.1-1.2.7.jar | 296.23 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/create_vibrant_vaults-0.3.2.jar | 2.56 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createaddoncompatibility-neoforge-1.21.1-1.0.0.jar | 154.68 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createaeronauticscurios-neoforge-1.21.1-2.3.jar | 44.20 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createbigcannons-5.11.7+mc.1.21.1.jar | 3.60 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createcobblestone-1.5.1+neoforge-1.21.1-160.jar | 560.14 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createdeco-2.1.3.jar | 3.17 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createdieselgenerators-1.21.1-1.3.16.jar | 3.01 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/CreateDragonsPlus-1.11.9.jar | 1.04 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar | 562.25 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createframed-1.21.1-1.8.2.jar | 2.74 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createliquidfuel-3.0.0-1.21.1.jar | 21.30 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createnuclear-2.0.2-neoforge.jar | 8.16 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createpropulsion-1.1.5.jar | 1.63 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar | 4.46 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/createredstonelinkgui-1.21.1-1.9.2.jar | 238.26 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar | 1.18 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/cristellib-neoforge-1.21.1-3.1.7.jar | 569.85 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/crotachat-1.0.0.jar | 20.02 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/cupboard-1.21.1-4.2.jar | 29.80 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/curios-neoforge-9.6.1-1.21.1.jar | 402.28 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/deployer-1.0.0.jar | 1.98 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Design-n-Decor-1.21.1-2.2b.jar | 6.04 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/diegesis-neoforge-1.21.1-1.0.0-beta.19.4.jar | 1.21 MB | 2026-11-28 08:20:50
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/dragonlib-3.0.29+mc1.21.1-neoforge.jar | 2.02 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/drivebysable-r2.1.0.jar | 2.03 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/easy-villagers-neoforge-1.21.1-1.1.49.jar | 445.93 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/electroenergetics-1.21.1-1.1.4.jar | 4.55 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/explosiveenhancement-neoforge-1.21.1-1.2.0.jar | 93.96 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/exposure-neoforge-1.21.1-1.9.21.jar | 2.10 MB | 2026-11-28 08:21:02
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/extra_gauges-2.2.0.jar | 1.04 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/FarmersDelight-1.21.1-1.3.4.jar | 3.01 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar | 10.17 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/fastasyncworldsave-1.21-2.6.jar | 10.79 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/FastFurnace-1.21.1-9.0.1.jar | 4.51 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/FastSuite-1.21.1-6.0.7.jar | 27.53 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/FastWorkbench-1.21.1-9.1.3.jar | 27.96 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/ferritecore-7.0.3-neoforge.jar | 118.71 KB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar | 5.35 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar | 2.28 MB | 2026-11-28 06:41:48
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/gadgets-and-gizmos-bundled-2.0-pre-release-4.jar | 34.78 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/geckolib-neoforge-1.21.1-4.9.5.jar | 623.99 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/immersive_paintings-neoforge-1.21.1-0.8.1.jar | 5.29 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Jade-1.21.1-NeoForge-15.10.6.jar | 709.82 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/jasione-1.0.9+1.21.1-neoforge.jar | 730.60 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/jei-1.21.1-neoforge-19.76.1.482.jar | 6.77 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/kotlinforforge-5.13.0-all.jar | 7.02 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar | 992.06 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/larion-neoforge-1.21.1-4.3.0.jar | 77.46 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/leaky-1.21-3.8.jar | 39.56 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/lever-drugster-1.8.8.jar | 466.02 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/linearbearing-1.2.6.jar | 144.92 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/lithium-neoforge-0.15.4+mc1.21.1.jar | 756.07 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/loconautics-0.1.4BETA.jar | 5.04 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/lucis-1.21.1-1.0.2.jar | 149.98 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar | 339.11 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/modernfix-neoforge-5.28.0-mc1.21.1.jar | 628.05 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/moonlight-1.21.1-3.8.5-neoforge.jar | 2.22 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/NaturesCompass-1.21.1-3.4.0-neoforge.jar | 219.39 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar | 45.53 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Placebo-1.21.1-9.9.4.jar | 318.42 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Platform-neoforge-1.21.1-1.4.2.jar | 537.86 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/polymorph-neoforge-1.1.0+1.21.1.jar | 170.87 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.jar | 1.38 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/quick-pack-neoforge-1.5.2-1.21.1.jar | 20.97 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/ragdoll_corpse-1.21.1-0.3.0.jar | 865.21 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/ragdoll_reactions-1.21.1-0.7.0.jar | 221.20 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/ragdollpushmod-1.1.jar | 14.39 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/railways-0.2.1+neoforge-mc1.21.1.jar | 11.56 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/recipeessentials-1.21.1-4.7.jar | 42.95 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/resourcefulconfig-neoforge-1.21-3.0.11.jar | 333.02 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar | 74.58 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/rubberworks-neoforge-1.21.1-1.1.4.jar | 253.37 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sable-dynamic-lights-1.21.1-1.0.0.jar | 50.64 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sable-neoforge-1.21.1-2.0.6.jar | 12.38 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sable_player_ragdoll-1.21.1-0.7.5.jar | 1.40 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sable_sa_compat-1.0.4.jar | 34.06 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sablecleanup-0.3.0.jar | 164.76 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sablephysicscompat-1.3.0.jar | 24.74 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Scribble-1.5.1+mc1.21-neoforge.jar | 84.91 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Searchables-neoforge-1.21.1-1.0.2.jar | 75.51 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/servercore-neoforge-1.5.19+1.21.1.jar | 1.39 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/simulatedcoasters-0.1.6.jar | 1.82 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sliceanddice-4.3.4-neoforge.jar | 1.29 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/smoothchunk-1.21-4.4.jar | 15.38 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/snassets-1.0.3.jar | 34.13 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sophisticatedairtank-1.1.0-1.21.1.jar | 107.68 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar | 1.21 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar | 91.85 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sophisticatedcore-1.21.1-1.5.43.2504.jar | 1.77 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar | 199.44 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/spark-1.10.124-neoforge.jar | 3.47 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/SSRD-1.8.5-1.21.1.jar | 69.29 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/Stam1oCreateTweaks-1.0.8+1.21.1-Neo.jar | 173.69 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/StrawStatues-v21.1.0-1.21.1-NeoForge.jar | 305.71 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/structure_layout_optimizer-neoforge-1.0.13.jar | 92.84 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/structureessentials-1.21.1-5.1.jar | 59.50 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/struts-1.3.1.jar | 211.60 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/supplementaries-1.21.1-4.1.4-neoforge.jar | 13.30 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/threadtweak-1.21.1-NeoForge-1.0.0.jar | 18.94 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar | 1.06 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/tracks_plus-1.0.6b7.jar | 599.16 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/tradeworks-1.0.7.jar | 1.56 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/treeplacer-neoforge-1.21.1-2.2.0.jar | 32.66 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/tt20-0.9.3-mc1.21.1-neoforge.jar | 670.96 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/txnilib-neoforge-1.0.24-1.21.1.jar | 5.99 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar | 60.91 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/vista-1.21.1-5.6.10-neoforge.jar | 5.62 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/voicechat-neoforge-1.21.1-2.6.22.jar | 4.69 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/voxy-server-side-neoforge.jar | 13.94 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/VS-Sable-HoseConnectors-0.2.2-1.21.1.jar | 1.99 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/wakes-1.21.1-NeoForge-1.4.1.jar | 217.22 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/watut-neoforge-1.21.0-1.2.7.jar | 422.14 KB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/wwoo-neoforge-2.6.7.jar | 5.50 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/xaerominimap-neoforge-1.21.1-26.6.0.jar | 2.09 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar | 1.36 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar | 1.07 MB | 2026-11-28 06:41:49
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/mods/zfastnoise-1.0.13+1.21.1+neoforge.jar | 38.60 KB | 2026-11-28 06:41:49
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/data
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/datapacks
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/DIM-1
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/DIM1
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/dimensions
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/entities
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/playerdata
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/poi
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/region
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/serverconfig
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/sublevels
+      [DIR] /home/wjdtmddnjs129f/crota-test/server/world/vss-lod
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/world/alternate-current.conf | 51.00 B | 2026-11-28 09:57:04
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/world/level.dat | 5.71 KB | 2026-11-30 12:57:03
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/world/level.dat_old | 5.71 KB | 2026-11-30 12:57:00
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/world/mfix_stronghold_cache_v2.nbt | 727.00 B | 2026-11-28 09:54:38
+      [FILE] /home/wjdtmddnjs129f/crota-test/server/world/session.lock | 3.00 B | 2026-11-30 12:55:32
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/world/data/mezz_config
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/aeronautics_unloaded_balloons.dat | 81.00 B | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/createrailwaysnavigator_train_data.nbt | 76.00 B | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/diagnostic_tablet.db | 28.00 KB | 2026-11-28 09:57:04
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/drivebysable_network.dat | 86.00 B | 2026-11-28 09:57:04
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/loconautics_sable_trains.dat | 58.00 B | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/loconautics_track_host_frames.dat | 58.00 B | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/loconautics_turntable_ghosts.dat | 58.00 B | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/neoforge_data_attachments.dat | 49.00 B | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/raids.dat | 90.00 B | 2026-11-30 12:57:00
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/ritchiesprojectilelib_chunk_manager.dat | 64.00 B | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/sable_sub_level_force_load_tickets.dat | 59.00 B | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/ship-control-maps.db | 140.00 KB | 2026-11-28 09:54:48
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/simulated_devices.dat | 59.00 B | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/tablet_friends.db | 20.00 KB | 2026-11-28 09:54:48
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/data/mezz_config/server-id.txt | 37.00 B | 2026-11-28 09:54:45
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/world/DIM-1/data
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/world/DIM-1/sublevels
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM-1/data/aeronautics_unloaded_balloons.dat | 81.00 B | 2026-11-30 12:57:02
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM-1/data/drivebysable_network.dat | 86.00 B | 2026-11-28 09:57:04
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM-1/data/neoforge_data_attachments.dat | 49.00 B | 2026-11-30 12:57:02
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM-1/data/raids.dat | 90.00 B | 2026-11-30 12:57:00
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM-1/data/ritchiesprojectilelib_chunk_manager.dat | 64.00 B | 2026-11-30 12:57:02
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM-1/data/sable_sub_level_force_load_tickets.dat | 59.00 B | 2026-11-30 12:57:02
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM-1/data/simulated_devices.dat | 59.00 B | 2026-11-30 12:57:02
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/world/DIM1/data
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/world/DIM1/sublevels
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM1/data/aeronautics_unloaded_balloons.dat | 81.00 B | 2026-11-30 12:57:03
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM1/data/drivebysable_network.dat | 86.00 B | 2026-11-28 09:57:04
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM1/data/neoforge_data_attachments.dat | 49.00 B | 2026-11-30 12:57:03
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM1/data/raids_end.dat | 90.00 B | 2026-11-30 12:57:00
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM1/data/ritchiesprojectilelib_chunk_manager.dat | 64.00 B | 2026-11-30 12:57:02
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM1/data/sable_sub_level_force_load_tickets.dat | 59.00 B | 2026-11-30 12:57:02
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/DIM1/data/simulated_devices.dat | 59.00 B | 2026-11-30 12:57:03
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/world/dimensions/minecraft
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/world/dimensions/minecraft/server_faucet_test_level
+          [DIR] /home/wjdtmddnjs129f/crota-test/server/world/dimensions/minecraft/server_projectile_test_level
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/world/dimensions/minecraft/server_faucet_test_level/data
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/world/dimensions/minecraft/server_faucet_test_level/sublevels
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/world/dimensions/minecraft/server_projectile_test_level/data
+            [DIR] /home/wjdtmddnjs129f/crota-test/server/world/dimensions/minecraft/server_projectile_test_level/sublevels
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/entities/r.-1.-1.mca | 16.00 KB | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/entities/r.-1.0.mca | 24.00 KB | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/entities/r.0.-1.mca | 16.00 KB | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/entities/r.0.0.mca | 20.00 KB | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/poi/r.-1.-1.mca | 0.00 B | 2026-11-28 09:54:28
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/poi/r.-1.0.mca | 12.00 KB | 2026-11-28 09:57:04
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/poi/r.0.-1.mca | 0.00 B | 2026-11-28 09:54:28
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/poi/r.0.0.mca | 0.00 B | 2026-11-28 09:54:28
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/region/r.-1.-1.mca | 1.03 MB | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/region/r.-1.0.mca | 1.73 MB | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/region/r.0.-1.mca | 672.00 KB | 2026-11-30 12:57:02
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/region/r.0.0.mca | 1.09 MB | 2026-11-30 12:57:02
+        [DIR] /home/wjdtmddnjs129f/crota-test/server/world/serverconfig/jei
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/serverconfig/readme.txt | 469.00 B | 2026-11-28 09:54:25
+          [FILE] /home/wjdtmddnjs129f/crota-test/server/world/serverconfig/jei/jei-server.ini | 738.00 B | 2026-11-28 09:54:45
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/sublevels/r.-1.-1.slvlr | 4.00 KB | 2026-11-28 09:57:04
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/sublevels/r.-1.0.slvlr | 4.00 KB | 2026-11-28 09:57:04
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/sublevels/r.0.-1.slvlr | 4.00 KB | 2026-11-28 09:57:04
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/sublevels/r.0.0.slvlr | 4.00 KB | 2026-11-28 09:57:04
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/vss-lod/.lss-store.lock | 0.00 B | 2026-11-28 09:54:47
+        [FILE] /home/wjdtmddnjs129f/crota-test/server/world/vss-lod/store.db | 704.00 KB | 2026-11-30 12:57:02
 
-===== 업로드한 ZIP 내부 =====
-모드 파일 수: 176
-aerocopycats-1.1.1.jar (0.01 MB)
-aeronautics_blast_physics-0.1.0.jar (0.01 MB)
-aeronauticscompat-1.1.3.jar (0.04 MB)
-aeroworks-1.5.0.jar (0.75 MB)
-alltheleaks-1.1.16-1.21.1-neoforge.jar (0.55 MB)
-almostunified-neoforge-1.21.1-1.4.2.jar (0.28 MB)
-alternate_current-mc1.21-1.9.0.jar (0.05 MB)
-amendments-1.21-2.3.2-neoforge.jar (1.18 MB)
-appleskin-neoforge-mc1.21-3.0.9.jar (0.07 MB)
-architectury-13.0.12-neoforge.jar (0.56 MB)
-ArmorPoser-neoforge-1.21.1-6.2.4.jar (0.12 MB)
-ash_api-neoforge-21.1.1.jar (0.03 MB)
-asynclogger-2.2.3+1.21.1-neoforge.jar (0.56 MB)
-azimuth-1.4.10.jar (0.14 MB)
-baguettelib-1.21.1-NeoForge-2.0.7.jar (0.08 MB)
-better-compatability-checker-neoforge-21.1.8.jar (0.02 MB)
-biomespy-neoforge-1.21.1-1.3.3.jar (0.04 MB)
-bits_n_bobs-2.3.5.jar (2.32 MB)
-boatiview-neoforge-0.0.6-1.21.1.jar (0.05 MB)
-byepregen-1.21.1-1.1.3.4.jar (0.87 MB)
-c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar (3.55 MB)
-cc-tweaked-1.21.1-forge-1.120.2.jar (2.98 MB)
-cerulean-neoforge-1.0.0-1.21.1.jar (0.32 MB)
-chunksending-1.21-4.1.jar (0.03 MB)
-Chunky-NeoForge-1.4.23.jar (0.32 MB)
-climbable_ropes-2.2.3.jar (0.10 MB)
-cloth-config-15.0.140-neoforge.jar (1.11 MB)
-Clumps-neoforge-1.21.1-19.0.0.1.jar (0.02 MB)
-coastersengineered-1.21.1-1.1.1.jar (0.51 MB)
-compactflap-neoforge-1.21.1-1.0.4.1.jar (0.14 MB)
-connector-2.0.0-beta.17+1.21.1-full.jar (4.36 MB)
-Controlling-neoforge-1.21.1-19.0.7.jar (0.07 MB)
-copycats-3.0.11-mc.1.21.1-neoforge.jar (1.72 MB)
-coroutil-neoforge-1.21.0-1.3.9.jar (0.06 MB)
-cosmeticarmorreworked-1.21.1-v1-neoforge.jar (0.09 MB)
-create-1.21.1-6.0.10.jar (18.24 MB)
-create-access-denied-0.0.4+c6.0.10.mc1.21.1.jar (0.09 MB)
-create-aeronautics-bundled-1.21.1-1.3.3.jar (31.60 MB)
-create-aeronautics-lift-patch-1.1.0.jar (0.01 MB)
-Create-Encased-1.21.1-1.10.1-fix1.jar (3.24 MB)
-create-enchantment-industry-2.4.2.jar (1.22 MB)
-create-frogport-reworked-1.0.1.jar (0.28 MB)
-create-shufflefilter-2.2.0-neo.jar (0.21 MB)
-create-stockmarket-1.1.1+mc1.21.1.jar (0.44 MB)
-create-stuff-additions1.21.1_v2.1.4b.jar (1.28 MB)
-create_aero_radar-0.1.1-1.21.1.jar (0.15 MB)
-create_aeronautics_toolgun-0.3.9.jar (1.88 MB)
-create_aeronautics_transmission_linkage-0.2.9.jar (0.70 MB)
-create_connected-1.3.4-mc1.21.1.jar (6.49 MB)
-create_flight_control-neoforge-0.8.5.jar (5.82 MB)
-create_oxidized-0.1.3.jar (0.12 MB)
-create_package_tooltip-1.2.jar (0.02 MB)
-create_pattern_schematics-2.0.10.jar (0.21 MB)
-create_power_loader-2.0.5-mc1.21.1.jar (0.42 MB)
-create_radar-5.1.3-1.21.1.jar (5.47 MB)
-create_sa_curios_jetpacks-neoforge-1.21.1-1.2.4.jar (0.04 MB)
-create_sophback_compat-1.0.jar (0.65 MB)
-create_submarine-3.4.8.jar (11.86 MB)
-create_tweaked_controllers-1.21.1-1.2.7.jar (0.29 MB)
-create_vibrant_vaults-0.3.2.jar (2.56 MB)
-createaddoncompatibility-neoforge-1.21.1-1.0.0.jar (0.15 MB)
-createaeronauticscurios-neoforge-1.21.1-2.3.jar (0.04 MB)
-createbigcannons-5.11.7+mc.1.21.1.jar (3.60 MB)
-createcobblestone-1.5.1+neoforge-1.21.1-160.jar (0.55 MB)
-createdeco-2.1.3.jar (3.17 MB)
-createdieselgenerators-1.21.1-1.3.16.jar (3.01 MB)
-CreateDragonsPlus-1.11.9.jar (1.04 MB)
-createenchantablemachinery-3.6.0+mc1.21.1-neoforge.jar (0.55 MB)
-createframed-1.21.1-1.8.2.jar (2.74 MB)
-createliquidfuel-3.0.0-1.21.1.jar (0.02 MB)
-createnuclear-2.0.2-neoforge.jar (8.16 MB)
-createpropulsion-2.0.jar (2.08 MB)
-createrailwaysnavigator-0.10.1-beta-mc1.21.1-neoforge.jar (4.46 MB)
-createredstonelinkgui-1.21.1-1.9.2.jar (0.23 MB)
-CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar (1.18 MB)
-cristellib-neoforge-1.21.1-3.1.7.jar (0.56 MB)
-crotachat-1.0.0.jar (0.02 MB)
-cupboard-1.21.1-4.2.jar (0.03 MB)
-curios-neoforge-9.6.1-1.21.1.jar (0.39 MB)
-deployer-1.0.2.jar (1.98 MB)
-Design-n-Decor-1.21.1-2.2b.jar (6.04 MB)
-diegesis-neoforge-1.21.1-1.0.0-beta.19.4.jar (1.21 MB)
-dragonlib-3.0.29+mc1.21.1-neoforge.jar (2.02 MB)
-drivebysable-r2.1.0.jar (2.03 MB)
-easy-villagers-neoforge-1.21.1-1.1.49.jar (0.44 MB)
-electroenergetics-1.21.1-1.1.4.jar (4.55 MB)
-explosiveenhancement-neoforge-1.21.1-1.2.0.jar (0.09 MB)
-exposure-neoforge-1.21.1-1.9.21.jar (2.10 MB)
-extra_gauges-2.2.0.jar (1.04 MB)
-FarmersDelight-1.21.1-1.3.4.jar (3.01 MB)
-fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar (0.01 MB)
-fastasyncworldsave-1.21-2.6.jar (0.01 MB)
-FastFurnace-1.21.1-9.0.1.jar (0.00 MB)
-FastSuite-1.21.1-6.0.7.jar (0.03 MB)
-FastWorkbench-1.21.1-9.1.3.jar (0.03 MB)
-ferritecore-7.0.3-neoforge.jar (0.12 MB)
-forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar (5.35 MB)
-fzzy_config-0.7.7+fix1+1.21+neoforge.jar (2.28 MB)
-gadgets-and-gizmos-bundled-2.0.0-Pre-Release-5.jar (37.50 MB)
-geckolib-neoforge-1.21.1-4.9.5.jar (0.61 MB)
-immersive_paintings-neoforge-1.21.1-0.8.1.jar (5.29 MB)
-Jade-1.21.1-NeoForge-15.10.6.jar (0.69 MB)
-jasione-1.0.9+1.21.1-neoforge.jar (0.71 MB)
-jei-1.21.1-neoforge-19.76.1.484.jar (6.78 MB)
-kotlinforforge-5.13.0-all.jar (7.02 MB)
-krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar (0.97 MB)
-larion-neoforge-1.21.1-4.3.0.jar (0.08 MB)
-leaky-1.21-3.8.jar (0.04 MB)
-lever-drugster-1.8.8.jar (0.46 MB)
-linearbearing-1.2.6.jar (0.14 MB)
-lithium-neoforge-0.15.4+mc1.21.1.jar (0.74 MB)
-loconautics-0.1.4BETA.jar (5.04 MB)
-lucis-1.21.1-1.0.2.jar (0.15 MB)
-mezz_config-1.21.1-neoforge-0.7.1-standalone.jar (0.33 MB)
-modernfix-neoforge-5.28.0-mc1.21.1.jar (0.61 MB)
-moonlight-1.21.1-3.8.5-neoforge.jar (2.22 MB)
-NaturesCompass-1.21.1-3.4.0-neoforge.jar (0.21 MB)
-packetfixer-3.3.1-1.20.5-1.21.X-merged.jar (0.04 MB)
-Placebo-1.21.1-9.9.4.jar (0.31 MB)
-Platform-neoforge-1.21.1-1.4.2.jar (0.53 MB)
-polymorph-neoforge-1.1.0+1.21.1.jar (0.17 MB)
-puzzleslib-v21.1.66-mc1.21.1+neoforge.jar (1.38 MB)
-quick-pack-neoforge-1.5.2-1.21.1.jar (0.02 MB)
-ragdoll_corpse-1.21.1-0.3.0.jar (0.84 MB)
-ragdoll_reactions-1.21.1-0.7.0.jar (0.22 MB)
-ragdollpushmod-1.1.jar (0.01 MB)
-railways-0.2.1+neoforge-mc1.21.1.jar (11.56 MB)
-recipeessentials-1.21.1-4.7.jar (0.04 MB)
-resourcefulconfig-neoforge-1.21-3.0.11.jar (0.33 MB)
-ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar (0.07 MB)
-rubberworks-neoforge-1.21.1-1.1.5.jar (0.25 MB)
-sable-dynamic-lights-1.21.1-1.0.0.jar (0.05 MB)
-sable-neoforge-1.21.1-2.0.6.jar (12.38 MB)
-sable_player_ragdoll-1.21.1-0.7.5.jar (1.40 MB)
-sable_sa_compat-1.0.4.jar (0.03 MB)
-sablecleanup-0.3.0.jar (0.16 MB)
-sablephysicscompat-1.3.0.jar (0.02 MB)
-Scribble-1.5.1+mc1.21-neoforge.jar (0.08 MB)
-Searchables-neoforge-1.21.1-1.0.2.jar (0.07 MB)
-servercore-neoforge-1.5.19+1.21.1.jar (1.39 MB)
-shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar (0.36 MB)
-simulatedcoasters-0.1.6.jar (1.82 MB)
-sliceanddice-4.3.4-neoforge.jar (1.29 MB)
-smoothchunk-1.21-4.4.jar (0.02 MB)
-snassets-1.0.3.jar (34.13 MB)
-sophisticatedairtank-1.1.0-1.21.1.jar (0.11 MB)
-sophisticatedbackpacks-1.21.1-3.26.23.2263.jar (1.21 MB)
-sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar (0.09 MB)
-sophisticatedcore-1.21.1-1.5.44.2506.jar (1.77 MB)
-sound-physics-remastered-neoforge-1.21.1-1.5.2.jar (0.19 MB)
-spark-1.10.124-neoforge.jar (3.47 MB)
-SSRD-1.8.5-1.21.1.jar (0.07 MB)
-Stam1oCreateTweaks-1.0.8+1.21.1-Neo.jar (0.17 MB)
-StrawStatues-v21.1.0-1.21.1-NeoForge.jar (0.30 MB)
-structure_layout_optimizer-neoforge-1.0.13.jar (0.09 MB)
-structureessentials-1.21.1-5.1.jar (0.06 MB)
-struts-1.3.1.jar (0.21 MB)
-supplementaries-1.21.1-4.1.4-neoforge.jar (13.30 MB)
-threadtweak-1.21.1-NeoForge-1.0.0.jar (0.02 MB)
-tracks_plus-1.0.6b7.jar (0.59 MB)
-tradeworks-1.0.8.jar (1.58 MB)
-treeplacer-neoforge-1.21.1-2.2.0.jar (0.03 MB)
-tt20-0.9.3-mc1.21.1-neoforge.jar (0.66 MB)
-txnilib-neoforge-1.0.24-1.21.1.jar (5.99 MB)
-VanillaBackport-neoforge-1.21.1-1.2.2.jar (60.91 MB)
-vista-1.21.1-5.6.12-neoforge.jar (5.62 MB)
-voicechat-neoforge-1.21.1-2.6.22.jar (4.69 MB)
-voxy-server-side-neoforge.jar (14.01 MB)
-VS-Sable-HoseConnectors-0.2.2-1.21.1.jar (1.99 MB)
-wakes-1.21.1-NeoForge-1.4.1.jar (0.21 MB)
-watut-neoforge-1.21.0-1.2.7.jar (0.41 MB)
-wwoo-neoforge-2.6.7.jar (5.50 MB)
-xaerominimap-neoforge-1.21.1-26.6.0.jar (2.09 MB)
-xaeroworldmap-neoforge-1.21.1-1.47.0.jar (1.36 MB)
-yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar (1.07 MB)
-zfastnoise-1.0.13+1.21.1+neoforge.jar (0.04 MB)
+==========================================================================================
+ROOT: /tmp
+==========================================================================================
+[DIR] /tmp/.font-unix
+[DIR] /tmp/.ICE-unix
+[DIR] /tmp/.X11-unix
+[DIR] /tmp/.XIM-unix
+[DIR] /tmp/hsperfdata_root
+[DIR] /tmp/hsperfdata_wjdtmddnjs129f
+[DIR] /tmp/neoforge_installer14171299941971369638
+[DIR] /tmp/snap-private-tmp
+[DIR] /tmp/ssh-ODeNQ2BVjz
+[DIR] /tmp/systemd-private-7e254804ebb24c68a6c513931dbd3c26-chrony.service-JzrQn6
+[DIR] /tmp/systemd-private-7e254804ebb24c68a6c513931dbd3c26-systemd-logind.service-Q9dYxe
+[DIR] /tmp/systemd-private-7e254804ebb24c68a6c513931dbd3c26-systemd-resolved.service-KIiZCK
+  [DIR] /tmp/neoforge_installer14171299941971369638/data
+    [FILE] /tmp/neoforge_installer14171299941971369638/data/server.lzma | 3.08 MB | 2026-11-28 05:30:22
+  [FILE] /tmp/ssh-ODeNQ2BVjz/agent.18363 | 0.00 B | 2026-11-30 15:33:39
+
+==========================================================================================
+ROOT: /var/tmp
+==========================================================================================
+[DIR] /var/tmp/cloud-init
+[DIR] /var/tmp/systemd-private-7e254804ebb24c68a6c513931dbd3c26-chrony.service-OBqsW1
+[DIR] /var/tmp/systemd-private-7e254804ebb24c68a6c513931dbd3c26-systemd-logind.service-lWUtxB
+[DIR] /var/tmp/systemd-private-7e254804ebb24c68a6c513931dbd3c26-systemd-resolved.service-CgoEAC
+
+==========================================================================================
+ROOT: /opt
+==========================================================================================
+
+==========================================================================================
+ROOT: /srv
+==========================================================================================
+
+==========================================================================================
+SUMMARY
+==========================================================================================
+Files: 615
+Directories: 360
+ZIP archives: 5
+Disk total: 47.39 GB
+Disk used: 3.69 GB
+Disk free: 43.69 GB
