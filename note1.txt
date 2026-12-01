@@ -1,241 +1,137 @@
-cd ~/crota-test/server && sed -n '1,240p' config/ragdoll_reactions-server.toml
-#Master switch for all ragdoll reactions.
+===== 1. Minecraft 거리 =====
+simulation-distance=10
+view-distance=10
+===== 2. VSS 거리 =====
+lod:
+  distance:
+    default_chunks: 256 # Fallback for dimensions not listed below; range 1–2048, 0 = off.
+    by_dimension: # Fresh-install defaults; 0 turns LODs off in that dimension.
+      "minecraft:overworld": 256 # Overworld radius in chunks.
+      "minecraft:the_nether": 64 # Nether radius in chunks.
+      "minecraft:the_end": 256 # End radius in chunks.
+
+===== 3. Sable 물리 설정 =====
+#How many times the physics simulation is stepped in every second. Higher values will be significantly more performance intensive, but will have higher accuracy.
+# Default: 2
+# Range: 1 ~ 10
+sub_level_substeps_per_tick = 2
+#Prunes and deletes empty sub-level storage files. Experimental.
+sub_level_storage_pruning = false
+===== 4. Sable 공통 설정 =====
+sub_level_tracking_range = 320.0
+sub_levels_with_players_cannot_unload = true
+===== 5. Ragdoll Corpse 설정 =====
+[corpses]
+        #Whether players with no stored death drops should still leave a ragdoll corpse.
+        spawnEmptyInventoryCorpses = true
+        #How long normal corpses remain before despawning, in minutes. Set to 0 to keep them forever.
+        # Default: 0.0
+        # Range: 0.0 ~ 10080.0
+        corpseLifetimeMinutes = 0.0
+        #How long an emptied corpse waits before despawning, in seconds.
+        # Default: 1.5
+        # Range: 0.0 ~ 600.0
+        emptyCorpseDespawnSeconds = 1.5
+===== 6. Sable Player Ragdoll 설정 =====
+#Master switch for the ragdoll system.
 enabled = true
+#Allow players to grab and drag ragdolls.
+grabEnabled = true
 
-#Options shared by all triggers.
-[general]
+#Ragdoll trigger behavior.
+[trigger]
+        #Ticks before the same player can be ragdolled again.
+        # Default: 60
+        # Range: 0 ~ 1200
+        cooldownTicks = 60
+        #When true, creative-mode players can also be ragdolled.
+        affectCreative = true
+        #Seat the player on the ragdoll automatically after launch.
+        autoSeatOnTrigger = true
+        #Allow players to trigger their own ragdoll with the client keybind.
+        allowManualTrigger = true
+        #Minimum ticks after ragdoll start before the player can manually exit. 60 = 3 seconds.
+        # Default: 60
+        # Range: 0 ~ 1200
+        minDismountTicks = 60
 
-        #Shared launch velocity and cooldown options.
-        [general.launch]
-                #Clamp total ragdoll launch speed after trigger detection (m/s).
-                # Default: 128.0
-                # Range: 1.0 ~ 256.0
-                maxSpeed = 128.0
-                #Ticks before the same player can be auto-ragdolled again.
-                # Default: 60
-                # Range: 0 ~ 1200
-                cooldownTicks = 60
+#Ragdoll physics limits.
+[physics]
+        #Ignore velocity spikes above this (m/s) to filter teleports and chunk loads.
+        # Default: 120.0
+        # Range: 8.0 ~ 256.0
+        maxVelocityDelta = 120.0
+        #Clamp inherited linear speed on the ragdoll capsule (m/s).
+        # Default: 128.0
+        # Range: 1.0 ~ 256.0
+        maxFlingSpeed = 128.0
+        #Clamp total ragdoll launch speed (m/s).
+        # Default: 128.0
+        # Range: 1.0 ~ 256.0
+        ragdollMaxLaunchSpeed = 128.0
+        #When true, the body parts of a ragdoll collide with each other.
+        partSelfCollision = true
+        #When true, a hand grip slips loose once it is stretched past the break distance under load.
+        grabBreakEnabled = true
+        #How far (blocks) the hand can be pulled from the spot it grabbed before the grip slips.
+        # Default: 0.275
+        # Range: 0.05 ~ 5.0
+        grabBreakDistance = 0.275
 
-        #Shared target eligibility options.
-        [general.targeting]
-                #When true, creative-mode players can also be auto-ragdolled.
-                affectCreative = true
+#Damage from hard ragdoll impacts.
+[impact_damage]
+        #Damage ragdolled players when their ragdoll takes a hard impact.
+        impactDamageEnabled = true
+        #Minimum speed lost in one tick before ragdoll impact sound and dust are played (m/s).
+        # Default: 4.0
+        # Range: 0.0 ~ 128.0
+        impactFeedbackThreshold = 4.0
+        #Minimum speed lost in one tick before ragdoll impact damage is applied (m/s).
+        # Default: 12.0
+        # Range: 0.0 ~ 128.0
+        impactDamageThreshold = 12.0
+        #Damage dealt per m/s of speed lost above the threshold.
+        # Default: 0.75
+        # Range: 0.0 ~ 20.0
+        impactDamageMultiplier = 0.75
+        #Maximum damage dealt by one ragdoll impact.
+        # Default: 20.0
+        # Range: 0.0 ~ 200.0
+        impactDamageMax = 20.0
+        #Minimum ticks between ragdoll impact damage events for the same ragdoll.
+        # Default: 10
+        # Range: 0 ~ 200
+        impactDamageCooldownTicks = 10
 
-        #Shared trigger sound effects.
-        [general.sound]
-                #When true, a punch sound plays at the player when any reaction trigger ragdolls them.
-                enabled = true
-                #Volume of the trigger sound.
-                # Default: 1.0
-                # Range: 0.0 ~ 4.0
-                volume = 1.0
+#When player ragdolls expire.
+[despawn]
+        #Expire player ragdolls after the configured duration. If all despawn toggles are off, player ragdolls never expire automatically.
+        expireAfterDuration = false
+        #Ticks after launch before a player ragdoll expires and the player is unseated.
+        # Default: 40
+        # Range: 5 ~ 600
+        ragdollDurationTicks = 40
+        #Expire player ragdolls after they touch down and slow below the release speed threshold.
+        expireWhenSlow = false
+        #Expire after touchdown only once the ragdoll slows below this speed (m/s).
+        # Default: 0.1
+        # Range: 0.0 ~ 32.0
+        releaseSpeedThreshold = 0.1
+        #Force-expire player ragdolls after the safety timeout.
+        expireAfterSafetyTimeout = false
+        #Hard safety limit: force expiry if the ragdoll still exists after this many ticks.
+        # Default: 200
+        # Range: 20 ~ 2400
+        step1BodyLifetimeTicks = 200
 
-        #Developer options.
-        [general.debug]
-                #Log trigger details to the server console.
-                logging = false
+#Ragdoll mass density. Individual parts scale by collision volume.
+[body_mass]
+        #Ragdoll mass per full 16x16x16 collision block. Player and mob parts scale by volume.
+        # Default: 1.4
+        # Range: 0.01 ~ 100.0
+        mobMassDensity = 1.4
 
-#Player states that suppress automatic reactions.
-[suppressions]
-
-        #Riptide trident self-launch suppression.
-        [suppressions.riptide]
-                #When true, riptide self-launches will not trigger movement reactions.
-                enabled = true
-                #Ticks to keep suppressing after the riptide state ends.
-                # Default: 15
-                # Range: 0 ~ 200
-                graceTicks = 15
-
-        #Slime block and bed bounce suppression.
-        [suppressions.bounce]
-                #When true, slime block and bed bounces will not trigger movement reactions.
-                enabled = true
-                #Ticks to keep suppressing after the player leaves a bounce block.
-                # Default: 10
-                # Range: 0 ~ 200
-                graceTicks = 10
-
-        #Elytra flight movement suppression.
-        [suppressions.elytraFlight]
-                #When true, elytra flight and its landing deceleration will not trigger movement reactions.
-                enabled = true
-                #Ticks to keep suppressing after the player stops fall-flying.
-                # Default: 10
-                # Range: 0 ~ 200
-                graceTicks = 10
-
-        #Creative/spectator-style flight movement suppression.
-        [suppressions.creativeFlight]
-                #When true, creative flight and its landing deceleration will not trigger movement reactions.
-                enabled = true
-                #Ticks to keep suppressing after the player stops flying.
-                # Default: 10
-                # Range: 0 ~ 200
-                graceTicks = 10
-
-        #Create Aeronautics Climbable Ropes suppression.
-        [suppressions.ropeClimbing]
-                #When true, climbing ropes from Create Aeronautics Climbable Ropes will not trigger movement reactions. Requires Create/Simulated.
-                enabled = true
-                #Ticks to keep suppressing after the player stops climbing a rope.
-                # Default: 10
-                # Range: 0 ~ 200
-                graceTicks = 10
-
-        #Create chain conveyor riding suppression.
-        [suppressions.chainConveyor]
-                #When true, Create chain conveyor riding will not trigger movement reactions. Requires Create.
-                enabled = true
-                #Ticks to keep suppressing after the player stops hanging from a chain conveyor.
-                # Default: 10
-                # Range: 0 ~ 200
-                graceTicks = 10
-
-        #Wind charge reaction suppression.
-        [suppressions.windCharge]
-                #When true, no wind charge explosions (from any source) will ragdoll players.
-                suppressAll = false
-                #When true, self-thrown wind charges will not ragdoll the throwing player.
-                suppressSelf = true
-                #Ticks to suppress movement reactions after a self-thrown wind charge explodes.
-                # Default: 10
-                # Range: 0 ~ 200
-                graceTicks = 10
-
-#Reaction trigger sources.
-[triggers]
-
-        #Sharp horizontal velocity change reactions.
-        [triggers.impact]
-                #When true, sharp horizontal velocity changes can ragdoll the player.
-                enabled = true
-                #Minimum horizontal player velocity change over the 3-tick window (m/s) required to trigger.
-                # Default: 16.0
-                # Range: 0.1 ~ 128.0
-                minVelocityDelta = 16.0
-                #Velocity changes above this (m/s) are ignored as teleports or anomalies rather than physical impacts.
-                # Default: 120.0
-                # Range: 1.0 ~ 1024.0
-                maxVelocityDelta = 120.0
-
-        #Create Big Cannons explosion reactions.
-        [triggers.cannonExplosions]
-                #When true, Create Big Cannons custom explosions can ragdoll nearby players.
-                enabled = true
-                #Minimum Create Big Cannons explosion power required to trigger a ragdoll.
-                # Default: 1.0
-                # Range: 0.0 ~ 256.0
-                minPower = 1.0
-                #Extra blocks added to the explosion entity radius when searching for nearby players.
-                # Default: 2.0
-                # Range: 0.0 ~ 64.0
-                radiusPadding = 2.0
-                #Launch speed multiplier applied to cannon explosion power before the global max launch speed clamp.
-                # Default: 15.0
-                # Range: 0.0 ~ 128.0
-                launchMultiplier = 15.0
-
-        #Vanilla explosion reactions.
-        [triggers.vanillaExplosions]
-                #When true, vanilla explosions can ragdoll nearby players.
-                enabled = true
-                #Minimum explosion power required to trigger a ragdoll.
-                # Default: 1.0
-                # Range: 0.0 ~ 256.0
-                minPower = 1.0
-                #Extra blocks added to the explosion knockback radius when searching for nearby players.
-                # Default: 2.0
-                # Range: 0.0 ~ 64.0
-                radiusPadding = 2.0
-                #Launch speed multiplier applied to explosion power before the global max launch speed clamp.
-                # Default: 15.0
-                # Range: 0.0 ~ 128.0
-                launchMultiplier = 15.0
-
-        #Hard fall landing reactions.
-        [triggers.fall]
-                #When true, landing from a high fall ragdolls the player.
-                enabled = true
-                #Minimum fall damage actually taken (after feather falling, protection, resistance, etc.) required to trigger a ragdoll.
-                # Default: 4.0
-                # Range: 0.0 ~ 1024.0
-                minDamage = 4.0
-                #Fraction of the landing impact speed driven downward to smash the ragdoll into the ground.
-                # Default: 0.5
-                # Range: 0.0 ~ 2.0
-                slamMultiplier = 0.5
-
-        #Elytra wall-crash reactions.
-        [triggers.crash]
-                #When true, flying into a wall while gliding ragdolls the player.
-                enabled = true
-                #Minimum fly-into-wall damage required to trigger a ragdoll.
-                # Default: 4.0
-                # Range: 0.0 ~ 1024.0
-                minDamage = 4.0
-                #Forward crash drive speed (m/s) per point of crash damage, scaled down before launch.
-                # Default: 3.0
-                # Range: 0.0 ~ 64.0
-                launchMultiplier = 3.0
-
-        #Heavy melee/projectile hit reactions.
-        [triggers.hit]
-                #When true, taking a big hit knocks the player into a ragdoll away from the attacker.
-                enabled = true
-                #Minimum damage required to trigger a ragdoll.
-                # Default: 8.0
-                # Range: 0.0 ~ 1024.0
-                minDamage = 8.0
-                #Launch speed (m/s) per point of damage taken.
-                # Default: 1.5
-                # Range: 0.0 ~ 64.0
-                launchMultiplier = 1.5
-
-        #Lightning strike reactions.
-        [triggers.lightning]
-                #When true, being struck by lightning ragdolls the player.
-                enabled = true
-                #Upward launch speed (m/s) when struck by lightning.
-                # Default: 12.0
-                # Range: 0.0 ~ 128.0
-                launchSpeed = 12.0
-
-#Ragdoll reactions for mobs. Separate from the player triggers above; only whitelisted mobs can ragdoll.
-[mobs]
-        #Master switch for all mob ragdoll reactions.
-        enabled = true
-
-        #Hard fall landing reactions for mobs.
-        [mobs.fall]
-                #When true, landing from a high fall ragdolls the mob.
-                enabled = true
-                #Minimum fall damage taken required to trigger a mob ragdoll.
-                # Default: 4.0
-                # Range: 0.0 ~ 1024.0
-                minDamage = 4.0
-                #Fraction of the landing impact speed driven downward to smash the ragdoll into the ground.
-                # Default: 0.5
-                # Range: 0.0 ~ 2.0
-                slamMultiplier = 0.5
-
-        #Heavy melee/projectile hit reactions for mobs.
-        [mobs.damage]
-                #When true, taking a big hit knocks the mob into a ragdoll away from the attacker.
-                enabled = true
-                #Fraction of the mob's remaining health that a hit must deal to trigger a ragdoll.
-                # Default: 0.3333333333333333
-                # Range: 0.0 ~ 1.0
-                healthFraction = 0.3333333333333333
-                #Launch speed (m/s) per point of damage taken.
-                # Default: 1.5
-                # Range: 0.0 ~ 64.0
-                launchMultiplier = 1.5
-
-        #Explosion reactions for mobs (vanilla and Create Big Cannons).
-        [mobs.explosion]
-                #When true, explosions can ragdoll nearby mobs.
-                enabled = true
-                #Minimum explosion power required to trigger a mob ragdoll.
-                # Default: 1.0
-                # Range: 0.0 ~ 256.0
+#Developer options.
+[debug]
+        #Log ragdoll trigger and seating details to the server console.
+        debugLogging = true
